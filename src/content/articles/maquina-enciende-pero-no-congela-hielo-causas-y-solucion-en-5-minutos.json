@@ -4,139 +4,128 @@
   "path": "/solucion-de-problemas-y-reparacion/maquina-enciende-pero-no-congela-hielo-causas-y-solucion-en-5-minutos/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "maquina enciende pero no congela hielo causas y solucion en 5 minutos",
   "title": "La Máquina de Hielo Enciende y Mueve Agua pero No Congela: Diagnóstico (en 5 Minutos sin Herramientas)",
-  "seoTitle": "La Máquina de Hielo Enciende y Mueve Agua pero No Cong | HieloEnCasa.com",
-  "metaDescription": "Guía práctica sobre La Máquina de Hielo Enciende y Mueve Agua pero No Congela: Diagnóstico (en 5 M: verificar si arranca el compresor, si el ventilador gira libre o . Consejos para uso diario, reuniones en casa y modelos en Amazon EE. UU.",
-  "excerpt": "Descubre verificar si arranca el compresor, si el ventilador gira libre o si hay exceso de calor alrededor y cómo aplicarlo para recuperar tu producción diaria de hielo en minutos sin visitas técnicas o para resolver imprevistos rápido justo antes de que lleguen los invitados a casa, comparando cubitos y hielo nugget.",
-  "quickAnswer": "Respecto a la máquina de hielo enciende y mueve agua pero no congela: diagnóstico (en 5 minutos sin herramientas), la clave técnica es verificar si arranca el compresor, si el ventilador gira libre o si hay exceso de calor alrededor. En el uso diario permite recuperar tu producción diaria de hielo en minutos sin visitas técnicas, mientras que en reuniones en casa facilita resolver imprevistos rápido justo antes de que lleguen los invitados a casa. Entre los modelos mejor preparados en Amazon EE. UU. destacan Kit Descalcificador Affresh, Silonn SLIM01, EUHOMY Nugget 34 lb y Frigidaire 44 lb.",
-  "readingMinutes": 6,
+  "seoTitle": "La Máquina de Hielo Enciende y Mueve Agua pero No Congela: Diagnóstico (en 5 Minutos sin Herramientas) | hieloencasa.com",
+  "metaDescription": "¿Tu máquina de hielo enciende y bombea agua pero no congela? Realiza este diagnóstico en 5 minutos sin herramientas para detectar fallos de ventilación o gas.",
+  "excerpt": "Comprueba en cinco minutos si la falta de congelación se debe a un bloqueo de la válvula solenoide de desmoldeo, saturación térmica del condensador o disparo del protector del compresor.",
+  "quickAnswer": "Si la máquina de hielo enciende y mueve agua pero no logra congelar, el problema suele radicar en un bloqueo térmico del condensador por falta de ventilación, una válvula solenoide de gas caliente trabada en modo cosecha o el disparo del protector térmico del compresor **R600a**. Desconéctala **15 minutos**, limpia la rejilla lateral, deja **15 cm** de espacio libre alrededor y verifica si el ventilador expulsa aire tibio.",
+  "readingMinutes": 7,
   "image": {
-    "prompt": "Realistic editorial kitchen and beverage appliance photography, Macro gastronomic close-up shot with shallow depth of field (85mm f/2.8 lens) highlighting glistening ice texture: clean close-up troubleshooting view of a modern countertop ice maker control panel and water reservoir causas y solucion en 5 minutos, on a minimalist home coffee station next to an espresso machine and 40oz tumbler, cozy evening home bar ambient lighting highlighting crystal-clear ice. Photorealistic ice crystals, authentic brushed metal and glass materials, no text, no letters, no brand logos, no watermarks.",
+    "prompt": "Three-quarter 50mm studio-natural close-up shot: realistic scene illustrating 'La Máquina de Hielo Enciende y Mueve Agua pero No Congela: Diagnóstico (en 5 Minutos sin Herramientas)' (maquina enciende pero no congela hielo causas y solucion en 5 minutos) for hieloencasa.com, featuring equipment in olive sage green with anodized silver accents, on a clean stone countertop with neatly arranged accessories, crisp neutral 5000K daylight with subtle rim highlights. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "La Máquina de Hielo Enciende y Mueve Agua pero No Congela: Diagnóstico (en 5 Minutos sin Herramientas)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Comprender a fondo **la máquina de hielo enciende y mueve agua pero no congela: diagnóstico (en 5 minutos sin herramientas)** te permite sacar el máximo rendimiento a tu máquina de hielo de sobremesa, ahorrar electricidad y elegir el equipo adecuado en **Amazon Estados Unidos**. El principio técnico clave reside en **verificar si arranca el compresor, si el ventilador gira libre o si hay exceso de calor alrededor**, un factor que influye directamente tanto en la calidad del hielo de cada mañana como cuando recibes invitados en casa."
+      "text": "Enciendes tu máquina de hielo, las luces del panel se iluminan con normalidad, escuchas el murmullo de la bomba elevando agua hacia la bandeja superior o hacia el cilindro interno, pero pasan **20, 30 o 45 minutos** y no cae ni un solo cubito: el agua sigue recirculando a temperatura ambiente como si fuera una fuente decorativa. Cuando una fabricadora de hielo de sobremesa mueve agua y tiene todas sus funciones electrónicas activas pero es incapaz de enfriar el evaporador, el fallo se reduce a tres sistemas concretos: asfixia térmica del radiador condensador, bloqueo de la válvula solenoide de gas caliente (*hot-gas valve*) o parada del compresor **R600a** por disparo de su relé térmico. Antes de pensar que ha perdido el gas refrigerante, aplica este protocolo de nuestro [centro de solución de problemas y reparación](/solucion-de-problemas-y-reparacion/) en menos de **5 minutos** y sin usar un solo destornillador."
     },
     {
       "type": "h2",
-      "text": "Explicación técnica clara: qué ocurre realmente y cómo medirlo"
+      "text": "Los 3 culpables cuando hay movimiento de agua pero cero escarcha en el evaporador"
     },
     {
       "type": "p",
-      "text": "En condiciones reales de cocina (`68 °F a 78 °F`), el desempeño gira en torno a **diagnóstico visual de sensores, bomba de agua, flujo de aire y drenaje**. A diferencia del fabricador lento de un refrigerador convencional (que apenas entrega 3 a 4 libras por día y suele absorber olores del congelador), una máquina de sobremesa bien ajustada optimiza **verificar si arranca el compresor, si el ventilador gira libre o si hay exceso de calor alrededor** para producir hielo limpio y constante en pocos minutos."
-    },
-    {
-      "type": "callout",
-      "variant": "fabricante",
-      "title": "Dato Clave para tu Cocina",
-      "text": "• Principio fundamental: Verificar si arranca el compresor, si el ventilador gira libre o si hay exceso de calor alrededor.\n• Métrica que debes vigilar: Diagnóstico visual de sensores, bomba de agua, flujo de aire y drenaje.\n• Equipos que mejor lo resuelven en Amazon EE. UU.: Kit Descalcificador Affresh, Silonn SLIM01, EUHOMY Nugget 34 lb y Frigidaire 44 lb."
-    },
-    {
-      "type": "h2",
-      "text": "Impacto en el uso diario vs reuniones en casa"
-    },
-    {
-      "type": "p",
-      "text": "Cada hogar utiliza el hielo de manera distinta entre semana y el fin de semana. Así cambia lo que debes priorizar según tu escenario:"
+      "text": "Todas las máquinas de hielo portátiles funcionan extrayendo calor del agua y expulsándolo al exterior a través de una rejilla condensadora enfriada por un ventilador axial. Si la máquina está pegada a la pared, encajonada junto a una freidora de aire o tiene la rejilla lateral obstruida por polvo de cocina, el gas refrigerante **R600a** no logra condensarse y el protector térmico (**PTC**) apaga el compresor mientras la bomba de agua y las luces siguen encendidas. El segundo fallo clásico ocurre en máquinas de cubitos tipo bala de **26 lb/24h**: al terminar un ciclo, una pequeña válvula solenoide desvía gas caliente hacia los dedales para soltar los cubitos; si esa electroválvula se queda pegada en posición abierta, el compresor trabaja pero envía gas tibio en vez de frío al evaporador. Si tienes una unidad compacta de dedales o pepitas, revisa el diagnóstico específico cuando la [máquina enciende pero no congela en modelos EUHOMY y Silonn](/solucion-de-problemas-y-reparacion/maquina-enciende-pero-no-congela-hielo-en-modelos-euhomy-y-silonn/), y descubre después [cómo evitar que vuelva a perder capacidad de enfriamiento](/solucion-de-problemas-y-reparacion/maquina-enciende-pero-no-congela-hielo-prevencion-para-que-no-vuelva/)."
     },
     {
       "type": "table",
-      "caption": "Comparativa práctica para La Máquina de Hielo Enciende y Mueve Agua pero No Congela: Diagnóstico (en 5 Minutos sin Herramientas): Uso Diario vs Reuniones en Casa",
       "headers": [
-        "Escenario en Casa",
-        "Qué Conviene Priorizar",
-        "Tipo de Máquina Recomendada en Amazon"
+        "Comprobación sensorial (Minuto 1 a 5)",
+        "Qué notas al tocar o escuchar",
+        "Diagnóstico técnico exacto",
+        "Solución inmediata sin herramientas"
       ],
       "rows": [
         [
-          "**Uso Diario (Iced Coffee, Agua y Vasos Térmicos)**",
-          "Recuperar tu producción diaria de hielo en minutos sin visitas técnicas; ruido bajo (<43 dB) y tamaño cómodo bajo alacena de 18\".",
-          "[EUHOMY Nugget 34 lb](/resenas-maquinas-de-hielo/euhomy-nugget-ice-maker-34lb-resena-opiniones-amazon/) o [Silonn SLIM01 26 lb](/resenas-maquinas-de-hielo/silonn-slim01-bullet-26lb-resena-opiniones-amazon/)"
+          "Aire en la rejilla lateral/trasera",
+          "No sale brisa ni se oye girar el ventilador interno",
+          "Ventilador del condensador trabado por pelusa o parado",
+          "Desenchufar, aspirar rejilla y soplar aspas con aire comprimido"
         ],
         [
-          "**Uso Diario Intensivo Familiar (4+ Personas)**",
-          "Autonomía alta de agua con Side Tank, filtro antical y acceso rápido sin abrir tapa superior.",
-          "[GE Profile Opal 2.0 + Side Tank](/resenas-maquinas-de-hielo/ge-profile-opal-2-0-side-tank-resena-opiniones-amazon/)"
+          "Temperatura de los dedales o tubo de salida al minuto 4",
+          "Los dedales están tibios o calientes en vez de helados",
+          "Válvula solenoide de desmoldeo pegada en modo cosecha",
+          "Reinicio eléctrico de 15 minutos + golpecito seco lateral al arrancar"
         ],
         [
-          "**Reuniones en Casa, Cenas y Barbacoas (10–30 Invitados)**",
-          "Resolver imprevistos rápido justo antes de que lleguen los invitados a casa; producción de 40–45 lb/24h y lotes pre-guardados en congelador.",
-          "[Frigidaire Gallery 44 lb](/resenas-maquinas-de-hielo/frigidaire-gallery-nugget-44lb-resena-opiniones-amazon/) o [EUHOMY 40 lb Clear Square](/resenas-maquinas-de-hielo/euhomy-clear-square-40lb-resena-opiniones-amazon/)"
+          "Vibración grave en la base trasera",
+          "Se oye un clic cada 2–3 minutos y el motor se detiene",
+          "Disparo del protector térmico del compresor por calor acumulado",
+          "Dejar enfriar 30 min desenchufada y separar 15 cm de las paredes"
+        ],
+        [
+          "Compresor zumba y ventilador gira, pero dedales a 20 °C",
+          "Tras 10 minutos el metal sigue a temperatura ambiente",
+          "Fuga de gas refrigerante R600a en el circuito hermético",
+          "Tramitar garantía o reemplazo (la recarga supera el valor del equipo)"
         ]
-      ]
+      ],
+      "caption": "Matriz de diagnóstico en 5 minutos sin herramientas para máquinas que no congelan"
     },
     {
       "type": "h2",
-      "text": "Guía paso a paso para aplicarlo correctamente en casa"
+      "text": "Protocolo de desbloqueo térmico y destrabe de válvula solenoide en 5 minutos"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Revisa el agua y la ubicación en tu encimera",
-          "text": "Utiliza agua potable filtrada (entre 40 y 120 ppm de TDS) y verifica que la máquina esté nivelada, lejos de fuentes de calor y con 10–15 cm de ventilación libre en sus rejillas laterales."
+          "name": "Prueba táctil del evaporador y del chorro de aire exterior (Minuto 1)",
+          "text": "Con la máquina funcionando desde hace **3 o 4 minutos**, acerca la mano a la rejilla de salida de aire lateral o trasera para confirmar que el ventilador sopla, y toca brevemente la punta de uno de los dedales metálicos (o el conducto superior en modelos nugget) para ver si está helado, a temperatura ambiente o tibio."
         },
         {
-          "name": "Ajusta el ciclo según el uso del día",
-          "text": "Para recuperar tu producción diaria de hielo en minutos sin visitas técnicas, enciende la máquina 15–20 minutos antes de preparar tus bebidas. Si se acerca una reunión para resolver imprevistos rápido justo antes de que lleguen los invitados a casa, comienza a recolectar canastas en bolsas o contenedor hermético con anticipación."
+          "name": "Desconexión total para desenergizar la bobina solenoide (Minuto 2)",
+          "text": "Desenchufa el cable de corriente de la pared. Esto corta la tensión de la electroválvula de gas caliente y permite que las presiones de alta y baja del circuito de **isobutano R600a** se equilibren mientras el relé térmico del compresor se enfría."
         },
         {
-          "name": "Mantén el evaporador y sensores libres de cal",
-          "text": "Realiza un enjuague semanal de depósito y una descalcificación mensual con ácido cítrico alimentario o limpiador seguro para níquel para mantener el nivel de ruido bajo y la producción intacta."
+          "name": "Aspirado exprés de las rejillas y despeje de 15 cm perimetrales (Minuto 3 y 4)",
+          "text": "Pasa el cepillo de una aspiradora o un paño húmedo por todas las ranuras laterales y traseras para retirar la capa de polvo grisáceo, y coloca la máquina en una zona abierta de la encimera con al menos **15 cm (6 pulgadas)** libres a cada lado."
+        },
+        {
+          "name": "Arranque en frío con agua a 15–18 °C y verificación de escarcha (Minuto 5)",
+          "text": "Vacía el agua tibia que estuvo recirculando, rellena el depósito con agua fresca (**15–18 °C**), enchufa el equipo y observa si al cabo de **3 minutos** de arrancar el compresor se forma una capa blanca de escarcha sobre el metal del evaporador."
         }
       ]
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes que reducen el rendimiento o suben el ruido"
+      "text": "La regla de las 24 horas en vertical si tu máquina acaba de llegar o la moviste en auto"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Encajonar la máquina sin salida de aire caliente:** pegar las rejillas a la pared o a una cafetera caliente eleva los decibelios del ventilador y alarga cada ciclo hasta un 35 %.",
-        "**Usar agua muy dura directamente del grifo sin descalcificar:** el carbonato de calcio forma una capa aislante en las varillas o hace chirriar el tornillo extrusor en las máquinas de hielo tipo nugget.",
-        "**Dejar agua estancada varios días cuando no se usa:** si sales de viaje o terminas una fiesta, vacía por el tapón inferior en 30 segundos y deja la tapa ligeramente abierta hasta que seque."
-      ]
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Si tu máquina de hielo es nueva y acaba de llegar por paquetería, o si la llevaste tumbada en el maletero del coche hacia el jardín o una casa rodante (*RV*), el aceite lubricante del compresor se habrá desplazado hacia las tuberías de enfriamiento. Si la enchufas de inmediato, el compresor zumbará y la bomba moverá agua, pero el aceite bloqueará la expansión del gas **R600a** e impedirá que congele (además de arriesgar un daño irreversible en los pistones). Déjala reposar desenchufada en posición **100 % vertical durante al menos 12 a 24 horas** antes de volver a encenderla.",
+      "title": "¿Moviste o inclinaste la máquina antes de que dejara de congelar?"
     },
     {
       "type": "cta",
-      "text": "¿Buscas la máquina de hielo exacta según precio, tamaño o nivel de ruido? Consulta ahora a nuestro Asesor IA de HieloEnCasa.com."
+      "text": "¿Confirmaste que tu máquina perdió el gas refrigerante tras años de uso y buscas un reemplazo rápido, silencioso y duradero? Consulta a nuestro Asesor IA para elegir el modelo exacto o revisa la disponibilidad actual en las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es el punto clave sobre la máquina de hielo enciende y mueve agua pero no congela: diagnóstico (en 5 minutos sin herramientas)?",
-      "a": "Lo esencial radica en verificar si arranca el compresor, si el ventilador gira libre o si hay exceso de calor alrededor. Controlar este aspecto mejora de inmediato tanto recuperar tu producción diaria de hielo en minutos sin visitas técnicas como el rendimiento al resolver imprevistos rápido justo antes de que lleguen los invitados a casa."
+      "q": "¿Por qué los dedales metálicos de mi máquina de hielo están calientes en lugar de fríos?",
+      "a": "Cuando los dedales metálicos se ponen tibios o calientes en vez de enfriarse, significa que el compresor sí funciona y sí tiene gas, pero la válvula solenoide de desmoldeo (que inyecta gas caliente durante 15 segundos para soltar los cubitos) se ha quedado trabada abierta. Desenchufar la máquina 15 minutos suele destrabar el émbolo magnético."
     },
     {
-      "q": "¿Influye esto en la elección entre máquina de cubitos o máquina de hielo nugget?",
-      "a": "Sí. Las máquinas de cubitos bala (26 lb, <US$95) son más simples, ligeras y silenciosas (<41 dB), mientras que las de hielo nugget masticable y las de cubo cuadrado cristalino (34–45 lb) ofrecen mejor experiencia en café frío, cócteles y reuniones."
+      "q": "¿Vale la pena recargar el gas refrigerante de una máquina de hielo portátil si tiene una fuga?",
+      "a": "En las máquinas de hielo de sobremesa portátiles, el circuito de refrigeración viene sellado de fábrica sin válvula de servicio y utiliza entre 20 y 35 gramos de gas R600a. Soldar una válvula, reparar la microfuga, hacer vacío y recargar gas en un taller técnico cuesta más que una máquina nueva con garantía completa."
     },
     {
-      "q": "¿Qué accesorios baratos en Amazon ayudan a mejorar este aspecto?",
-      "a": "Los tres complementos más útiles son una jarra filtrante para evitar sarro, un limpiador descalcificador apto para níquel (como Affresh u Opal Cleaner) y un contenedor hermético con pala para guardar reservas en el congelador."
-    }
-  ],
-  "sources": [
-    {
-      "label": "U.S. FDA – Food Code & Ice Hygiene Guidelines",
-      "url": "https://www.fda.gov/food"
-    },
-    {
-      "label": "ENERGY STAR – Ice Makers & Home Appliances",
-      "url": "https://www.energystar.gov/"
+      "q": "¿A qué temperatura ambiente deja de congelar bien una máquina de hielo de sobremesa?",
+      "a": "A partir de los 32 °C (90 °F) de temperatura ambiente en cocinas sin aire acondicionado o terrazas soleadas, el radiador condensador tiene enormes dificultades para disipar el calor. El ciclo de congelación se alarga al doble de tiempo o el protector térmico apaga el compresor para evitar que se queme."
     }
   ],
   "related": [
-    "/solucion-de-problemas-y-reparacion/",
-    "/solucion-de-problemas-y-reparacion/como-hacer-hard-reset-reinicio-fabrica-maquina-causas-y-solucion-en-5-minutos/",
-    "/solucion-de-problemas-y-reparacion/como-hacer-hard-reset-reinicio-fabrica-maquina-en-modelos-euhomy-y-silonn/",
-    "/maquinas-por-uso-presupuesto-y-espacio/mejores-maquinas-de-hielo-para-uso-diario-en-casa/"
+    "/solucion-de-problemas-y-reparacion/luz-ice-full-encendida-con-canasta-vacia-prevencion-para-que-no-vuelva/",
+    "/solucion-de-problemas-y-reparacion/chirrido-fuerte-squeaking-maquina-hielo-nugget-en-modelos-ge-opal-y-frigidaire/",
+    "/solucion-de-problemas-y-reparacion/maquina-enciende-pero-no-congela-hielo-en-modelos-euhomy-y-silonn/",
+    "/solucion-de-problemas-y-reparacion/maquina-enciende-pero-no-congela-hielo-prevencion-para-que-no-vuelva/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/maquina-enciende-pero-no-congela-hielo-causas-y-solucion-en-5-minutos.webp"
 }

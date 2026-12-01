@@ -4,139 +4,122 @@
   "path": "/solucion-de-problemas-y-reparacion/luz-add-water-encendida-con-tanque-lleno-causas-y-solucion-en-5-minutos/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "luz add water encendida con tanque lleno causas y solucion en 5 minutos",
   "title": "Luz 'Add Water' Encendida aunque el Tanque Está Lleno: Cómo Solucionarlo (en 5 Minutos sin Herramientas)",
-  "seoTitle": "Luz 'Add Water' Encendida aunque el Tanque Está Lleno: | HieloEnCasa.com",
-  "metaDescription": "Guía práctica sobre Luz 'Add Water' Encendida aunque el Tanque Está Lleno: Cómo Solucionarlo (en 5: purgar burbuja de aire (airlock) en la manguera de la bomba o lim. Consejos para uso diario, reuniones en casa y modelos en Amazon EE. UU.",
-  "excerpt": "Descubre purgar burbuja de aire (airlock) en la manguera de la bomba o limpiar el flotador magnético y cómo aplicarlo para recuperar tu producción diaria de hielo en minutos sin visitas técnicas o para resolver imprevistos rápido justo antes de que lleguen los invitados a casa, comparando cubitos y hielo nugget.",
-  "quickAnswer": "Respecto a luz 'add water' encendida aunque el tanque está lleno: cómo solucionarlo (en 5 minutos sin herramientas), la clave técnica es purgar burbuja de aire (airlock) en la manguera de la bomba o limpiar el flotador magnético. En el uso diario permite recuperar tu producción diaria de hielo en minutos sin visitas técnicas, mientras que en reuniones en casa facilita resolver imprevistos rápido justo antes de que lleguen los invitados a casa. Entre los modelos mejor preparados en Amazon EE. UU. destacan Kit Descalcificador Affresh, Silonn SLIM01, EUHOMY Nugget 34 lb y Frigidaire 44 lb.",
-  "readingMinutes": 6,
+  "seoTitle": "Luz 'Add Water' Encendida aunque el Tanque Está Lleno: Cómo Solucionarlo (en 5 Minutos sin Herramientas) | hieloencasa.com",
+  "metaDescription": "Resuelve en 5 minutos y sin herramientas el fallo de la luz Add Water encendida con el depósito lleno purgando burbujas de aire y destrabando el flotador.",
+  "excerpt": "Cuando el indicador Add Water se activa pese a tener agua hasta la línea MAX, el problema suele ser una burbuja de aire en la bomba o un flotador pegado. Aprende a destrabarlo en 5 minutos sin desarmar nada.",
+  "quickAnswer": "Si la alerta **Add Water** sigue encendida con el tanque lleno, el fallo responde casi siempre a una burbuja de aire en la microbomba, un flotador magnético pegado por sarro o la malla de succión obstruida. Para resolverlo en **5 minutos sin herramientas**, drena una taza de agua por el tapón inferior para purgar la línea, frota el filtro del fondo con los dedos y reinicia pulsando el botón principal **5 segundos**.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic editorial kitchen and beverage appliance photography, Detailed close-up focusing on hands scooping fresh crunchy ice into an insulated tumbler: clean close-up troubleshooting view of a modern countertop ice maker control panel and water reservoir causas y solucion en 5 minutos, on a covered outdoor patio buffet table beside chilled lemonade and summer glassware, soft diffused architectural LED under-cabinet lighting in a modern kitchen. Photorealistic ice crystals, authentic brushed metal and glass materials, no text, no letters, no brand logos, no watermarks.",
+    "prompt": "High-angle 45-degree workbench/tabletop perspective on 28mm lens: realistic scene illustrating 'Luz 'Add Water' Encendida aunque el Tanque Está Lleno: Cómo Solucionarlo (en 5 Minutos sin Herramientas)' (luz add water encendida con tanque lleno causas y solucion en 5 minutos) for hieloencasa.com, featuring equipment in graphite gray with subtle amber indicator details, inside a bright contemporary apartment with minimalist decor, warm afternoon daylight with crisp metallic and fabric textures. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Luz 'Add Water' Encendida aunque el Tanque Está Lleno: Cómo Solucionarlo (en 5 Minutos sin Herramientas)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Comprender a fondo **luz 'add water' encendida aunque el tanque está lleno: cómo solucionarlo (en 5 minutos sin herramientas)** te permite sacar el máximo rendimiento a tu máquina de hielo de sobremesa, ahorrar electricidad y elegir el equipo adecuado en **Amazon Estados Unidos**. El principio técnico clave reside en **purgar burbuja de aire (airlock) en la manguera de la bomba o limpiar el flotador magnético**, un factor que influye directamente tanto en la calidad del hielo de cada mañana como cuando recibes invitados en casa."
+      "text": "Acabas de llenar el depósito de tu máquina de hielo hasta la marca **MAX**, pulsas el botón de arranque para enfriar las bebidas de la tarde y, tras apenas treinta segundos de zumbido, el equipo se detiene en seco encendiendo el testigo rojo **Add Water**. Este fallo es la consulta más habitual en nuestra [sección de solución de problemas y reparación de máquinas de hielo](/solucion-de-problemas-y-reparacion/), y la buena noticia es que casi nunca significa que la bomba o la placa electrónica estén quemadas. En la gran mayoría de unidades de sobremesa, desde compactas de **26 lb/24h** hasta modelos nugget de **44 lb/24h**, el bloqueo obedece a un fenómeno físico simple dentro del conducto de admisión que puedes destrabar en **5 minutos sin usar un solo destornillador**."
     },
     {
       "type": "h2",
-      "text": "Explicación técnica clara: qué ocurre realmente y cómo medirlo"
+      "text": "Las 3 causas físicas que engañan al detector de agua en un depósito lleno"
     },
     {
       "type": "p",
-      "text": "En condiciones reales de cocina (`68 °F a 78 °F`), el desempeño gira en torno a **diagnóstico visual de sensores, bomba de agua, flujo de aire y drenaje**. A diferencia del fabricador lento de un refrigerador convencional (que apenas entrega 3 a 4 libras por día y suele absorber olores del congelador), una máquina de sobremesa bien ajustada optimiza **purgar burbuja de aire (airlock) en la manguera de la bomba o limpiar el flotador magnético** para producir hielo limpio y constante en pocos minutos."
-    },
-    {
-      "type": "callout",
-      "variant": "fabricante",
-      "title": "Dato Clave para tu Cocina",
-      "text": "• Principio fundamental: Purgar burbuja de aire (airlock) en la manguera de la bomba o limpiar el flotador magnético.\n• Métrica que debes vigilar: Diagnóstico visual de sensores, bomba de agua, flujo de aire y drenaje.\n• Equipos que mejor lo resuelven en Amazon EE. UU.: Kit Descalcificador Affresh, Silonn SLIM01, EUHOMY Nugget 34 lb y Frigidaire 44 lb."
-    },
-    {
-      "type": "h2",
-      "text": "Impacto en el uso diario vs reuniones en casa"
-    },
-    {
-      "type": "p",
-      "text": "Cada hogar utiliza el hielo de manera distinta entre semana y el fin de semana. Así cambia lo que debes priorizar según tu escenario:"
+      "text": "Las máquinas de hielo portátiles determinan si hay caudal disponible mediante dos mecanismos: un **interruptor de flotador magnético** (*reed switch*) alojado en la base o un sensor que mide si la bomba logra llenar la bandeja superior en menos de **90 segundos**. Cuando necesitas [ajustar el sensor de agua en modelos compactos EUHOMY y Silonn](/solucion-de-problemas-y-reparacion/luz-add-water-encendida-con-tanque-lleno-en-modelos-euhomy-y-silonn/) o destrabar un sistema de extrusión, siempre encontrarás uno de estos tres obstáculos bloqueando la lectura: una burbuja de aire en el impulsor (*airlock*), biopelícula viscosa que retiene el flotador abajo o aire atrapado bajo la malla microperforada. Una vez resuelto, aplicar [hábitos preventivos para que el error Add Water no reaparezca](/solucion-de-problemas-y-reparacion/luz-add-water-encendida-con-tanque-lleno-prevencion-para-que-no-vuelva/) mantendrá el flujo estable todo el año."
     },
     {
       "type": "table",
-      "caption": "Comparativa práctica para Luz 'Add Water' Encendida aunque el Tanque Está Lleno: Cómo Solucionarlo (en 5 Minutos sin Herramientas): Uso Diario vs Reuniones en Casa",
       "headers": [
-        "Escenario en Casa",
-        "Qué Conviene Priorizar",
-        "Tipo de Máquina Recomendada en Amazon"
+        "Síntoma que observas y escuchas",
+        "Causa técnica exacta",
+        "Solución inmediata sin herramientas",
+        "Tiempo estimado"
       ],
       "rows": [
         [
-          "**Uso Diario (Iced Coffee, Agua y Vasos Térmicos)**",
-          "Recuperar tu producción diaria de hielo en minutos sin visitas técnicas; ruido bajo (<43 dB) y tamaño cómodo bajo alacena de 18\".",
-          "[EUHOMY Nugget 34 lb](/resenas-maquinas-de-hielo/euhomy-nugget-ice-maker-34lb-resena-opiniones-amazon/) o [Silonn SLIM01 26 lb](/resenas-maquinas-de-hielo/silonn-slim01-bullet-26lb-resena-opiniones-amazon/)"
+          "La bomba zumba 15–30 segundos pero no sube agua a la bandeja superior y salta Add Water",
+          "Bolsa de aire (airlock) atrapada en la cámara del impulsor centrífugo",
+          "Purga gravitatoria abriendo 3 segundos el tapón de drenaje inferior con el tanque lleno",
+          "2 minutos"
         ],
         [
-          "**Uso Diario Intensivo Familiar (4+ Personas)**",
-          "Autonomía alta de agua con Side Tank, filtro antical y acceso rápido sin abrir tapa superior.",
-          "[GE Profile Opal 2.0 + Side Tank](/resenas-maquinas-de-hielo/ge-profile-opal-2-0-side-tank-resena-opiniones-amazon/)"
+          "La luz Add Water se enciende al instante de pulsar On/Off sin que la bomba intente arrancar",
+          "Flotador magnético pegado en posición baja por sarro o biofilm",
+          "Agitar suavemente el vástago del flotador con el dedo limpio bajo el agua tibia",
+          "1 minuto"
         ],
         [
-          "**Reuniones en Casa, Cenas y Barbacoas (10–30 Invitados)**",
-          "Resolver imprevistos rápido justo antes de que lleguen los invitados a casa; producción de 40–45 lb/24h y lotes pre-guardados en congelador.",
-          "[Frigidaire Gallery 44 lb](/resenas-maquinas-de-hielo/frigidaire-gallery-nugget-44lb-resena-opiniones-amazon/) o [EUHOMY 40 lb Clear Square](/resenas-maquinas-de-hielo/euhomy-clear-square-40lb-resena-opiniones-amazon/)"
+          "El chorro que sube a la bandeja es muy débil y se corta a mitad del primer ciclo",
+          "Tensión superficial o pelusa obstruyendo la malla del microfiltro inferior",
+          "Retirar el capuchón filtrante del fondo, frotarlo bajo el grifo y recolocarlo sumergido",
+          "2 minutos"
         ]
-      ]
+      ],
+      "caption": "Diagnóstico rápido del error Add Water según el síntoma al encender"
     },
     {
       "type": "h2",
-      "text": "Guía paso a paso para aplicarlo correctamente en casa"
+      "text": "Protocolo de 5 minutos sin herramientas para apagar la luz Add Water"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Revisa el agua y la ubicación en tu encimera",
-          "text": "Utiliza agua potable filtrada (entre 40 y 120 ppm de TDS) y verifica que la máquina esté nivelada, lejos de fuentes de calor y con 10–15 cm de ventilación libre en sus rejillas laterales."
+          "name": "Paso 1 (Minuto 1): Purga de aire por el tapón inferior",
+          "text": "Con el depósito lleno de agua, coloca la máquina junto al fregadero, destapa el tapón de drenaje inferior durante 3 segundos para que la presión de la columna de agua arrastre cualquier burbuja alojada en la bomba y vuelve a cerrarlo firmemente."
         },
         {
-          "name": "Ajusta el ciclo según el uso del día",
-          "text": "Para recuperar tu producción diaria de hielo en minutos sin visitas técnicas, enciende la máquina 15–20 minutos antes de preparar tus bebidas. Si se acerca una reunión para resolver imprevistos rápido justo antes de que lleguen los invitados a casa, comienza a recolectar canastas en bolsas o contenedor hermético con anticipación."
+          "name": "Paso 2 (Minuto 2): Liberación manual del filtro y del flotador",
+          "text": "Saca la canasta de hielo, mete la mano limpia hasta el fondo de la cubeta, da tres toques suaves sobre la rejilla plástica de succión para romper la tensión superficial de las microburbujas y mueve verticalmente el anillo del flotador si es accesible."
         },
         {
-          "name": "Mantén el evaporador y sensores libres de cal",
-          "text": "Realiza un enjuague semanal de depósito y una descalcificación mensual con ácido cítrico alimentario o limpiador seguro para níquel para mantener el nivel de ruido bajo y la producción intacta."
+          "name": "Paso 3 (Minuto 3): Cebado forzado mediante el modo de autolimpieza",
+          "text": "Con la máquina en espera (Standby), mantén presionado el botón Clean o el botón On/Off durante 5 segundos; el modo de limpieza acciona la bomba de agua a máxima potencia sin encender aún el compresor, expulsando el aire remanente."
+        },
+        {
+          "name": "Paso 4 (Minutos 4 y 5): Reinicio de memoria y arranque del ciclo de hielo",
+          "text": "Cuando veas fluir agua de forma continua hacia la bandeja o el cilindro superior durante 30 segundos, detén el modo limpieza, desenchufa el equipo 60 segundos para borrar el código de fallo de la placa y enciéndelo normalmente."
         }
       ]
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes que reducen el rendimiento o suben el ruido"
+      "text": "Por qué el agua recién servida a alta presión provoca falsos bloqueos"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Encajonar la máquina sin salida de aire caliente:** pegar las rejillas a la pared o a una cafetera caliente eleva los decibelios del ventilador y alarga cada ciclo hasta un 35 %.",
-        "**Usar agua muy dura directamente del grifo sin descalcificar:** el carbonato de calcio forma una capa aislante en las varillas o hace chirriar el tornillo extrusor en las máquinas de hielo tipo nugget.",
-        "**Dejar agua estancada varios días cuando no se usa:** si sales de viaje o terminas una fiesta, vacía por el tapón inferior en 30 segundos y deja la tapa ligeramente abierta hasta que seque."
-      ]
+      "type": "callout",
+      "variant": "tip",
+      "text": "Si rellenas el tanque directamente desde un grifo con aireador a máxima presión, el agua entra saturada de millones de microburbujas de oxígeno. Al activar la bomba de inmediato, esas microburbujas coalescen dentro de las aspas del impulsor magnético y forman una cámara de gas que gira en vacío sin capacidad de succión. Llena siempre el depósito con una jarra dejando resbalar el agua por la pared lateral para evitar la cavitación inicial.",
+      "title": "El truco de la jarra para evitar burbujas en la microbomba"
     },
     {
       "type": "cta",
-      "text": "¿Buscas la máquina de hielo exacta según precio, tamaño o nivel de ruido? Consulta ahora a nuestro Asesor IA de HieloEnCasa.com."
+      "text": "¿Tu máquina sigue marcando falta de agua o buscas un modelo con depósito más accesible y fiable? Consulta ahora al Asesor IA del portal o revisa las máquinas mejor valoradas en las tarjetas de Amazon de esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es el punto clave sobre luz 'add water' encendida aunque el tanque está lleno: cómo solucionarlo (en 5 minutos sin herramientas)?",
-      "a": "Lo esencial radica en purgar burbuja de aire (airlock) en la manguera de la bomba o limpiar el flotador magnético. Controlar este aspecto mejora de inmediato tanto recuperar tu producción diaria de hielo en minutos sin visitas técnicas como el rendimiento al resolver imprevistos rápido justo antes de que lleguen los invitados a casa."
+      "q": "¿Es recomendable llenar el tanque por encima de la línea MAX para apagar la luz Add Water?",
+      "a": "No. Si rellenas por encima de la línea MAX, el agua desborda hacia la canasta de hielo, sumerge la bandeja basculante en modelos de cubitos bala como la Silonn SLIM01 o la EUHOMY 26 lb/24h y bloquea el giro del mecanismo sin solucionar la burbuja de la bomba."
     },
     {
-      "q": "¿Influye esto en la elección entre máquina de cubitos o máquina de hielo nugget?",
-      "a": "Sí. Las máquinas de cubitos bala (26 lb, <US$95) son más simples, ligeras y silenciosas (<41 dB), mientras que las de hielo nugget masticable y las de cubo cuadrado cristalino (34–45 lb) ofrecen mejor experiencia en café frío, cócteles y reuniones."
+      "q": "¿Cómo distingo si la bomba tiene una burbuja de aire o si se ha quemado?",
+      "a": "Si al activar el modo de autolimpieza o al encender la máquina escuchas un zumbido suave y continuo en la parte baja trasera pero no sube agua, el motor de la bomba funciona y solo está descebado por aire. Si el silencio es total tras liberar el flotador, la bomba puede estar averiada."
     },
     {
-      "q": "¿Qué accesorios baratos en Amazon ayudan a mejorar este aspecto?",
-      "a": "Los tres complementos más útiles son una jarra filtrante para evitar sarro, un limpiador descalcificador apto para níquel (como Affresh u Opal Cleaner) y un contenedor hermético con pala para guardar reservas en el congelador."
-    }
-  ],
-  "sources": [
-    {
-      "label": "U.S. FDA – Food Code & Ice Hygiene Guidelines",
-      "url": "https://www.fda.gov/food"
-    },
-    {
-      "label": "ENERGY STAR – Ice Makers & Home Appliances",
-      "url": "https://www.energystar.gov/"
+      "q": "¿Puedo usar un poco de agua tibia para destrabar el sensor Add Water?",
+      "a": "Sí, siempre que no supere los 35 °C. El agua tibia disuelve de inmediato cualquier película de grasa, biofilm o cristal de cal que mantenga pegado el anillo magnético del interruptor de nivel en la base del reservorio."
     }
   ],
   "related": [
-    "/solucion-de-problemas-y-reparacion/",
-    "/solucion-de-problemas-y-reparacion/hielo-se-queda-pegado-en-varillas-o-formando-bloque-causas-y-solucion-en-5-minutos/",
-    "/solucion-de-problemas-y-reparacion/hielo-se-queda-pegado-en-varillas-o-formando-bloque-en-modelos-euhomy-y-silonn/",
-    "/maquinas-por-uso-presupuesto-y-espacio/mejores-maquinas-de-hielo-para-uso-diario-en-casa/"
+    "/solucion-de-problemas-y-reparacion/como-reclamar-garantia-de-1-ano-fabricante-usa-causas-y-solucion-en-5-minutos/",
+    "/solucion-de-problemas-y-reparacion/como-reclamar-garantia-de-1-ano-fabricante-usa-despues-de-limpiar-o-guardar/",
+    "/solucion-de-problemas-y-reparacion/luz-add-water-encendida-con-tanque-lleno-en-modelos-euhomy-y-silonn/",
+    "/solucion-de-problemas-y-reparacion/luz-add-water-encendida-con-tanque-lleno-prevencion-para-que-no-vuelva/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/luz-add-water-encendida-con-tanque-lleno-causas-y-solucion-en-5-minutos.webp"
 }

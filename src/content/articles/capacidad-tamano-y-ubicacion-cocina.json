@@ -3,159 +3,119 @@
   "pillar": "capacidad-tamano-y-ubicacion-cocina",
   "path": "/capacidad-tamano-y-ubicacion-cocina/",
   "isPillar": true,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "capacidad lb 24h y tamano de maquinas de hielo bajo gabinete",
   "title": "Capacidad Real (lb/24h), Tamaño Bajo Gabinete y Ubicación en la Cocina",
-  "seoTitle": "Capacidad Real (lb/24h), Tamaño Bajo Gabinete y Ubicación en la Cocina | HieloEnCasa.com",
-  "metaDescription": "Guía completa de cálculo exacto de producción real en libras por día, medidas para caber bajo alacenas estándar de 18 pulgadas en EE. UU. y espacio libre de ventilación del compresor. Compara cubitos y hielo nugget por precio, capacidad, tamaño y nivel de ruido en Amazon EE. UU.",
-  "excerpt": "Explora las 115 guías sobre cálculo exacto de producción real en libras por día, medidas para caber bajo alacenas estándar de 18 pulgadas en EE. UU. y espacio libre de ventilación del compresor evaluando precio, lb/24h, medidas bajo gabinete y decibelios para uso diario o reuniones.",
-  "quickAnswer": "En esta sección reunimos 115 guías especializadas sobre cálculo exacto de producción real en libras por día, medidas para caber bajo alacenas estándar de 18 pulgadas en EE. UU. y espacio libre de ventilación del compresor. Comparamos máquinas de cubitos y de hielo tipo nugget según su precio en dólares, capacidad real (26 a 55 lb/24h), tamaño bajo gabinetes de 18 pulgadas y nivel de ruido (35 a 48 dB), detallando cuál conviene para uso diario o reuniones en casa.",
-  "readingMinutes": 8,
+  "seoTitle": "Capacidad Real (lb/24h), Tamaño Bajo Gabinete y Ubicación en la Cocina | hieloencasa.com",
+  "metaDescription": "Guía de capacidad real en lb/24h frente a canasta, medidas en pulgadas bajo gabinete estándar de 18\" y holgura de ventilación para tu máquina de hielo.",
+  "excerpt": "Evita errores de instalación y falsas expectativas de volumen: aprende a calcular cuántos vasos rinde una máquina de 26 a 44 lb/día, por qué importa la canasta de 1.5 a 3 lb y cómo ventilar el chasis.",
+  "quickAnswer": "La capacidad nominal (**26 a 44 lb/24h**) mide la producción teórica continua en laboratorio a **70 °F**, pero en el uso real tu límite inmediato lo marca la canasta interna de **1.5 a 3 lb**, ya que el sensor infrarrojo detiene el ciclo al llenarse. Para instalarla en cocinas de EE. UU., verifica que la altura sea menor a **17 pulgadas** (bajo alacenas de **18 pulgadas**) y deja **2 a 5 pulgadas** de ventilación lateral.",
+  "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial kitchen and beverage appliance photography, Wide interior editorial view of a welcoming kitchen island prepared for a weekend family gathering: a modern American kitchen counter showing a compact countertop ice maker fitting neatly beneath an 18-inch upper cabinet with proper side airflow space, on a light oak apartment kitchen counter with a filtered water pitcher and mint leaves, sunlit patio door light creating refreshing summer highlights on chilled drinks. Photorealistic ice crystals, authentic brushed metal and glass materials, no text, no letters, no brand logos, no watermarks.",
+    "prompt": "Dynamic action-ready placement on clean counter surface with subtle reflections: realistic scene illustrating 'Capacidad Real (lb/24h), Tamaño Bajo Gabinete y Ubicación en la Cocina' (capacidad lb 24h y tamano de maquinas de hielo bajo gabinete) for hieloencasa.com, featuring equipment in matte charcoal black with brushed aluminum accents, in a well-organized domestic utility area with natural plants nearby, soft overcast window light with rich matte contrast. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Capacidad Real (lb/24h), Tamaño Bajo Gabinete y Ubicación en la Cocina"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Bienvenido al hub especializado de **Capacidad Real (lb/24h), Tamaño Bajo Gabinete y Ubicación en la Cocina** en **HieloEnCasa.com**. Aquí organizamos todas nuestras guías sobre **cálculo exacto de producción real en libras por día, medidas para caber bajo alacenas estándar de 18 pulgadas en EE. UU. y espacio libre de ventilación del compresor**, diseñadas bajo una arquitectura estricta sin canibalización para ayudarte a elegir la máquina de hielo de sobremesa exacta en **Amazon Estados Unidos (`amazon.com`)** o **Amazon España (`amazon.es`)**."
-    },
-    {
-      "type": "p",
-      "text": "Ya sea que busques **[las mejores máquinas de hielo tipo nugget masticables](/mejores-maquinas-hielo-nugget/mejores-maquinas-de-hielo-nugget-sobremesa-amazon/)**, quieras comparar **[las mejores máquinas de cubitos rápidos y cubo cristalino](/mejores-maquinas-cubitos-de-hielo/mejores-maquinas-de-cubitos-de-hielo-sobremesa-amazon/)**, resolver el duelo **[GE Profile Opal 2.0 vs Frigidaire Gallery Nugget 44 lb](/comparativas-maquinas-de-hielo/ge-profile-opal-2-0-side-tank-vs-frigidaire-gallery-nugget-44lb/)** o elegir entre **[modelos silenciosos para uso diario](/maquinas-por-uso-presupuesto-y-espacio/mejores-maquinas-de-hielo-para-uso-diario-en-casa/)** y **[equipos de alta capacidad para reuniones en casa](/maquinas-por-uso-presupuesto-y-espacio/mejores-maquinas-de-hielo-para-reuniones-y-fiestas-en-casa/)**, cada artículo evalúa datos reales de precio, capacidad, tamaño y ruido."
+      "text": "Uno de los malentendidos más habituales al recibir una máquina de hielo comprada en Amazon Estados Unidos ocurre cuando el usuario lee **34 lb/24h** o **44 lb/24h** en la caja y espera encontrar una tolva gigantesca con treinta libras de hielo acumuladas de una sola vez. En realidad, ninguna máquina de sobremesa almacena su producción diaria completa: esa cifra indica cuánto hielo puede fabricar el compresor trabajando sin pausa durante veinticuatro horas si vacías el contenedor cada vez que se llena. Para entender cómo se traduce ese flujo en vasos servidos y espacio real en la mesada, consulta nuestra guía sobre [qué significa una capacidad de 33 a 38 lb/24h con tabla exacta de medidas en pulgadas y centímetros](/capacidad-tamano-y-ubicacion-cocina/que-significa-capacidad-33-a-38-libras-dia-guia-de-medidas-pulgadas-y-cm/)."
     },
     {
       "type": "h2",
-      "text": "Cómo comparamos cada modelo en Capacidad Real"
+      "text": "Capacidad de producción diaria (lb/24h) frente a capacidad real de la canasta (1.5 a 3 lb)"
     },
     {
       "type": "p",
-      "text": "En las **115 guías especializadas** de esta categoría analizamos sistemáticamente los cuatro criterios que definen una buena compra en Amazon EE. UU.: **1) Rango de precio real en dólares (`US$65` a `US$629`)**; **2) Capacidad diaria (`26 lb` a `55 lb/24h`) y minutos por ciclo**; **3) Tamaño físico en pulgadas y centímetros para caber bajo gabinetes de `18\"`**; y **4) Nivel de ruido real en decibelios (`35 dB` a `48 dB`)**."
+      "text": "Toda fabricadora de hielo portátil cuenta con un sensor óptico infrarrojo (*Ice Full Sensor*) situado en el borde superior de la cuba interna. Tan pronto los cubitos o pepitas nugget alcanzan la línea del haz infrarrojo —lo que ocurre al acumular entre **1.3 y 3 libras** según el tamaño del chasis—, el compresor entra en modo de espera y deja de producir hasta que retires hielo con la pala. Esta distinción es vital tanto al evaluar la [diferencia entre capacidad diaria y tamaño de la canasta en un apartamento pequeño](/capacidad-tamano-y-ubicacion-cocina/diferencia-capacidad-diaria-vs-capacidad-canasta-en-apartamento-pequeno/) como al calcular la [diferencia entre capacidad diaria y canasta cuando organizas reuniones y visitas en casa](/capacidad-tamano-y-ubicacion-cocina/diferencia-capacidad-diaria-vs-capacidad-canasta-cuando-organizas-reuniones/). Si instalas un rincón dedicado de bebidas de alto flujo, te resultará clave revisar también [cuándo vale la pena una capacidad de 40 a 48 lb/24h para una barra de café o home bar](/capacidad-tamano-y-ubicacion-cocina/que-significa-capacidad-40-a-48-libras-dia-para-barra-de-cafe-o-bebidas/), donde una canasta de **2.7 a 3 libras** permite llenar de **7 a 10 vasos grandes de 16 oz** de una sola tanda sin esperar al siguiente ciclo."
+    },
+    {
+      "type": "h2",
+      "text": "Equivalencias reales de producción, canasta y holgura en la encimera"
     },
     {
       "type": "table",
-      "caption": "Guías destacadas dentro de Capacidad Real",
       "headers": [
-        "Guía Especializada en HieloEnCasa.com",
-        "Acceso Directo"
+        "Rango Nominal (lb/24h)",
+        "Capacidad de Canasta Interna",
+        "Vasos Inmediatos (Canasta Llena)",
+        "Altura Típica y Ubicación bajo Gabinete (18\")"
       ],
       "rows": [
         [
-          "Qué Significa Realmente 26 lb/24h en una Máquina de Hielo en Apartamentos Pequeños y Estudios",
-          "[Leer guía completa](/capacidad-tamano-y-ubicacion-cocina/que-significa-capacidad-26-libras-24-horas-en-apartamento-pequeno/)"
+          "26 a 26.5 lb/24h (Compactas Bala: Silonn SLIM01 / EUHOMY 26 lb)",
+          "1.3 a 1.5 libras por llenado",
+          "3 a 4 vasos de 16 oz al instante (o ~1 lb producida cada hora)",
+          "11.5\" a 12.8\" de alto · Sobran más de 5\" libres para abrir la tapa superior sin moverla"
         ],
         [
-          "Qué Significa Realmente 26 lb/24h en una Máquina de Hielo en Cocinas Familiares de Uso Diario",
-          "[Leer guía completa](/capacidad-tamano-y-ubicacion-cocina/que-significa-capacidad-26-libras-24-horas-en-cocina-familiar-estandar/)"
+          "33 a 38 lb/24h (Nugget Estándar: Silonn 33 lb / EUHOMY 34 lb / GE Opal 2.0)",
+          "1.8 a 3.0 libras por llenado",
+          "5 a 8 vasos de 16 oz al instante (~1.4 a 1.6 lb producidas por hora)",
+          "13\" a 16.5\" de alto · Verifica si abre por cajón frontal (Opal 2.0) o tapa superior abatible"
         ],
         [
-          "Qué Significa Realmente 26 lb/24h en una Máquina de Hielo en una Estación de Café o Home Bar",
-          "[Leer guía completa](/capacidad-tamano-y-ubicacion-cocina/que-significa-capacidad-26-libras-24-horas-para-barra-de-cafe-o-bebidas/)"
-        ],
-        [
-          "Qué Significa Realmente 26 lb/24h en una Máquina de Hielo al Planificar Reuniones y Visitas en Casa",
-          "[Leer guía completa](/capacidad-tamano-y-ubicacion-cocina/que-significa-capacidad-26-libras-24-horas-cuando-organizas-reuniones/)"
-        ],
-        [
-          "Qué Significa Realmente 26 lb/24h en una Máquina de Hielo con Tabla Exacta en Pulgadas y Centímetros",
-          "[Leer guía completa](/capacidad-tamano-y-ubicacion-cocina/que-significa-capacidad-26-libras-24-horas-guia-de-medidas-pulgadas-y-cm/)"
-        ],
-        [
-          "Capacidad de 33 a 38 lb/24h: Cuántos Vasos Reales Produce al Día en Apartamentos Pequeños y Estudios",
-          "[Leer guía completa](/capacidad-tamano-y-ubicacion-cocina/que-significa-capacidad-33-a-38-libras-dia-en-apartamento-pequeno/)"
-        ],
-        [
-          "Capacidad de 33 a 38 lb/24h: Cuántos Vasos Reales Produce al Día en Cocinas Familiares de Uso Diario",
-          "[Leer guía completa](/capacidad-tamano-y-ubicacion-cocina/que-significa-capacidad-33-a-38-libras-dia-en-cocina-familiar-estandar/)"
-        ],
-        [
-          "Capacidad de 33 a 38 lb/24h: Cuántos Vasos Reales Produce al Día en una Estación de Café o Home Bar",
-          "[Leer guía completa](/capacidad-tamano-y-ubicacion-cocina/que-significa-capacidad-33-a-38-libras-dia-para-barra-de-cafe-o-bebidas/)"
-        ],
-        [
-          "Capacidad de 33 a 38 lb/24h: Cuántos Vasos Reales Produce al Día al Planificar Reuniones y Visitas en Casa",
-          "[Leer guía completa](/capacidad-tamano-y-ubicacion-cocina/que-significa-capacidad-33-a-38-libras-dia-cuando-organizas-reuniones/)"
-        ],
-        [
-          "Capacidad de 33 a 38 lb/24h: Cuántos Vasos Reales Produce al Día con Tabla Exacta en Pulgadas y Centímetros",
-          "[Leer guía completa](/capacidad-tamano-y-ubicacion-cocina/que-significa-capacidad-33-a-38-libras-dia-guia-de-medidas-pulgadas-y-cm/)"
-        ],
-        [
-          "Capacidad de 40 a 48 lb/24h: Cuándo Vale la Pena una Máquina Grande en Apartamentos Pequeños y Estudios",
-          "[Leer guía completa](/capacidad-tamano-y-ubicacion-cocina/que-significa-capacidad-40-a-48-libras-dia-en-apartamento-pequeno/)"
-        ],
-        [
-          "Capacidad de 40 a 48 lb/24h: Cuándo Vale la Pena una Máquina Grande en Cocinas Familiares de Uso Diario",
-          "[Leer guía completa](/capacidad-tamano-y-ubicacion-cocina/que-significa-capacidad-40-a-48-libras-dia-en-cocina-familiar-estandar/)"
-        ],
-        [
-          "Capacidad de 40 a 48 lb/24h: Cuándo Vale la Pena una Máquina Grande en una Estación de Café o Home Bar",
-          "[Leer guía completa](/capacidad-tamano-y-ubicacion-cocina/que-significa-capacidad-40-a-48-libras-dia-para-barra-de-cafe-o-bebidas/)"
-        ],
-        [
-          "Capacidad de 40 a 48 lb/24h: Cuándo Vale la Pena una Máquina Grande al Planificar Reuniones y Visitas en Casa",
-          "[Leer guía completa](/capacidad-tamano-y-ubicacion-cocina/que-significa-capacidad-40-a-48-libras-dia-cuando-organizas-reuniones/)"
-        ],
-        [
-          "Capacidad de 40 a 48 lb/24h: Cuándo Vale la Pena una Máquina Grande con Tabla Exacta en Pulgadas y Centímetros",
-          "[Leer guía completa](/capacidad-tamano-y-ubicacion-cocina/que-significa-capacidad-40-a-48-libras-dia-guia-de-medidas-pulgadas-y-cm/)"
+          "40 a 55 lb/24h (Gran Volumen: Frigidaire EFIC235 / Placas 24 Cubos)",
+          "2.5 a 3.5 libras por llenado",
+          "7 a 10 vasos de 16 oz al instante (~1.8 a 2.2 lb producidas por hora)",
+          "15.5\" a 17.2\" de alto · Ideal para extremos de encimera, islas de cocina o carritos de bar abiertos"
         ]
-      ]
+      ],
+      "caption": "Rendimiento práctico en vasos y requisitos de espacio por rango de capacidad en cocinas de EE. UU."
     },
     {
       "type": "callout",
-      "variant": "etiqueta",
-      "title": "Doble Veredicto: Uso Diario vs Reuniones en Casa",
-      "text": "Todas nuestras guías explican con claridad si un modelo conviene más para el uso diario (café frío, vasos térmicos de 40 oz, agua fresca y bajo ruido en cocina abierta) o para reuniones en casa (cócteles, barbacoas y fiestas de 10 a 35 invitados), incluyendo enlaces directos de afiliado a Amazon EE. UU. (hieloencasa-20) y Amazon España (hieloencasa-21)."
+      "variant": "aviso",
+      "text": "Jamás encajones una máquina de hielo dentro de un mueble cerrado o pegada a la pared: el condensador expulsa aire caliente por las rejillas laterales y traseras. Si no dejas de 2 a 5 pulgadas libres alrededor, el aire caliente recircula, la producción cae a la mitad y el compresor se sobrecalienta.",
+      "title": "Regla de oro de las pulgadas de ventilación lateral y trasera"
     },
     {
       "type": "h2",
-      "text": "3 pasos rápidos para acertar con tu máquina de hielo de sobremesa"
+      "text": "Pasos para medir y elegir la ubicación perfecta en tu cocina"
     },
     {
-      "type": "ol",
+      "type": "steps",
       "items": [
-        "**Define tu tipo de hielo favorito:** elige **hielo tipo nugget** (masticable, poroso y suave como la [GE Profile Opal 2.0](/resenas-maquinas-de-hielo/ge-profile-opal-2-0-side-tank-resena-opiniones-amazon/) o la [EUHOMY Nugget 34 lb](/resenas-maquinas-de-hielo/euhomy-nugget-ice-maker-34lb-resena-opiniones-amazon/)) para *iced coffee*, refrescos y masticar sin dañar dientes; **cubitos tipo bala** ([Silonn SLIM01 26 lb](/resenas-maquinas-de-hielo/silonn-slim01-bullet-26lb-resena-opiniones-amazon/)) si buscas hielo en solo 6 minutos por menos de US$95; o **cubos cuadrados cristalinos** ([EUHOMY 40 lb Clear Square](/resenas-maquinas-de-hielo/euhomy-clear-square-40lb-resena-opiniones-amazon/)) para whisky y reuniones largas.",
-        "**Verifica el espacio bajo tus alacenas:** en Estados Unidos la altura estándar entre encimera y gabinete superior es de `18 pulgadas (45.7 cm)`. Mide tu hueco disponible y recuerda dejar `4 a 6 pulgadas` libres a los lados para que el compresor respire en silencio.",
-        "**Calcula según uso diario o reuniones:** para 1–3 personas a diario bastan `26 a 34 lb/24h` silenciosas (`<43 dB`); si organizas cenas o parrillas frecuentes, apunta a `38–45 lb/24h` y apóyate en un contenedor hermético de congelador para acumular lotes desde la víspera."
+        {
+          "name": "1. Mide la altura neta desde la encimera hasta el faldón del gabinete superior",
+          "text": "Usa una cinta métrica teniendo en cuenta cualquier tira LED o moldura inferior de la alacena. Si tienes las 18 pulgadas estándar de EE. UU., una máquina de tapa superior no debe superar las 14.5 pulgadas cerrada, o bien debe contar con cajón deslizante frontal."
+        },
+        {
+          "name": "2. Comprueba la profundidad útil (24 a 25 pulgadas estándar) y la cercanía al tomacorriente GFCI",
+          "text": "Coloca el equipo a no más de 4 pies de un enchufe de pared con protección GFCI de 115V para no usar cables de extensión delgados, dejando espacio trasero para el radio de curvatura del cable y las mangueras de drenaje."
+        },
+        {
+          "name": "3. Ubícala lejos de hornos, lavavajillas o ventanas con sol directo y cerca del fregadero",
+          "text": "Situar la máquina a un paso del lavaplatos pero alejada de la estufa reduce la temperatura ambiente de admisión y permite descolgar la manguera trasera de desagüe directo a la tarja durante la limpieza semanal."
+        }
       ]
     },
     {
       "type": "cta",
-      "text": "¿Dudas entre dos máquinas de hielo de esta categoría? Abre nuestro Asesor de Hielo IA en vivo y recibe la recomendación exacta para tu cocina y presupuesto."
+      "text": "Consulta nuestras guías de medidas en pulgadas y centímetros, pide ayuda al Asesor IA para validar si un modelo cabe en tu rincón de cocina y revisa las tarjetas de Amazon en la página para ver su disponibilidad actual."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué máquinas destacan dentro de Capacidad Real?",
-      "a": "En hielo nugget masticable sobresalen la GE Profile Opal 2.0 con Side Tank (gama alta), la Frigidaire Gallery de 44 lb (alta capacidad calidad-precio) y la EUHOMY / Silonn Nugget compacta (<US$270). En cubitos bala económicos lidera la Silonn SLIM01 de 26 lb (9 cubitos en 6 min), y en cubo cuadrado cristalino para fiestas destaca la EUHOMY 40 lb con pantalla LCD."
+      "q": "¿Cuántos vasos de bebida rinde realmente cada libra de hielo producida?",
+      "a": "Calculando unas 4 a 6 onzas de hielo por vaso mediano o grande (el tercio o la mitad del vaso), cada libra de hielo rinde entre 2.5 y 4 vasos bien servidos; por eso una canasta llena de 2.5 libras alcanza para unos 7 a 9 vasos inmediatos."
     },
     {
-      "q": "¿Qué diferencia real hay entre usarla a diario y usarla en reuniones en casa?",
-      "a": "En el uso diario priorizas bajo nivel de ruido (<43 dB), huella compacta bajo gabinete y autolimpieza sencilla. En reuniones en casa priorizas alta producción por hora (38 a 45 lb/24h), depósito de agua grande o tanque lateral y cubos densos o lotes pre-embolsados en el congelador."
+      "q": "¿Cómo detecta la máquina que la canasta de 1.5 a 3 libras ya está llena?",
+      "a": "El sensor funciona con un emisor y un receptor de luz infrarroja enfrentados en las paredes internas; cuando la montaña de hielo bloquea el haz de luz durante varios segundos consecutivos, la placa electrónica detiene el ciclo para evitar atascos en la salida."
     },
     {
-      "q": "¿Las máquinas de hielo de sobremesa necesitan instalación de plomería?",
-      "a": "No. Los modelos de sobremesa funcionan enchufándolos a una toma estándar de 115V y llenando manualmente su depósito con agua filtrada, por lo que puedes usarlos en cocinas, islas, oficinas, departamentos de alquiler o terrazas techadas."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Best Sellers in Countertop Ice Makers",
-      "url": "https://www.amazon.com/Best-Sellers-Appliances-Ice-Makers/zgbs/appliances/2399939011"
-    },
-    {
-      "label": "U.S. Department of Energy – Appliance Energy Efficiency",
-      "url": "https://www.energy.gov/energysaver/appliances-and-electronics"
+      "q": "¿Puedo colocar mi máquina de hielo dentro de un nicho para electrodomésticos o garage de encimera?",
+      "a": "Si la deslizas hacia adelante sobre la encimera cada vez que vas a encenderla para dejarle 3 pulgadas de respiración lateral y superior, sí; pero nunca la pongas a fabricar hielo dentro de un armario cerrado o sin holgura para expulsar el calor del condensador."
     }
   ],
   "related": [
-    "/capacidad-tamano-y-ubicacion-cocina/que-significa-capacidad-26-libras-24-horas-en-apartamento-pequeno/",
-    "/capacidad-tamano-y-ubicacion-cocina/que-significa-capacidad-26-libras-24-horas-en-cocina-familiar-estandar/",
-    "/capacidad-tamano-y-ubicacion-cocina/que-significa-capacidad-26-libras-24-horas-para-barra-de-cafe-o-bebidas/",
-    "/capacidad-tamano-y-ubicacion-cocina/que-significa-capacidad-26-libras-24-horas-cuando-organizas-reuniones/"
+    "/capacidad-tamano-y-ubicacion-cocina/que-significa-capacidad-33-a-38-libras-dia-guia-de-medidas-pulgadas-y-cm/",
+    "/capacidad-tamano-y-ubicacion-cocina/que-significa-capacidad-40-a-48-libras-dia-para-barra-de-cafe-o-bebidas/",
+    "/capacidad-tamano-y-ubicacion-cocina/diferencia-capacidad-diaria-vs-capacidad-canasta-en-apartamento-pequeno/",
+    "/capacidad-tamano-y-ubicacion-cocina/diferencia-capacidad-diaria-vs-capacidad-canasta-cuando-organizas-reuniones/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": "/img/ambiente/cat-capacidad-tamano-y-ubicacion-cocina.webp"
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-26",
+  "imageUrl": "/img/articulos/capacidad-tamano-y-ubicacion-cocina.webp"
 }

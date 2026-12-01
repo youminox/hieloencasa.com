@@ -4,139 +4,128 @@
   "path": "/solucion-de-problemas-y-reparacion/ciclo-autolimpieza-no-arranca-al-pulsar-boton-despues-de-limpiar-o-guardar/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "ciclo autolimpieza no arranca al pulsar boton despues de limpiar o guardar",
   "title": "Por Qué No Entra en Modo Self-Clean al Mantener Pulsado el Botón (Después de Descalcificar o Guardarla)",
-  "seoTitle": "Por Qué No Entra en Modo Self-Clean al Mantener Pulsad | HieloEnCasa.com",
-  "metaDescription": "Guía práctica sobre Por Qué No Entra en Modo Self-Clean al Mantener Pulsado el Botón (Después de D: en la mayoría de modelos debe estar en modo Standby (enchufada pe. Consejos para uso diario, reuniones en casa y modelos en Amazon EE. UU.",
-  "excerpt": "Descubre en la mayoría de modelos debe estar en modo Standby (enchufada pero sin fabricar hielo) antes de pulsar 5 s y cómo aplicarlo para recuperar tu producción diaria de hielo en minutos sin visitas técnicas o para resolver imprevistos rápido justo antes de que lleguen los invitados a casa, comparando cubitos y hielo nugget.",
-  "quickAnswer": "Respecto a por qué no entra en modo self-clean al mantener pulsado el botón (después de descalcificar o guardarla), la clave técnica es en la mayoría de modelos debe estar en modo Standby (enchufada pero sin fabricar hielo) antes de pulsar 5 s. En el uso diario permite recuperar tu producción diaria de hielo en minutos sin visitas técnicas, mientras que en reuniones en casa facilita resolver imprevistos rápido justo antes de que lleguen los invitados a casa. Entre los modelos mejor preparados en Amazon EE. UU. destacan Kit Descalcificador Affresh, Silonn SLIM01, EUHOMY Nugget 34 lb y Frigidaire 44 lb.",
-  "readingMinutes": 8,
+  "seoTitle": "Por Qué No Entra en Modo Self-Clean al Mantener Pulsado el Botón (Después de Descalcificar o Guardarla) | hieloencasa.com",
+  "metaDescription": "Qué hacer si el botón Self-Clean no arranca después de descalcificar o guardar tu máquina de hielo: purga de aire en bomba y limpieza del flotador.",
+  "excerpt": "Resuelve el bloqueo del ciclo de autolimpieza tras usar ácido cítrico o sacar el equipo del armario eliminando burbujas de aire en la bomba y sarro en el flotador.",
+  "quickAnswer": "Si el ciclo `Self-Clean` no arranca justo después de descalcificar o de sacar la máquina del armario, la causa suele ser una **bolsa de aire (*airlock*) en la bomba tras vaciar los tubos de drenaje**, escamas de sarro sueltas que bloquean el **flotador magnético de nivel (`ADD WATER`)** o humedad sobre el panel táctil que lo descalibra. Retira y limpia la malla del fondo, purga durante **2 segundos** las mangueras traseras con el depósito lleno y desenchufa el equipo **60 segundos** para recalibrar el botón táctil.",
+  "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial kitchen and beverage appliance photography, Front studio angle highlighting brushed stainless steel finish, transparent viewing window and ice basket: clean close-up troubleshooting view of a modern countertop ice maker control panel and water reservoir despues de limpiar o guardar, on a quiet home office refreshment corner next to a stoneware mug and sparkling water, clean bright editorial culinary studio lighting with authentic shadows. Photorealistic ice crystals, authentic brushed metal and glass materials, no text, no letters, no brand logos, no watermarks.",
+    "prompt": "Wide environmental domestic interior shot on 24mm lens: realistic scene illustrating 'Por Qué No Entra en Modo Self-Clean al Mantener Pulsado el Botón (Después de Descalcificar o Guardarla)' (ciclo autolimpieza no arranca al pulsar boton despues de limpiar o guardar) for hieloencasa.com, featuring equipment in matte charcoal black with brushed aluminum accents, in a well-organized domestic utility area with natural plants nearby, warm golden-hour morning sunlight streaming through a window. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Por Qué No Entra en Modo Self-Clean al Mantener Pulsado el Botón (Después de Descalcificar o Guardarla)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Comprender a fondo **por qué no entra en modo self-clean al mantener pulsado el botón (después de descalcificar o guardarla)** te permite sacar el máximo rendimiento a tu máquina de hielo de sobremesa, ahorrar electricidad y elegir el equipo adecuado en **Amazon Estados Unidos**. El principio técnico clave reside en **en la mayoría de modelos debe estar en modo Standby (enchufada pero sin fabricar hielo) antes de pulsar 5 s**, un factor que influye directamente tanto en la calidad del hielo de cada mañana como cuando recibes invitados en casa."
+      "text": "Acabas de terminar un primer ciclo de descalcificación con ácido cítrico y quieres iniciar un segundo ciclo `Self-Clean` solo con agua limpia para enjuagar el circuito —o bien acabas de sacar la máquina de su caja tras varios meses guardada—, mantienes pulsado el botón de autolimpieza y el equipo se niega a arrancar. Cuando el fallo ocurre **inmediatamente después de vaciar el depósito o tras una temporada de inactividad**, el problema casi nunca está en tu forma de pulsar el botón, sino en una alteración física dentro del sumidero: escamas de cal sueltas que han trabado el flotador de nivel, una burbuja de aire (*airlock*) tras abrir los tapones de drenaje o condensación en la membrana táctil. En nuestro [centro de solución de problemas y reparación](/solucion-de-problemas-y-reparacion/) explicamos cómo restaurar el circuito hidráulico paso a paso."
     },
     {
       "type": "h2",
-      "text": "Explicación técnica clara: qué ocurre realmente y cómo medirlo"
+      "text": "Qué Bloquea el Arranque de Self-Clean Justo Después de Drenar el Descalcificador o Sacar la Máquina del Armario"
     },
     {
       "type": "p",
-      "text": "En condiciones reales de cocina (`68 °F a 78 °F`), el desempeño gira en torno a **diagnóstico visual de sensores, bomba de agua, flujo de aire y drenaje**. A diferencia del fabricador lento de un refrigerador convencional (que apenas entrega 3 a 4 libras por día y suele absorber olores del congelador), una máquina de sobremesa bien ajustada optimiza **en la mayoría de modelos debe estar en modo Standby (enchufada pero sin fabricar hielo) antes de pulsar 5 s** para producir hielo limpio y constante en pocos minutos."
-    },
-    {
-      "type": "callout",
-      "variant": "fabricante",
-      "title": "Dato Clave para tu Cocina",
-      "text": "• Principio fundamental: En la mayoría de modelos debe estar en modo Standby (enchufada pero sin fabricar hielo) antes de pulsar 5 s.\n• Métrica que debes vigilar: Diagnóstico visual de sensores, bomba de agua, flujo de aire y drenaje.\n• Equipos que mejor lo resuelven en Amazon EE. UU.: Kit Descalcificador Affresh, Silonn SLIM01, EUHOMY Nugget 34 lb y Frigidaire 44 lb."
-    },
-    {
-      "type": "h2",
-      "text": "Impacto en el uso diario vs reuniones en casa"
-    },
-    {
-      "type": "p",
-      "text": "Cada hogar utiliza el hielo de manera distinta entre semana y el fin de semana. Así cambia lo que debes priorizar según tu escenario:"
+      "text": "Al vaciar una **GE Profile Opal 2.0 (38 lb/24h)**, una **Frigidaire Gallery EFIC235 (44 lb/24h)** o una **Silonn Chewable Nugget (33 lb/24h)** por los tubos traseros o el tapón inferior de silicona, toda la columna de agua sale de la bomba centrífuga. Al volver a llenar el depósito para el ciclo de enjuague, una burbuja de aire queda atrapada en el codo de aspiración e impide que el agua llegue al sensor conductivo o al interruptor de flotador, manteniendo a la placa en estado de `ADD WATER` invisible o bloqueado. Además, el ácido cítrico desprende láminas de carbonato cálcico que se alojan bajo el pequeño flotador magnético del sumidero. Si necesitas repasar la combinación estándar de teclas, consulta nuestro [diagnóstico de por qué no entra en modo Self-Clean en 5 minutos](/solucion-de-problemas-y-reparacion/ciclo-autolimpieza-no-arranca-al-pulsar-boton-causas-y-solucion-en-5-minutos/) o revisa cómo limpiar la [agua turbia o espuma durante el ciclo de hielo en GE Profile Opal y Frigidaire Gallery](/solucion-de-problemas-y-reparacion/agua-turbia-o-espuma-durante-ciclo-hielo-en-modelos-ge-opal-y-frigidaire/)."
     },
     {
       "type": "table",
-      "caption": "Comparativa práctica para Por Qué No Entra en Modo Self-Clean al Mantener Pulsado el Botón (Después de Descalcificar o Guardarla): Uso Diario vs Reuniones en Casa",
       "headers": [
-        "Escenario en Casa",
-        "Qué Conviene Priorizar",
-        "Tipo de Máquina Recomendada en Amazon"
+        "Escenario exacto",
+        "Componente bloqueado internamente",
+        "Síntoma en la máquina",
+        "Solución directa"
       ],
       "rows": [
         [
-          "**Uso Diario (Iced Coffee, Agua y Vasos Térmicos)**",
-          "Recuperar tu producción diaria de hielo en minutos sin visitas técnicas; ruido bajo (<43 dB) y tamaño cómodo bajo alacena de 18\".",
-          "[EUHOMY Nugget 34 lb](/resenas-maquinas-de-hielo/euhomy-nugget-ice-maker-34lb-resena-opiniones-amazon/) o [Silonn SLIM01 26 lb](/resenas-maquinas-de-hielo/silonn-slim01-bullet-26lb-resena-opiniones-amazon/)"
+          "Al intentar el 2.º ciclo (enjuague) tras vaciar tubos",
+          "Bolsa de aire (airlock) en la cámara de la bomba y sensor de nivel",
+          "La luz ADD WATER no se apaga aunque el tanque esté en MAX",
+          "Destapar tubos traseros 2 segundos con el tanque lleno para purgar aire"
         ],
         [
-          "**Uso Diario Intensivo Familiar (4+ Personas)**",
-          "Autonomía alta de agua con Side Tank, filtro antical y acceso rápido sin abrir tapa superior.",
-          "[GE Profile Opal 2.0 + Side Tank](/resenas-maquinas-de-hielo/ge-profile-opal-2-0-side-tank-resena-opiniones-amazon/)"
+          "Inmediatamente después de descalcificar agua dura",
+          "Escamas de sarro desprendidas bajo el flotador magnético (reed switch)",
+          "El botón CLEAN pita o no responde porque detecta tanque vacío",
+          "Retirar malla del sumidero, enjuagar residuos y mover el flotador manualmente"
         ],
         [
-          "**Reuniones en Casa, Cenas y Barbacoas (10–30 Invitados)**",
-          "Resolver imprevistos rápido justo antes de que lleguen los invitados a casa; producción de 40–45 lb/24h y lotes pre-guardados en congelador.",
-          "[Frigidaire Gallery 44 lb](/resenas-maquinas-de-hielo/frigidaire-gallery-nugget-44lb-resena-opiniones-amazon/) o [EUHOMY 40 lb Clear Square](/resenas-maquinas-de-hielo/euhomy-clear-square-40lb-resena-opiniones-amazon/)"
+          "Al sacar la máquina tras meses guardada en seco",
+          "Impulsor de la bomba pegado por película mineral seca o biofilm antiguo",
+          "El panel entra en CLEAN 3 segundos y se apaga o zumba sin mover agua",
+          "Remojar el depósito 20 minutos con agua tibia (40 °C) antes de pulsar CLEAN"
+        ],
+        [
+          "Tras lavar el exterior de la máquina con esponja húmeda",
+          "Condensación o humedad bajo la lámina Mylar del panel táctil LED",
+          "El botón táctil pierde sensibilidad en pulsaciones largas de 3–5 s",
+          "Secar el panel, desenchufar 10 minutos para recalibrar capacitancia y pulsar"
         ]
-      ]
+      ],
+      "caption": "Fallos post-limpieza y post-almacenamiento que impiden activar el ciclo Self-Clean"
     },
     {
       "type": "h2",
-      "text": "Guía paso a paso para aplicarlo correctamente en casa"
+      "text": "Protocolo en 4 Pasos para Destrabar el Ciclo de Enjuague o Despertar la Máquina Tras Guardarla"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Revisa el agua y la ubicación en tu encimera",
-          "text": "Utiliza agua potable filtrada (entre 40 y 120 ppm de TDS) y verifica que la máquina esté nivelada, lejos de fuentes de calor y con 10–15 cm de ventilación libre en sus rejillas laterales."
+          "name": "Paso 1: Limpieza de escamas sueltas en la rejilla y el flotador del sumidero",
+          "text": "Retira el filtro de malla del fondo del depósito (en **Opal 2.0**, **Silonn** o **EUHOMY**) y pasa un paño húmedo por la cavidad donde se aloja el flotador blanco de nivel. Tras el primer ciclo ácido, suelen acumularse allí fragmentos de cal que impiden que el imán del flotador suba al llenar con agua limpia."
         },
         {
-          "name": "Ajusta el ciclo según el uso del día",
-          "text": "Para recuperar tu producción diaria de hielo en minutos sin visitas técnicas, enciende la máquina 15–20 minutos antes de preparar tus bebidas. Si se acerca una reunión para resolver imprevistos rápido justo antes de que lleguen los invitados a casa, comienza a recolectar canastas en bolsas o contenedor hermético con anticipación."
+          "name": "Paso 2: Purga hidráulica de los tubos de drenaje traseros o tapón inferior",
+          "text": "Con el depósito lleno de agua limpia hasta la línea `MAX`, si tu máquina tiene tubos traseros (**GE Profile Opal 2.0**, **Frigidaire Gallery EFIC235**, **EUHOMY Nugget**), desengánchalos un instante a la altura de la encimera y quita el tapón solo **1 a 2 segundos** hasta que el agua desplace la burbuja de aire; vuelve a taparlos de inmediato."
         },
         {
-          "name": "Mantén el evaporador y sensores libres de cal",
-          "text": "Realiza un enjuague semanal de depósito y una descalcificación mensual con ácido cítrico alimentario o limpiador seguro para níquel para mantener el nivel de ruido bajo y la producción intacta."
+          "name": "Paso 3: Baño tibio de 15 minutos si la máquina estuvo guardada meses",
+          "text": "Si el equipo estuvo almacenado desde el verano pasado, vierte **1 litro de agua tibia (entre 35 °C y 40 °C)** en el tanque y espera **15 minutos** antes de enchufarlo. Ese calor suave disuelve los cristales minerales secos que bloquean el eje cerámico de la bomba de **12 V**."
+        },
+        {
+          "name": "Paso 4: Recalibración del panel táctil mediante desconexión eléctrica",
+          "text": "En las pantallas capacitivas, el microcontrolador calibra la sensibilidad táctil en el instante exacto en que enchufas el aparato. Si limpiaste el frontal con un paño húmedo mientras estaba enchufado, el sensor queda descalibrado: desenchúfalo **60 segundos**, seca bien el frontal, enchúfalo y mantén pulsado `CLEAN` de **3 a 5 segundos**."
         }
       ]
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes que reducen el rendimiento o suben el ruido"
+      "text": "Por Qué Debes Esperar 3 Minutos Entre Ciclos si el Compresor Llegó a Encenderse"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Encajonar la máquina sin salida de aire caliente:** pegar las rejillas a la pared o a una cafetera caliente eleva los decibelios del ventilador y alarga cada ciclo hasta un 35 %.",
-        "**Usar agua muy dura directamente del grifo sin descalcificar:** el carbonato de calcio forma una capa aislante en las varillas o hace chirriar el tornillo extrusor en las máquinas de hielo tipo nugget.",
-        "**Dejar agua estancada varios días cuando no se usa:** si sales de viaje o terminas una fiesta, vacía por el tapón inferior en 30 segundos y deja la tapa ligeramente abierta hasta que seque."
-      ]
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Si por error al terminar de drenar pulsaste el botón de hacer hielo (`ICE` o `POWER`) durante unos segundos antes de apagarlo para intentar poner el modo `Self-Clean`, la placa electrónica activa su **temporizador de protección de presión del compresor de 3 minutos**. Durante esos **180 segundos**, muchas placas integradas de **EUHOMY** y **Silonn** bloquean la entrada a modos secundarios de diagnóstico o autolimpieza. No fuerces el botón repetidamente: espera **3 minutos** en modo Standby o realiza un corte de corriente de **1 minuto** completo antes de iniciar el ciclo de enjuague.",
+      "title": "Aviso sobre el temporizador interno de protección de la placa PCB"
     },
     {
       "type": "cta",
-      "text": "¿Buscas la máquina de hielo exacta según precio, tamaño o nivel de ruido? Consulta ahora a nuestro Asesor IA de HieloEnCasa.com."
+      "text": "¿Necesitas renovar tu máquina de hielo por un modelo moderno con drenaje rápido y autolimpieza confiable? Consulta a nuestro Asesor IA o revisa el stock y disponibilidad actual en las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es el punto clave sobre por qué no entra en modo self-clean al mantener pulsado el botón (después de descalcificar o guardarla)?",
-      "a": "Lo esencial radica en en la mayoría de modelos debe estar en modo Standby (enchufada pero sin fabricar hielo) antes de pulsar 5 s. Controlar este aspecto mejora de inmediato tanto recuperar tu producción diaria de hielo en minutos sin visitas técnicas como el rendimiento al resolver imprevistos rápido justo antes de que lleguen los invitados a casa."
+      "q": "¿Por qué el botón Self-Clean funcionó en el primer lavado con vinagre pero no arranca para el ciclo de enjuague?",
+      "a": "Porque al vaciar por completo el depósito tras el ciclo ácido entra aire en la tubería que va del sumidero a la bomba. Al rellenar con agua limpia, esa burbuja impide que el agua inunde la cámara del sensor de nivel o pueden haber quedado escamas de cal sueltas trabando el flotador magnético."
     },
     {
-      "q": "¿Influye esto en la elección entre máquina de cubitos o máquina de hielo nugget?",
-      "a": "Sí. Las máquinas de cubitos bala (26 lb, <US$95) son más simples, ligeras y silenciosas (<41 dB), mientras que las de hielo nugget masticable y las de cubo cuadrado cristalino (34–45 lb) ofrecen mejor experiencia en café frío, cócteles y reuniones."
+      "q": "¿Es seguro usar agua tibia para destrabar la bomba y el flotador después de guardar la máquina?",
+      "a": "El agua tibia entre 35 °C y 40 °C (tibia al tacto, nunca por encima de 45 °C) es totalmente segura para los depósitos de plástico ABS de grado alimentario y los tubos de silicona, y resulta muy eficaz para ablandar los restos de cal secos que traban el flotador o la bomba tras meses guardada."
     },
     {
-      "q": "¿Qué accesorios baratos en Amazon ayudan a mejorar este aspecto?",
-      "a": "Los tres complementos más útiles son una jarra filtrante para evitar sarro, un limpiador descalcificador apto para níquel (como Affresh u Opal Cleaner) y un contenedor hermético con pala para guardar reservas en el congelador."
-    }
-  ],
-  "sources": [
-    {
-      "label": "U.S. FDA – Food Code & Ice Hygiene Guidelines",
-      "url": "https://www.fda.gov/food"
-    },
-    {
-      "label": "ENERGY STAR – Ice Makers & Home Appliances",
-      "url": "https://www.energystar.gov/"
+      "q": "¿Cuántos ciclos de enjuague en modo Self-Clean debo hacer después de descalcificar?",
+      "a": "Debes realizar al menos 2 a 3 ciclos completos de Self-Clean solo con agua fresca y potable, vaciando el depósito por completo al terminar cada uno, para garantizar que no queden restos ácidos que alteren el sabor del hielo o generen espuma en la primera tanda."
     }
   ],
   "related": [
-    "/solucion-de-problemas-y-reparacion/",
-    "/solucion-de-problemas-y-reparacion/condensacion-excesiva-sudor-por-fuera-carcasa-causas-y-solucion-en-5-minutos/",
-    "/solucion-de-problemas-y-reparacion/condensacion-excesiva-sudor-por-fuera-carcasa-en-modelos-euhomy-y-silonn/",
-    "/maquinas-por-uso-presupuesto-y-espacio/mejores-maquinas-de-hielo-para-uso-diario-en-casa/"
+    "/solucion-de-problemas-y-reparacion/olor-caliente-o-electrico-en-primeros-ciclos-en-modelos-ge-opal-y-frigidaire/",
+    "/solucion-de-problemas-y-reparacion/ciclo-autolimpieza-no-arranca-al-pulsar-boton-causas-y-solucion-en-5-minutos/",
+    "/solucion-de-problemas-y-reparacion/ciclo-autolimpieza-no-arranca-al-pulsar-boton-prevencion-para-que-no-vuelva/",
+    "/solucion-de-problemas-y-reparacion/agua-turbia-o-espuma-durante-ciclo-hielo-en-modelos-ge-opal-y-frigidaire/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/ciclo-autolimpieza-no-arranca-al-pulsar-boton-despues-de-limpiar-o-guardar.webp"
 }

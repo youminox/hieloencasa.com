@@ -3,159 +3,118 @@
   "pillar": "solucion-de-problemas-y-reparacion",
   "path": "/solucion-de-problemas-y-reparacion/",
   "isPillar": true,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "solucion de problemas maquina de hielo sobremesa add water ice full",
   "title": "Solución de Problemas en Máquinas de Hielo: Luz Add Water, Ice Full y Ruidos",
-  "seoTitle": "Solución de Problemas en Máquinas de Hielo: Luz Add Water, Ice Full y Ruidos | HieloEnCasa.com",
-  "metaDescription": "Guía completa de diagnóstico rápido y reparación doméstica cuando la máquina marca cesta llena estando vacía, no bombea agua, chirría al extruir hielo nugget o produce cubos muy delgados. Compara cubitos y hielo nugget por precio, capacidad, tamaño y nivel de ruido en Amazon EE. UU.",
-  "excerpt": "Explora las 115 guías sobre diagnóstico rápido y reparación doméstica cuando la máquina marca cesta llena estando vacía, no bombea agua, chirría al extruir hielo nugget o produce cubos muy delgados evaluando precio, lb/24h, medidas bajo gabinete y decibelios para uso diario o reuniones.",
-  "quickAnswer": "En esta sección reunimos 115 guías especializadas sobre diagnóstico rápido y reparación doméstica cuando la máquina marca cesta llena estando vacía, no bombea agua, chirría al extruir hielo nugget o produce cubos muy delgados. Comparamos máquinas de cubitos y de hielo tipo nugget según su precio en dólares, capacidad real (26 a 55 lb/24h), tamaño bajo gabinetes de 18 pulgadas y nivel de ruido (35 a 48 dB), detallando cuál conviene para uso diario o reuniones en casa.",
+  "seoTitle": "Solución de Problemas en Máquinas de Hielo: Luz Add Water, Ice Full y Ruidos | hieloencasa.com",
+  "metaDescription": "Guía de diagnóstico para máquinas de hielo de sobremesa: corrige errores falsos de Add Water e Ice Full, purga aire en la bomba y elimina chirridos agudos.",
+  "excerpt": "Manual práctico de reparación rápida para máquinas de hielo portátiles: desbloqueo de sensores infrarrojos, eliminación de bolsas de aire tras el drenaje y solución a fallos de congelación o ruidos mecánicos.",
+  "quickAnswer": "Cuando una máquina marca Add Water con el tanque lleno, suele deberse a una burbuja de aire en la bomba magnética o sarro aislando las sondas de nivel. Si activa Ice Full con la canasta vacía, limpia los diodos infrarrojos laterales con un hisopo y evita la luz solar directa. Los chirridos agudos en modelos nugget revelan fricción cálcica entre el sinfín y el evaporador.",
   "readingMinutes": 8,
   "image": {
-    "prompt": "Realistic editorial kitchen and beverage appliance photography, Close-up lifestyle shot of espresso pouring over fresh countertop ice beside a sleek compact appliance: close-up of a modern countertop ice maker LED touch control panel showing status indicators in a well-lit kitchen diagnostic setting, on a spacious marble peninsula set with cold sodas and an insulated double-wall ice bucket, crisp natural morning window daylight with soft realistic reflections. Photorealistic ice crystals, authentic brushed metal and glass materials, no text, no letters, no brand logos, no watermarks.",
+    "prompt": "Corner-framed architectural interior shot with warm ambient daylight: realistic scene illustrating 'Solución de Problemas en Máquinas de Hielo: Luz Add Water, Ice Full y Ruidos' (solucion de problemas maquina de hielo sobremesa add water ice full) for hieloencasa.com, featuring equipment in matte charcoal black with brushed aluminum accents, on a solid oak workbench in a tidy modern home space, soft overcast window light with rich matte contrast. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Solución de Problemas en Máquinas de Hielo: Luz Add Water, Ice Full y Ruidos"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Bienvenido al hub especializado de **Solución de Problemas en Máquinas de Hielo: Luz Add Water, Ice Full y Ruidos** en **HieloEnCasa.com**. Aquí organizamos todas nuestras guías sobre **diagnóstico rápido y reparación doméstica cuando la máquina marca cesta llena estando vacía, no bombea agua, chirría al extruir hielo nugget o produce cubos muy delgados**, diseñadas bajo una arquitectura estricta sin canibalización para ayudarte a elegir la máquina de hielo de sobremesa exacta en **Amazon Estados Unidos (`amazon.com`)** o **Amazon España (`amazon.es`)**."
-    },
-    {
-      "type": "p",
-      "text": "Ya sea que busques **[las mejores máquinas de hielo tipo nugget masticables](/mejores-maquinas-hielo-nugget/mejores-maquinas-de-hielo-nugget-sobremesa-amazon/)**, quieras comparar **[las mejores máquinas de cubitos rápidos y cubo cristalino](/mejores-maquinas-cubitos-de-hielo/mejores-maquinas-de-cubitos-de-hielo-sobremesa-amazon/)**, resolver el duelo **[GE Profile Opal 2.0 vs Frigidaire Gallery Nugget 44 lb](/comparativas-maquinas-de-hielo/ge-profile-opal-2-0-side-tank-vs-frigidaire-gallery-nugget-44lb/)** o elegir entre **[modelos silenciosos para uso diario](/maquinas-por-uso-presupuesto-y-espacio/mejores-maquinas-de-hielo-para-uso-diario-en-casa/)** y **[equipos de alta capacidad para reuniones en casa](/maquinas-por-uso-presupuesto-y-espacio/mejores-maquinas-de-hielo-para-reuniones-y-fiestas-en-casa/)**, cada artículo evalúa datos reales de precio, capacidad, tamaño y ruido."
+      "text": "Encender la máquina un sábado por la tarde, llenar el tanque hasta el borde y descubrir diez minutos después que el panel detiene todo con el indicador **Add Water** o **Ice Full** encendido es una de las frustraciones más frecuentes en cocinas domésticas. La gran mayoría de estos bloqueos en modelos como la **EUHOMY Countertop Ice Maker 26 lb/24h**, la **Silonn SLIM01** o la **Frigidaire Gallery EFIC235 (44 lb/24h)** no obedecen a placas electrónicas quemadas, sino a lecturas erróneas de sensores ópticos y sondas hidráulicas afectadas por burbujas de aire o películas minerales. Antes de tramitar una garantía, aplicar un protocolo de verificación rápida —incluyendo el diagnóstico cuando [la máquina de hielo enciende y mueve agua pero no congela en 5 minutos](/solucion-de-problemas-y-reparacion/maquina-enciende-pero-no-congela-hielo-causas-y-solucion-en-5-minutos/)— permite destrabar más del **85 %** de las paradas operativas sin usar herramientas."
     },
     {
       "type": "h2",
-      "text": "Cómo comparamos cada modelo en Solución de Problemas en Máquinas de Hielo: Luz Add Water, Ice Full y Ruidos"
-    },
-    {
-      "type": "p",
-      "text": "En las **115 guías especializadas** de esta categoría analizamos sistemáticamente los cuatro criterios que definen una buena compra en Amazon EE. UU.: **1) Rango de precio real en dólares (`US$65` a `US$629`)**; **2) Capacidad diaria (`26 lb` a `55 lb/24h`) y minutos por ciclo**; **3) Tamaño físico en pulgadas y centímetros para caber bajo gabinetes de `18\"`**; y **4) Nivel de ruido real en decibelios (`35 dB` a `48 dB`)**."
+      "text": "Tabla de Diagnóstico Rápido: Alertas del Panel, Ruidos y Fallos Térmicos"
     },
     {
       "type": "table",
-      "caption": "Guías destacadas dentro de Solución de Problemas en Máquinas de Hielo: Luz Add Water, Ice Full y Ruidos",
       "headers": [
-        "Guía Especializada en HieloEnCasa.com",
-        "Acceso Directo"
+        "Síntoma o Alerta LED",
+        "Componente Afectado",
+        "Causa Técnica Principal",
+        "Acción Correctiva Inmediata"
       ],
       "rows": [
         [
-          "Luz 'Add Water' Encendida aunque el Tanque Está Lleno: Cómo Solucionarlo (en 5 Minutos sin Herramientas)",
-          "[Leer guía completa](/solucion-de-problemas-y-reparacion/luz-add-water-encendida-con-tanque-lleno-causas-y-solucion-en-5-minutos/)"
+          "Luz Add Water fija con tanque lleno",
+          "Bomba magnética o sonda de nivel",
+          "Bolsa de aire (airlock) tras drenar o uso de agua destilada 0 ppm",
+          "Soplar/purgar manguera de drenaje o añadir una pizca de sal/agua filtrada"
         ],
         [
-          "Luz 'Add Water' Encendida aunque el Tanque Está Lleno: Cómo Solucionarlo (en Modelos EUHOMY, Silonn y Compactas)",
-          "[Leer guía completa](/solucion-de-problemas-y-reparacion/luz-add-water-encendida-con-tanque-lleno-en-modelos-euhomy-y-silonn/)"
+          "Luz Ice Full con canasta vacía",
+          "Diodos infrarrojos (emisor y receptor)",
+          "Condensación, sarro opaco en lentes o rayo de sol directo sobre la tapa",
+          "Limpiar ambos sensores laterales con hisopo y reubicar lejos de ventanas"
         ],
         [
-          "Luz 'Add Water' Encendida aunque el Tanque Está Lleno: Cómo Solucionarlo (en GE Profile Opal y Frigidaire Gallery)",
-          "[Leer guía completa](/solucion-de-problemas-y-reparacion/luz-add-water-encendida-con-tanque-lleno-en-modelos-ge-opal-y-frigidaire/)"
+          "Chirrido agudo (squeaking) continuo",
+          "Sinfín de acero y cilindro evaporador",
+          "Incrustación cálcica creando fricción metal-hielo en máquinas nugget",
+          "Ejecutar ciclo descalcificador doble con ácido cítrico o limpiador Nickel-Safe"
         ],
         [
-          "Luz 'Add Water' Encendida aunque el Tanque Está Lleno: Cómo Solucionarlo (Después de Descalcificar o Guardarla)",
-          "[Leer guía completa](/solucion-de-problemas-y-reparacion/luz-add-water-encendida-con-tanque-lleno-despues-de-limpiar-o-guardar/)"
-        ],
-        [
-          "Luz 'Add Water' Encendida aunque el Tanque Está Lleno: Cómo Solucionarlo (y Cómo Evitar que Vuelva a Ocurrir)",
-          "[Leer guía completa](/solucion-de-problemas-y-reparacion/luz-add-water-encendida-con-tanque-lleno-prevencion-para-que-no-vuelva/)"
-        ],
-        [
-          "Error 'Ice Full' con la Canasta Vacía: Limpieza y Sombra del Sensor Infrarrojo (en 5 Minutos sin Herramientas)",
-          "[Leer guía completa](/solucion-de-problemas-y-reparacion/luz-ice-full-encendida-con-canasta-vacia-causas-y-solucion-en-5-minutos/)"
-        ],
-        [
-          "Error 'Ice Full' con la Canasta Vacía: Limpieza y Sombra del Sensor Infrarrojo (en Modelos EUHOMY, Silonn y Compactas)",
-          "[Leer guía completa](/solucion-de-problemas-y-reparacion/luz-ice-full-encendida-con-canasta-vacia-en-modelos-euhomy-y-silonn/)"
-        ],
-        [
-          "Error 'Ice Full' con la Canasta Vacía: Limpieza y Sombra del Sensor Infrarrojo (en GE Profile Opal y Frigidaire Gallery)",
-          "[Leer guía completa](/solucion-de-problemas-y-reparacion/luz-ice-full-encendida-con-canasta-vacia-en-modelos-ge-opal-y-frigidaire/)"
-        ],
-        [
-          "Error 'Ice Full' con la Canasta Vacía: Limpieza y Sombra del Sensor Infrarrojo (Después de Descalcificar o Guardarla)",
-          "[Leer guía completa](/solucion-de-problemas-y-reparacion/luz-ice-full-encendida-con-canasta-vacia-despues-de-limpiar-o-guardar/)"
-        ],
-        [
-          "Error 'Ice Full' con la Canasta Vacía: Limpieza y Sombra del Sensor Infrarrojo (y Cómo Evitar que Vuelva a Ocurrir)",
-          "[Leer guía completa](/solucion-de-problemas-y-reparacion/luz-ice-full-encendida-con-canasta-vacia-prevencion-para-que-no-vuelva/)"
-        ],
-        [
-          "Por Qué tu Máquina de Hielo Nugget Hace un Chirrido Agudo y Cómo Quitarlo (en 5 Minutos sin Herramientas)",
-          "[Leer guía completa](/solucion-de-problemas-y-reparacion/chirrido-fuerte-squeaking-maquina-hielo-nugget-causas-y-solucion-en-5-minutos/)"
-        ],
-        [
-          "Por Qué tu Máquina de Hielo Nugget Hace un Chirrido Agudo y Cómo Quitarlo (en Modelos EUHOMY, Silonn y Compactas)",
-          "[Leer guía completa](/solucion-de-problemas-y-reparacion/chirrido-fuerte-squeaking-maquina-hielo-nugget-en-modelos-euhomy-y-silonn/)"
-        ],
-        [
-          "Por Qué tu Máquina de Hielo Nugget Hace un Chirrido Agudo y Cómo Quitarlo (en GE Profile Opal y Frigidaire Gallery)",
-          "[Leer guía completa](/solucion-de-problemas-y-reparacion/chirrido-fuerte-squeaking-maquina-hielo-nugget-en-modelos-ge-opal-y-frigidaire/)"
-        ],
-        [
-          "Por Qué tu Máquina de Hielo Nugget Hace un Chirrido Agudo y Cómo Quitarlo (Después de Descalcificar o Guardarla)",
-          "[Leer guía completa](/solucion-de-problemas-y-reparacion/chirrido-fuerte-squeaking-maquina-hielo-nugget-despues-de-limpiar-o-guardar/)"
-        ],
-        [
-          "Por Qué tu Máquina de Hielo Nugget Hace un Chirrido Agudo y Cómo Quitarlo (y Cómo Evitar que Vuelva a Ocurrir)",
-          "[Leer guía completa](/solucion-de-problemas-y-reparacion/chirrido-fuerte-squeaking-maquina-hielo-nugget-prevencion-para-que-no-vuelva/)"
+          "Motor trabaja pero no forma hielo",
+          "Condensador, ventilador o válvula solenoide",
+          "Falta de ventilación perimetral (<15 cm) o válvula de deshielo trabada abierta",
+          "Separar 15 cm de la pared, aspirar rejilla y reiniciar tras 2 horas apagada"
         ]
-      ]
+      ],
+      "caption": "Mapa de síntomas comunes, origen mecánico o electrónico y solución inmediata en máquinas de sobremesa"
     },
     {
       "type": "callout",
-      "variant": "etiqueta",
-      "title": "Doble Veredicto: Uso Diario vs Reuniones en Casa",
-      "text": "Todas nuestras guías explican con claridad si un modelo conviene más para el uso diario (café frío, vasos térmicos de 40 oz, agua fresca y bajo ruido en cocina abierta) o para reuniones en casa (cócteles, barbacoas y fiestas de 10 a 35 invitados), incluyendo enlaces directos de afiliado a Amazon EE. UU. (hieloencasa-20) y Amazon España (hieloencasa-21)."
+      "variant": "fabricante",
+      "text": "Si acabas de sacar tu máquina de la caja o la moviste del comedor a la terraza inclinándola más de **45 grados**, el aceite lubricante del compresor puede desplazarse hacia las tuberías de refrigerante **R600a**. Conectar y arrancar el equipo de inmediato reduce la presión de compresión e impide que los dedos evaporadores bajen de **0 °C**. Deja reposar la unidad en posición completamente horizontal durante al menos **2 a 4 horas** antes de enchufarla para que el fluido regrese al cárter por gravedad.",
+      "title": "Regla de reposo vertical del refrigerante R600a tras mover el equipo"
     },
     {
       "type": "h2",
-      "text": "3 pasos rápidos para acertar con tu máquina de hielo de sobremesa"
+      "text": "Cómo Resolver el Chirrido Agudo en Sistemas Nugget y los Cubitos Frágiles en Modelos Compactos"
+    },
+    {
+      "type": "p",
+      "text": "Las tecnologías de congelación presentan desgastes mecánicos muy distintos según su arquitectura. En los sistemas extrusores de pepitas masticables, el sinfín helicoidal gira a bajas revoluciones raspando una capa de escarcha con tolerancias inferiores a **0.5 milímetros**; basta una fina costra de sarro para alterar esa holgura, originando una vibración armónica que explicamos al detalle en nuestra guía sobre [por qué tu máquina de hielo nugget hace un chirrido agudo en modelos GE Profile Opal y Frigidaire Gallery](/solucion-de-problemas-y-reparacion/chirrido-fuerte-squeaking-maquina-hielo-nugget-en-modelos-ge-opal-y-frigidaire/). Por el contrario, en máquinas de inmersión por ciclo, el problema suele manifestarse en la geometría de la pieza: cuando la temperatura ambiente de la cocina supera los **30 °C (86 °F)** o el condensador trasero acumula pelusa, ocurre exactamente lo analizado al revisar [por qué los cubitos salen muy delgados, pequeños o rotos en modelos EUHOMY y Silonn](/solucion-de-problemas-y-reparacion/cubitos-salen-muy-delgados-pequenos-o-rotos-en-modelos-euhomy-y-silonn/), obligando a limpiar el radiador y seleccionar el tamaño **Large** en el panel."
+    },
+    {
+      "type": "h2",
+      "text": "Procedimiento para Purgar un Airlock (Bolsa de Aire) y Resetear Sensores Ópticos"
     },
     {
       "type": "ol",
       "items": [
-        "**Define tu tipo de hielo favorito:** elige **hielo tipo nugget** (masticable, poroso y suave como la [GE Profile Opal 2.0](/resenas-maquinas-de-hielo/ge-profile-opal-2-0-side-tank-resena-opiniones-amazon/) o la [EUHOMY Nugget 34 lb](/resenas-maquinas-de-hielo/euhomy-nugget-ice-maker-34lb-resena-opiniones-amazon/)) para *iced coffee*, refrescos y masticar sin dañar dientes; **cubitos tipo bala** ([Silonn SLIM01 26 lb](/resenas-maquinas-de-hielo/silonn-slim01-bullet-26lb-resena-opiniones-amazon/)) si buscas hielo en solo 6 minutos por menos de US$95; o **cubos cuadrados cristalinos** ([EUHOMY 40 lb Clear Square](/resenas-maquinas-de-hielo/euhomy-clear-square-40lb-resena-opiniones-amazon/)) para whisky y reuniones largas.",
-        "**Verifica el espacio bajo tus alacenas:** en Estados Unidos la altura estándar entre encimera y gabinete superior es de `18 pulgadas (45.7 cm)`. Mide tu hueco disponible y recuerda dejar `4 a 6 pulgadas` libres a los lados para que el compresor respire en silencio.",
-        "**Calcula según uso diario o reuniones:** para 1–3 personas a diario bastan `26 a 34 lb/24h` silenciosas (`<43 dB`); si organizas cenas o parrillas frecuentes, apunta a `38–45 lb/24h` y apóyate en un contenedor hermético de congelador para acumular lotes desde la víspera."
+        "**Extracción del filtro de malla inferior:** Retira la canasta de hielo y localiza el pequeño tapón mallado en el fondo del depósito principal; extráelo con cuidado y enjuágalo bajo el chorro de agua para liberar burbujas retenidas por tensión superficial.",
+        "**Purga por gravedad de la línea de retorno:** Coloca la máquina cerca del borde del fregadero con el depósito lleno a la mitad y abre el tapón de drenaje inferior durante **2 segundos** hasta que salga un chorro continuo sin gorgoteos de aire.",
+        "**Corrección de conductividad eléctrica del agua:** Si llenaste una **GE Profile Opal 2.0** o una **Silonn 33 lb Nugget** con agua destilada pura y sigue marcando falta de agua, mezcla **250 ml de agua mineral o filtrada** para restablecer la lectura de los electrodos.",
+        "**Alineación y secado de lentes infrarrojos:** Pasa un bastoncillo de algodón humedecido en alcohol isopropílico por los dos pequeños visores oscuros enfrentados en las paredes interiores de la cámara para restablecer el haz óptico de **Ice Full**.",
+        "**Reinicio de microcontrolador (Hard Reset):** Desenchufa el cable de corriente durante **10 minutos completos** para descargar los capacitores de la placa lógica y borrar estados de fallo bloqueados en memoria."
       ]
     },
     {
       "type": "cta",
-      "text": "¿Dudas entre dos máquinas de hielo de esta categoría? Abre nuestro Asesor de Hielo IA en vivo y recibe la recomendación exacta para tu cocina y presupuesto."
+      "text": "¿Tu máquina presenta un código de parpadeo específico o estás evaluando reemplazarla por un modelo de nueva generación más silencioso? Pregunta a nuestro Asesor IA o consulta los modelos disponibles hoy en las tarjetas de Amazon de esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué máquinas destacan dentro de Solución de Problemas en Máquinas de Hielo: Luz Add Water, Ice Full y Ruidos?",
-      "a": "En hielo nugget masticable sobresalen la GE Profile Opal 2.0 con Side Tank (gama alta), la Frigidaire Gallery de 44 lb (alta capacidad calidad-precio) y la EUHOMY / Silonn Nugget compacta (<US$270). En cubitos bala económicos lidera la Silonn SLIM01 de 26 lb (9 cubitos en 6 min), y en cubo cuadrado cristalino para fiestas destaca la EUHOMY 40 lb con pantalla LCD."
+      "q": "¿Qué significa un clic metálico cada pocos minutos sin que el compresor arranque?",
+      "a": "Ese clic seguido de un zumbido breve indica que el relé térmico PTC está desconectando el compresor por sobrecalentamiento o bloqueo de presión. Desenchufa la máquina de inmediato, limpia con una brocha la rejilla trasera del ventilador, deja enfriar el equipo 45 minutos y conéctalo directamente a un tomacorriente de pared sin extensiones delgadas."
     },
     {
-      "q": "¿Qué diferencia real hay entre usarla a diario y usarla en reuniones en casa?",
-      "a": "En el uso diario priorizas bajo nivel de ruido (<43 dB), huella compacta bajo gabinete y autolimpieza sencilla. En reuniones en casa priorizas alta producción por hora (38 a 45 lb/24h), depósito de agua grande o tanque lateral y cubos densos o lotes pre-embolsados en el congelador."
+      "q": "¿Por qué el agua circula normalmente pero los dedos metálicos no se enfrían?",
+      "a": "Cuando la válvula solenoide de gas caliente (encargada de calentar los dedos metálicos unos segundos para soltar los cubitos) se queda trabada o recibe corriente continua, el evaporador nunca alcanza temperaturas bajo cero. Un reinicio eléctrico de 15 minutos suele destrabar el émbolo; si persiste, el solenoide requiere sustitución."
     },
     {
-      "q": "¿Las máquinas de hielo de sobremesa necesitan instalación de plomería?",
-      "a": "No. Los modelos de sobremesa funcionan enchufándolos a una toma estándar de 115V y llenando manualmente su depósito con agua filtrada, por lo que puedes usarlos en cocinas, islas, oficinas, departamentos de alquiler o terrazas techadas."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Best Sellers in Countertop Ice Makers",
-      "url": "https://www.amazon.com/Best-Sellers-Appliances-Ice-Makers/zgbs/appliances/2399939011"
-    },
-    {
-      "label": "U.S. Department of Energy – Appliance Energy Efficiency",
-      "url": "https://www.energy.gov/energysaver/appliances-and-electronics"
+      "q": "¿Puede la luz del sol que entra por la ventana activar por error la luz Ice Full?",
+      "a": "Sí. Los sensores de canasta llena funcionan mediante un haz de luz infrarroja entre ambos lados de la tina. La radiación solar directa contiene abundante espectro infrarrojo que satura el fotodiodo receptor o lo confunde al abrir la tapa, provocando paradas falsas de Ice Full a mitad del día."
     }
   ],
   "related": [
-    "/solucion-de-problemas-y-reparacion/luz-add-water-encendida-con-tanque-lleno-causas-y-solucion-en-5-minutos/",
-    "/solucion-de-problemas-y-reparacion/luz-add-water-encendida-con-tanque-lleno-en-modelos-euhomy-y-silonn/",
-    "/solucion-de-problemas-y-reparacion/luz-add-water-encendida-con-tanque-lleno-en-modelos-ge-opal-y-frigidaire/",
-    "/solucion-de-problemas-y-reparacion/luz-add-water-encendida-con-tanque-lleno-despues-de-limpiar-o-guardar/"
+    "/solucion-de-problemas-y-reparacion/chirrido-fuerte-squeaking-maquina-hielo-nugget-en-modelos-ge-opal-y-frigidaire/",
+    "/solucion-de-problemas-y-reparacion/maquina-enciende-pero-no-congela-hielo-causas-y-solucion-en-5-minutos/",
+    "/solucion-de-problemas-y-reparacion/maquina-enciende-pero-no-congela-hielo-despues-de-limpiar-o-guardar/",
+    "/solucion-de-problemas-y-reparacion/cubitos-salen-muy-delgados-pequenos-o-rotos-en-modelos-euhomy-y-silonn/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": "/img/ambiente/cat-solucion-de-problemas-y-reparacion.webp"
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-26",
+  "imageUrl": "/img/articulos/solucion-de-problemas-y-reparacion.webp"
 }

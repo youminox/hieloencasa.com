@@ -4,139 +4,122 @@
   "path": "/solucion-de-problemas-y-reparacion/luz-ice-full-encendida-con-canasta-vacia-en-modelos-ge-opal-y-frigidaire/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "luz ice full encendida con canasta vacia en modelos ge opal y frigidaire",
   "title": "Error 'Ice Full' con la Canasta Vacía: Limpieza y Sombra del Sensor Infrarrojo (en GE Profile Opal y Frigidaire Gallery)",
-  "seoTitle": "Error 'Ice Full' con la Canasta Vacía: Limpieza y Somb | HieloEnCasa.com",
-  "metaDescription": "Guía práctica sobre Error 'Ice Full' con la Canasta Vacía: Limpieza y Sombra del Sensor Infrarrojo: limpiar condensación o cal de los dos lentes LED laterales y apar. Consejos para uso diario, reuniones en casa y modelos en Amazon EE. UU.",
-  "excerpt": "Descubre limpiar condensación o cal de los dos lentes LED laterales y apartar de luz solar directa y cómo aplicarlo para recuperar tu producción diaria de hielo en minutos sin visitas técnicas o para resolver imprevistos rápido justo antes de que lleguen los invitados a casa, comparando cubitos y hielo nugget.",
-  "quickAnswer": "Respecto a error 'ice full' con la canasta vacía: limpieza y sombra del sensor infrarrojo (en ge profile opal y frigidaire gallery), la clave técnica es limpiar condensación o cal de los dos lentes LED laterales y apartar de luz solar directa. En el uso diario permite recuperar tu producción diaria de hielo en minutos sin visitas técnicas, mientras que en reuniones en casa facilita resolver imprevistos rápido justo antes de que lleguen los invitados a casa. Entre los modelos mejor preparados en Amazon EE. UU. destacan Kit Descalcificador Affresh, Silonn SLIM01, EUHOMY Nugget 34 lb y Frigidaire 44 lb.",
+  "seoTitle": "Error 'Ice Full' con la Canasta Vacía: Limpieza y Sombra del Sensor Infrarrojo (en GE Profile Opal y Frigidaire Gallery) | hieloencasa.com",
+  "metaDescription": "Resuelve el aviso Ice Full con cajón vacío en GE Profile Opal 2.0 y Frigidaire Gallery EFIC235 limpiando las ventanas ópticas superiores y la boca de caída.",
+  "excerpt": "En la GE Profile Opal 2.0 y la Frigidaire Gallery EFIC235, la nieve fina de hielo nugget y el sarro nublan los sensores rectangulares del cuello superior. Aprende a limpiarlos y despejar el conducto.",
+  "quickAnswer": "En la **GE Profile Opal 2.0 (38 lb/24h)** y la **Frigidaire Gallery EFIC235 (44 lb/24h)**, la alerta **Ice Full** con el cajón vacío salta cuando la escarcha fina o una neblina calcárea cubren las dos ventanillas infrarrojas del cuello superior, o cuando un puente de hielo tapona la boca del extrusor. Despeja la rampa de salida, limpia ambos sensores con microfibra húmeda y encaja el cajón a tope.",
   "readingMinutes": 7,
   "image": {
-    "prompt": "Realistic editorial kitchen and beverage appliance photography, Overhead flat-lay composition showcasing a countertop ice maker, scoop, chilled glassware and fresh citrus (35mm lens): clean close-up troubleshooting view of a modern countertop ice maker control panel and water reservoir en modelos ge opal y frigidaire, in a tidy modern kitchenette with subway tile backsplash and clean airflow space, soft diffused architectural LED under-cabinet lighting in a modern kitchen. Photorealistic ice crystals, authentic brushed metal and glass materials, no text, no letters, no brand logos, no watermarks.",
+    "prompt": "Side-profile technical detail shot on 85mm prime lens: realistic scene illustrating 'Error 'Ice Full' con la Canasta Vacía: Limpieza y Sombra del Sensor Infrarrojo (en GE Profile Opal y Frigidaire Gallery)' (luz ice full encendida con canasta vacia en modelos ge opal y frigidaire) for hieloencasa.com, featuring equipment in deep navy blue with satin metallic trim, in a bright family home interior with clean architectural lines, bright diffused skylight with soft natural shadows. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Error 'Ice Full' con la Canasta Vacía: Limpieza y Sombra del Sensor Infrarrojo (en GE Profile Opal y Frigidaire Gallery)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Comprender a fondo **error 'ice full' con la canasta vacía: limpieza y sombra del sensor infrarrojo (en ge profile opal y frigidaire gallery)** te permite sacar el máximo rendimiento a tu máquina de hielo de sobremesa, ahorrar electricidad y elegir el equipo adecuado en **Amazon Estados Unidos**. El principio técnico clave reside en **limpiar condensación o cal de los dos lentes LED laterales y apartar de luz solar directa**, un factor que influye directamente tanto en la calidad del hielo de cada mañana como cuando recibes invitados en casa."
+      "text": "En las dos máquinas de hielo tipo nugget más codiciadas del mercado estadounidense —la **GE Profile Opal 2.0 Countertop Nugget Ice Maker con Side Tank (38 lb/24h)** y la **Frigidaire Gallery Countertop Crunchy Chewable Nugget Ice Maker EFIC235 (44 lb/24h)**—, el hielo no cae desde una bandeja basculante, sino que es extruido a presión por un tornillo sinfín vertical y descargado a través de una **boca superior (ice chute)** hacia un cajón frontal deslizable. Debido a este diseño de caída vertical, los sensores que activan el aviso **Ice Full** (o el estado *Bin Full* en la app **SmartHQ**) no están dentro del cajón extraíble, sino ocultos en el cuello superior del chasis, justo debajo de la salida del extrusor. Por eso es posible extraer el cajón completamente vacío y ver que la máquina se niega a arrancar porque cree estar llena."
     },
     {
       "type": "h2",
-      "text": "Explicación técnica clara: qué ocurre realmente y cómo medirlo"
+      "text": "Por qué la nieve de hielo nugget y los puentes en la rampa bloquean el sensor"
     },
     {
       "type": "p",
-      "text": "En condiciones reales de cocina (`68 °F a 78 °F`), el desempeño gira en torno a **diagnóstico visual de sensores, bomba de agua, flujo de aire y drenaje**. A diferencia del fabricador lento de un refrigerador convencional (que apenas entrega 3 a 4 libras por día y suele absorber olores del congelador), una máquina de sobremesa bien ajustada optimiza **limpiar condensación o cal de los dos lentes LED laterales y apartar de luz solar directa** para producir hielo limpio y constante en pocos minutos."
-    },
-    {
-      "type": "callout",
-      "variant": "fabricante",
-      "title": "Dato Clave para tu Cocina",
-      "text": "• Principio fundamental: Limpiar condensación o cal de los dos lentes LED laterales y apartar de luz solar directa.\n• Métrica que debes vigilar: Diagnóstico visual de sensores, bomba de agua, flujo de aire y drenaje.\n• Equipos que mejor lo resuelven en Amazon EE. UU.: Kit Descalcificador Affresh, Silonn SLIM01, EUHOMY Nugget 34 lb y Frigidaire 44 lb."
-    },
-    {
-      "type": "h2",
-      "text": "Impacto en el uso diario vs reuniones en casa"
-    },
-    {
-      "type": "p",
-      "text": "Cada hogar utiliza el hielo de manera distinta entre semana y el fin de semana. Así cambia lo que debes priorizar según tu escenario:"
+      "text": "Durante la extrusión continua de pepitas porosas y masticables, siempre se desprende una pequeña fracción de polvillo fino de hielo (*snow* o escarcha pulverizada) junto con microgotas de agua rica en minerales. Con los días, esa neblina helada se adhiere a las dos **ventanillas rectangulares de los sensores infrarrojos** ubicadas a ambos lados del techo de la cavidad del cajón. Además, si la cocina está húmeda, tres o cuatro pepitas pueden soldarse entre sí justo en el labio de la rampa de caída formando un pequeño **puente de hielo** que tapa el haz óptico superior aunque el cajón inferior no tenga ni un solo gramo de hielo. Es un fenómeno habitual al [solucionar el aviso Ice Full después de descalcificar o guardar la unidad](/solucion-de-problemas-y-reparacion/luz-ice-full-encendida-con-canasta-vacia-despues-de-limpiar-o-guardar/), y su mantenimiento preventivo es tan importante como [evitar que vuelva a encenderse la alerta Add Water con el tanque lleno](/solucion-de-problemas-y-reparacion/luz-add-water-encendida-con-tanque-lleno-prevencion-para-que-no-vuelva/) o saber cómo [quitar el chirrido agudo del sinfín en máquinas de hielo nugget](/solucion-de-problemas-y-reparacion/chirrido-fuerte-squeaking-maquina-hielo-nugget-en-modelos-euhomy-y-silonn/)."
     },
     {
       "type": "table",
-      "caption": "Comparativa práctica para Error 'Ice Full' con la Canasta Vacía: Limpieza y Sombra del Sensor Infrarrojo (en GE Profile Opal y Frigidaire Gallery): Uso Diario vs Reuniones en Casa",
       "headers": [
-        "Escenario en Casa",
-        "Qué Conviene Priorizar",
-        "Tipo de Máquina Recomendada en Amazon"
+        "Modelo nugget y capacidad",
+        "Ubicación exacta de las ventanas infrarrojas",
+        "Causa específica del falso Ice Full",
+        "Solución técnica en menos de 5 minutos"
       ],
       "rows": [
         [
-          "**Uso Diario (Iced Coffee, Agua y Vasos Térmicos)**",
-          "Recuperar tu producción diaria de hielo en minutos sin visitas técnicas; ruido bajo (<43 dB) y tamaño cómodo bajo alacena de 18\".",
-          "[EUHOMY Nugget 34 lb](/resenas-maquinas-de-hielo/euhomy-nugget-ice-maker-34lb-resena-opiniones-amazon/) o [Silonn SLIM01 26 lb](/resenas-maquinas-de-hielo/silonn-slim01-bullet-26lb-resena-opiniones-amazon/)"
+          "GE Profile Opal 2.0 (38 lb/24h · Cajón frontal y SmartHQ)",
+          "Dos ventanillas rectangulares enfrentadas en el cuello superior interno, justo encima del borde del cajón deslizable",
+          "Polvillo de hielo nugget, película de cal o puente de hielo pegado en la boca metálica de descarga superior",
+          "Extraer el cajón, despejar la boca del chute con una cuchara plástica y limpiar ambas ventanillas con paño húmedo y jabón neutro"
         ],
         [
-          "**Uso Diario Intensivo Familiar (4+ Personas)**",
-          "Autonomía alta de agua con Side Tank, filtro antical y acceso rápido sin abrir tapa superior.",
-          "[GE Profile Opal 2.0 + Side Tank](/resenas-maquinas-de-hielo/ge-profile-opal-2-0-side-tank-resena-opiniones-amazon/)"
+          "GE Profile Opal 2.0 (Interferencia lumínica y microswitch)",
+          "Interior del compartimento iluminado por LED y sensor de cierre del cajón frontal",
+          "Reflejo interno o cajón frontal desplazado 2 mm hacia afuera activando estado de pausa/Bin Full",
+          "Atenuar la luz LED interna con el interruptor trasero (modo Night) y empujar el cajón hasta que encaje a ras del frontal"
         ],
         [
-          "**Reuniones en Casa, Cenas y Barbacoas (10–30 Invitados)**",
-          "Resolver imprevistos rápido justo antes de que lleguen los invitados a casa; producción de 40–45 lb/24h y lotes pre-guardados en congelador.",
-          "[Frigidaire Gallery 44 lb](/resenas-maquinas-de-hielo/frigidaire-gallery-nugget-44lb-resena-opiniones-amazon/) o [EUHOMY 40 lb Clear Square](/resenas-maquinas-de-hielo/euhomy-clear-square-40lb-resena-opiniones-amazon/)"
+          "Frigidaire Gallery EFIC235 (44 lb/24h · Acero y acrílico)",
+          "Paredes laterales superiores de la cavidad del contenedor, flanqueando la caída desde el cilindro evaporador",
+          "Vaho condensado y salpicaduras calcáreas sobre los lentes ópticos o reflejo de focos de encimera a través del cajón transparente",
+          "Frotar ambos lentes superiores con hisopo y agua tibia, secar con microfibra y evitar luz directa frontal sobre el cajón acrílico"
         ]
-      ]
+      ],
+      "caption": "Puntos exactos de bloqueo Ice Full en GE Profile Opal 2.0 y Frigidaire Gallery EFIC235"
     },
     {
       "type": "h2",
-      "text": "Guía paso a paso para aplicarlo correctamente en casa"
+      "text": "Protocolo de limpieza del cuello superior y rampa de descarga"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Revisa el agua y la ubicación en tu encimera",
-          "text": "Utiliza agua potable filtrada (entre 40 y 120 ppm de TDS) y verifica que la máquina esté nivelada, lejos de fuentes de calor y con 10–15 cm de ventilación libre en sus rejillas laterales."
+          "name": "Retira el cajón frontal y despeja la boca del extrusor (Ice Chute)",
+          "text": "Saca por completo el cajón transparente de tu GE Profile Opal 2.0 o Frigidaire Gallery EFIC235 y mira hacia el techo de la cavidad; pasa los dedos limpios o una espátula plástica por la boca de caída superior para derribar cualquier pepita de hielo que haya quedado puenteada en la salida."
         },
         {
-          "name": "Ajusta el ciclo según el uso del día",
-          "text": "Para recuperar tu producción diaria de hielo en minutos sin visitas técnicas, enciende la máquina 15–20 minutos antes de preparar tus bebidas. Si se acerca una reunión para resolver imprevistos rápido justo antes de que lleguen los invitados a casa, comienza a recolectar canastas en bolsas o contenedor hermético con anticipación."
+          "name": "Frota las dos ventanillas infrarrojas del techo lateral",
+          "text": "Con un paño de microfibra humedecido en agua tibia y una gota de jabón neutro (o un bastoncillo con agua tibia), limpia las dos pequeñas ventanas plásticas enfrentadas en la parte alta de las paredes interiores, retirando el velo blanco de calcio, y sécalas a fondo."
         },
         {
-          "name": "Mantén el evaporador y sensores libres de cal",
-          "text": "Realiza un enjuague semanal de depósito y una descalcificación mensual con ácido cítrico alimentario o limpiador seguro para níquel para mantener el nivel de ruido bajo y la producción intacta."
+          "name": "Ajusta el interruptor de luz interna y sombrea el frontal acrílico",
+          "text": "En la parte trasera de la GE Profile Opal 2.0, cambia temporalmente el selector de iluminación LED interna a la posición Night o apagado, y verifica que ningún rayo de sol atraviese el cajón frontal transparente hacia el techo del compartimento."
+        },
+        {
+          "name": "Realiza un reinicio completo de 3 minutos y encaja el cajón a tope",
+          "text": "Desconecta el cable de alimentación durante 3 minutos para que la placa principal y el módulo Wi‑Fi SmartHQ borren el estado Bin Full, introduce el cajón asegurándote de que cierre herméticamente a ras del chasis y pulsa el botón de encendido."
         }
       ]
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes que reducen el rendimiento o suben el ruido"
+      "text": "Qué productos nunca debes aplicar sobre los lentes ópticos de la Opal 2.0"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Encajonar la máquina sin salida de aire caliente:** pegar las rejillas a la pared o a una cafetera caliente eleva los decibelios del ventilador y alarga cada ciclo hasta un 35 %.",
-        "**Usar agua muy dura directamente del grifo sin descalcificar:** el carbonato de calcio forma una capa aislante en las varillas o hace chirriar el tornillo extrusor en las máquinas de hielo tipo nugget.",
-        "**Dejar agua estancada varios días cuando no se usa:** si sales de viaje o terminas una fiesta, vacía por el tapón inferior en 30 segundos y deja la tapa ligeramente abierta hasta que seque."
-      ]
+      "type": "callout",
+      "variant": "fabricante",
+      "text": "El manual técnico de GE Profile especifica que las cubiertas plásticas de los sensores infrarrojos del cuello superior pueden volverse opacas o agrietarse si se limpian con solventes agresivos o limpiacristales con amoníaco. Para mantener su transparencia óptica durante años, utiliza únicamente un paño suave con agua tibia jabonosa o una solución suave de ácido cítrico/vinagre diluido cuando haya incrustaciones de cal, secando siempre al terminar.",
+      "title": "Usa solo agua tibia y microfibra en las ventanas ópticas de GE Profile"
     },
     {
       "type": "cta",
-      "text": "¿Buscas la máquina de hielo exacta según precio, tamaño o nivel de ruido? Consulta ahora a nuestro Asesor IA de HieloEnCasa.com."
+      "text": "¿Estás decidiendo entre la GE Profile Opal 2.0 y la Frigidaire Gallery EFIC235 para tu cocina? Consulta al Asesor IA del portal o revisa la disponibilidad y ofertas actuales en las tarjetas de Amazon de esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es el punto clave sobre error 'ice full' con la canasta vacía: limpieza y sombra del sensor infrarrojo (en ge profile opal y frigidaire gallery)?",
-      "a": "Lo esencial radica en limpiar condensación o cal de los dos lentes LED laterales y apartar de luz solar directa. Controlar este aspecto mejora de inmediato tanto recuperar tu producción diaria de hielo en minutos sin visitas técnicas como el rendimiento al resolver imprevistos rápido justo antes de que lleguen los invitados a casa."
+      "q": "¿Por qué la app SmartHQ de mi GE Profile Opal 2.0 dice que el cajón está lleno si acabo de vaciarlo?",
+      "a": "En la GE Profile Opal 2.0, si el cajón deslizante no está empujado hasta el fondo o si una pepita de hielo cayó en el carril inferior impidiendo que cierre los últimos 2 milímetros, la máquina detiene la producción y puede reportar estado de contenedor lleno o abierto en la aplicación SmartHQ."
     },
     {
-      "q": "¿Influye esto en la elección entre máquina de cubitos o máquina de hielo nugget?",
-      "a": "Sí. Las máquinas de cubitos bala (26 lb, <US$95) son más simples, ligeras y silenciosas (<41 dB), mientras que las de hielo nugget masticable y las de cubo cuadrado cristalino (34–45 lb) ofrecen mejor experiencia en café frío, cócteles y reuniones."
+      "q": "¿Por qué se forma un tapón o puente de hielo en la boca superior de caída si el cajón está vacío?",
+      "a": "Ocurre cuando la máquina ha estado mucho tiempo en espera tras terminar un lote o cuando hay mucha humedad ambiental. Las últimas pepitas que salen del cilindro extrusor tienen una fina película de agua líquida que las suelda en el labio frío del conducto antes de caer al cajón."
     },
     {
-      "q": "¿Qué accesorios baratos en Amazon ayudan a mejorar este aspecto?",
-      "a": "Los tres complementos más útiles son una jarra filtrante para evitar sarro, un limpiador descalcificador apto para níquel (como Affresh u Opal Cleaner) y un contenedor hermético con pala para guardar reservas en el congelador."
-    }
-  ],
-  "sources": [
-    {
-      "label": "U.S. FDA – Food Code & Ice Hygiene Guidelines",
-      "url": "https://www.fda.gov/food"
-    },
-    {
-      "label": "ENERGY STAR – Ice Makers & Home Appliances",
-      "url": "https://www.energystar.gov/"
+      "q": "¿Influye la luz LED decorativa interior en el sensor Ice Full de estas máquinas nugget?",
+      "a": "En unidades donde los lentes infrarrojos ya tienen microarañazos o una ligera película de cal, la luz azul o blanca del LED de cortesía interno puede dispersarse y reflejarse en las paredes húmedas, reduciendo el contraste óptico del sensor receptor. Apagarla o ponerla en modo nocturno evita ese reflejo."
     }
   ],
   "related": [
-    "/solucion-de-problemas-y-reparacion/",
-    "/solucion-de-problemas-y-reparacion/tanque-lateral-side-tank-no-alimenta-agua-causas-y-solucion-en-5-minutos/",
-    "/solucion-de-problemas-y-reparacion/tanque-lateral-side-tank-no-alimenta-agua-en-modelos-euhomy-y-silonn/",
-    "/maquinas-por-uso-presupuesto-y-espacio/mejores-maquinas-de-hielo-para-uso-diario-en-casa/"
+    "/solucion-de-problemas-y-reparacion/luz-add-water-encendida-con-tanque-lleno-en-modelos-euhomy-y-silonn/",
+    "/solucion-de-problemas-y-reparacion/luz-add-water-encendida-con-tanque-lleno-prevencion-para-que-no-vuelva/",
+    "/solucion-de-problemas-y-reparacion/luz-ice-full-encendida-con-canasta-vacia-despues-de-limpiar-o-guardar/",
+    "/solucion-de-problemas-y-reparacion/chirrido-fuerte-squeaking-maquina-hielo-nugget-en-modelos-euhomy-y-silonn/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/luz-ice-full-encendida-con-canasta-vacia-en-modelos-ge-opal-y-frigidaire.webp"
 }

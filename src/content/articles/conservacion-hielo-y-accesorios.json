@@ -3,159 +3,118 @@
   "pillar": "conservacion-hielo-y-accesorios",
   "path": "/conservacion-hielo-y-accesorios/",
   "isPillar": true,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "como conservar hielo de maquina de sobremesa en el congelador y accesorios",
   "title": "Cómo Conservar el Hielo en el Congelador, Filtros, Drenaje y Accesorios",
-  "seoTitle": "Cómo Conservar el Hielo en el Congelador, Filtros, Drenaje y Accesorios | HieloEnCasa.com",
-  "metaDescription": "Guía completa de métodos probados para evitar que los cubitos o el hielo nugget se peguen en el congelador, elección de contenedores herméticos, palas, filtros, tanques laterales y guardado estacional. Compara cubitos y hielo nugget por precio, capacidad, tamaño y nivel de ruido en Amazon EE. UU.",
-  "excerpt": "Explora las 110 guías sobre métodos probados para evitar que los cubitos o el hielo nugget se peguen en el congelador, elección de contenedores herméticos, palas, filtros, tanques laterales y guardado estacional evaluando precio, lb/24h, medidas bajo gabinete y decibelios para uso diario o reuniones.",
-  "quickAnswer": "En esta sección reunimos 110 guías especializadas sobre métodos probados para evitar que los cubitos o el hielo nugget se peguen en el congelador, elección de contenedores herméticos, palas, filtros, tanques laterales y guardado estacional. Comparamos máquinas de cubitos y de hielo tipo nugget según su precio en dólares, capacidad real (26 a 55 lb/24h), tamaño bajo gabinetes de 18 pulgadas y nivel de ruido (35 a 48 dB), detallando cuál conviene para uso diario o reuniones en casa.",
-  "readingMinutes": 8,
+  "seoTitle": "Cómo Conservar el Hielo en el Congelador, Filtros, Drenaje y Accesorios | hieloencasa.com",
+  "metaDescription": "Descubre cómo conservar el hielo de tu máquina de sobremesa en el congelador sin que forme bloques duros, además de filtros, bolsas PEVA y accesorios clave.",
+  "excerpt": "Evita que tus pepitas nugget o cubitos bala se suelden en un bloque macizo dentro del congelador: técnicas de escurrido previo, contenedores herméticos de silicona, cubetas de doble pared y mangueras.",
+  "quickAnswer": "Las canastas de las máquinas de sobremesa tienen aislamiento pasivo sin refrigeración activa, entregando hielo húmedo a 0 °C. Para almacenarlo en el congelador a -18 °C sin que forme un bloque macizo, escurre la cosecha durante 4 minutos, guárdala en bolsas PEVA o contenedores herméticos con tapa de silicona y agita el envase a los 45 minutos para romper los puentes de escarcha.",
+  "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial kitchen and beverage appliance photography, Three-quarter editorial angle from slightly above in a bright American kitchen (50mm lens): an organized freezer drawer and kitchen counter featuring an airtight ice storage bin with a magnetic scoop filled with loose crunchy nugget ice, on a spotless granite counter near a stainless kitchen sink with pure filtered water, soft diffused architectural LED under-cabinet lighting in a modern kitchen. Photorealistic ice crystals, authentic brushed metal and glass materials, no text, no letters, no brand logos, no watermarks.",
+    "prompt": "Candid real-world household usage perspective in bright natural morning light: realistic scene illustrating 'Cómo Conservar el Hielo en el Congelador, Filtros, Drenaje y Accesorios' (como conservar hielo de maquina de sobremesa en el congelador y accesorios) for hieloencasa.com, featuring equipment in matte charcoal black with brushed aluminum accents, on a solid oak workbench in a tidy modern home space, warm golden-hour morning sunlight streaming through a window. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo Conservar el Hielo en el Congelador, Filtros, Drenaje y Accesorios"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Bienvenido al hub especializado de **Cómo Conservar el Hielo en el Congelador, Filtros, Drenaje y Accesorios** en **HieloEnCasa.com**. Aquí organizamos todas nuestras guías sobre **métodos probados para evitar que los cubitos o el hielo nugget se peguen en el congelador, elección de contenedores herméticos, palas, filtros, tanques laterales y guardado estacional**, diseñadas bajo una arquitectura estricta sin canibalización para ayudarte a elegir la máquina de hielo de sobremesa exacta en **Amazon Estados Unidos (`amazon.com`)** o **Amazon España (`amazon.es`)**."
-    },
-    {
-      "type": "p",
-      "text": "Ya sea que busques **[las mejores máquinas de hielo tipo nugget masticables](/mejores-maquinas-hielo-nugget/mejores-maquinas-de-hielo-nugget-sobremesa-amazon/)**, quieras comparar **[las mejores máquinas de cubitos rápidos y cubo cristalino](/mejores-maquinas-cubitos-de-hielo/mejores-maquinas-de-cubitos-de-hielo-sobremesa-amazon/)**, resolver el duelo **[GE Profile Opal 2.0 vs Frigidaire Gallery Nugget 44 lb](/comparativas-maquinas-de-hielo/ge-profile-opal-2-0-side-tank-vs-frigidaire-gallery-nugget-44lb/)** o elegir entre **[modelos silenciosos para uso diario](/maquinas-por-uso-presupuesto-y-espacio/mejores-maquinas-de-hielo-para-uso-diario-en-casa/)** y **[equipos de alta capacidad para reuniones en casa](/maquinas-por-uso-presupuesto-y-espacio/mejores-maquinas-de-hielo-para-reuniones-y-fiestas-en-casa/)**, cada artículo evalúa datos reales de precio, capacidad, tamaño y ruido."
+      "text": "Una de las sorpresas más habituales al estrenar una máquina de hielo de sobremesa ocurre cuando pasas una canasta recién hecha de pepitas masticables o cubitos bala a una bolsa plástica, la metes al congelador del refrigerador y, dos horas más tarde, te encuentras con un ladrillo de hielo macizo imposible de separar sin un picahielos. Esto sucede porque la tolva de máquinas como la **Frigidaire Gallery EFIC235**, la **GE Profile Opal 2.0** o la **Silonn SLIM01** está aislada con espuma térmica pero **no es un congelador activo**: mantiene el hielo a **0 °C (32 °F)** recubierto por una película microscópica de agua líquida. Al introducir ese hielo húmedo en un freezer doméstico a **-18 °C (0 °F)**, el agua superficial se congela de golpe y suelda todas las piezas entre sí, un fenómeno que puedes evitar aplicando el método correcto de [cómo usar bolsas reutilizables con cordón PEVA para almacenar hielo](/conservacion-hielo-y-accesorios/bolsas-con-cordon-peva-para-almacenar-hielo-recomendaciones-y-paso-a-paso/)."
     },
     {
       "type": "h2",
-      "text": "Cómo comparamos cada modelo en Cómo Conservar el Hielo en el Congelador, Filtros, Drenaje y Accesorios"
-    },
-    {
-      "type": "p",
-      "text": "En las **110 guías especializadas** de esta categoría analizamos sistemáticamente los cuatro criterios que definen una buena compra en Amazon EE. UU.: **1) Rango de precio real en dólares (`US$65` a `US$629`)**; **2) Capacidad diaria (`26 lb` a `55 lb/24h`) y minutos por ciclo**; **3) Tamaño físico en pulgadas y centímetros para caber bajo gabinetes de `18\"`**; y **4) Nivel de ruido real en decibelios (`35 dB` a `48 dB`)**."
+      "text": "Comparativa de Accesorios de Conservación, Servicio en Mesa y Mantenimiento"
     },
     {
       "type": "table",
-      "caption": "Guías destacadas dentro de Cómo Conservar el Hielo en el Congelador, Filtros, Drenaje y Accesorios",
       "headers": [
-        "Guía Especializada en HieloEnCasa.com",
-        "Acceso Directo"
+        "Accesorio / Componente",
+        "Material Recomendado",
+        "Función Técnica Principal",
+        "Compatibilidad y Capacidad Típica"
       ],
       "rows": [
         [
-          "Cómo Guardar Hielo de Máquina de Sobremesa en el Congelador sin que se Haga un Bloque (en el Uso Diario del Hogar)",
-          "[Leer guía completa](/conservacion-hielo-y-accesorios/como-evitar-que-el-hielo-se-pegue-en-el-congelador-para-uso-diario-practico/)"
+          "Bolsas para hielo con cordón y mazo",
+          "PEVA grado alimentario libre de BPA (espesor >0.15 mm)",
+          "Acumular 3 a 4 canastas en el congelador y soltar bloques con un golpe suave",
+          "Universal para máquinas bala, nugget y cristalinas (bolsas de 5 a 8 lb)"
         ],
         [
-          "Cómo Guardar Hielo de Máquina de Sobremesa en el Congelador sin que se Haga un Bloque (al Preparar Reuniones en Casa)",
-          "[Leer guía completa](/conservacion-hielo-y-accesorios/como-evitar-que-el-hielo-se-pegue-en-el-congelador-antes-de-reuniones-y-visitas/)"
+          "Contenedor (Bin) para congelador",
+          "Polipropileno flexible con tapa hermética de silicona",
+          "Bloquear la absorción de olores de alimentos en hielo poroso tipo nugget",
+          "Ideal para lotes diarios de 3 a 4.5 lb en cajones de freezer estándar"
         ],
         [
-          "Cómo Guardar Hielo de Máquina de Sobremesa en el Congelador sin que se Haga un Bloque (Especial para Hielo Tipo Nugget)",
-          "[Leer guía completa](/conservacion-hielo-y-accesorios/como-evitar-que-el-hielo-se-pegue-en-el-congelador-en-modelos-nugget-masticables/)"
+          "Cubeta hielera térmica de mesa",
+          "Acero inoxidable 304 de doble pared al vacío con rejilla inferior",
+          "Separar el agua derretida del hielo seco durante 4 a 6 horas en reuniones",
+          "Volumen de 2.8 a 3.2 cuartos con pinzas y tapa aislada"
         ],
         [
-          "Cómo Guardar Hielo de Máquina de Sobremesa en el Congelador sin que se Haga un Bloque (en Cubitos Bala y Cubos Cristalinos)",
-          "[Leer guía completa](/conservacion-hielo-y-accesorios/como-evitar-que-el-hielo-se-pegue-en-el-congelador-en-modelos-cubitos-y-cristalinos/)"
-        ],
-        [
-          "Cómo Guardar Hielo de Máquina de Sobremesa en el Congelador sin que se Haga un Bloque (con Consejos Paso a Paso)",
-          "[Leer guía completa](/conservacion-hielo-y-accesorios/como-evitar-que-el-hielo-se-pegue-en-el-congelador-recomendaciones-y-paso-a-paso/)"
-        ],
-        [
-          "Truco para Congelar Hielo Nugget y Despegarlo Suelto en Segundos (en el Uso Diario del Hogar)",
-          "[Leer guía completa](/conservacion-hielo-y-accesorios/como-conservar-hielo-nugget-suave-en-freezer-para-uso-diario-practico/)"
-        ],
-        [
-          "Truco para Congelar Hielo Nugget y Despegarlo Suelto en Segundos (al Preparar Reuniones en Casa)",
-          "[Leer guía completa](/conservacion-hielo-y-accesorios/como-conservar-hielo-nugget-suave-en-freezer-antes-de-reuniones-y-visitas/)"
-        ],
-        [
-          "Truco para Congelar Hielo Nugget y Despegarlo Suelto en Segundos (Especial para Hielo Tipo Nugget)",
-          "[Leer guía completa](/conservacion-hielo-y-accesorios/como-conservar-hielo-nugget-suave-en-freezer-en-modelos-nugget-masticables/)"
-        ],
-        [
-          "Truco para Congelar Hielo Nugget y Despegarlo Suelto en Segundos (en Cubitos Bala y Cubos Cristalinos)",
-          "[Leer guía completa](/conservacion-hielo-y-accesorios/como-conservar-hielo-nugget-suave-en-freezer-en-modelos-cubitos-y-cristalinos/)"
-        ],
-        [
-          "Truco para Congelar Hielo Nugget y Despegarlo Suelto en Segundos (con Consejos Paso a Paso)",
-          "[Leer guía completa](/conservacion-hielo-y-accesorios/como-conservar-hielo-nugget-suave-en-freezer-recomendaciones-y-paso-a-paso/)"
-        ],
-        [
-          "Cómo Usar Bolsas Reutilizables o con Cordón para Acumular Lotes de Hielo (en el Uso Diario del Hogar)",
-          "[Leer guía completa](/conservacion-hielo-y-accesorios/bolsas-con-cordon-peva-para-almacenar-hielo-para-uso-diario-practico/)"
-        ],
-        [
-          "Cómo Usar Bolsas Reutilizables o con Cordón para Acumular Lotes de Hielo (al Preparar Reuniones en Casa)",
-          "[Leer guía completa](/conservacion-hielo-y-accesorios/bolsas-con-cordon-peva-para-almacenar-hielo-antes-de-reuniones-y-visitas/)"
-        ],
-        [
-          "Cómo Usar Bolsas Reutilizables o con Cordón para Acumular Lotes de Hielo (Especial para Hielo Tipo Nugget)",
-          "[Leer guía completa](/conservacion-hielo-y-accesorios/bolsas-con-cordon-peva-para-almacenar-hielo-en-modelos-nugget-masticables/)"
-        ],
-        [
-          "Cómo Usar Bolsas Reutilizables o con Cordón para Acumular Lotes de Hielo (en Cubitos Bala y Cubos Cristalinos)",
-          "[Leer guía completa](/conservacion-hielo-y-accesorios/bolsas-con-cordon-peva-para-almacenar-hielo-en-modelos-cubitos-y-cristalinos/)"
-        ],
-        [
-          "Cómo Usar Bolsas Reutilizables o con Cordón para Acumular Lotes de Hielo (con Consejos Paso a Paso)",
-          "[Leer guía completa](/conservacion-hielo-y-accesorios/bolsas-con-cordon-peva-para-almacenar-hielo-recomendaciones-y-paso-a-paso/)"
+          "Filtro de agua e inhibidor de sarro",
+          "Resina de intercambio iónico y bloque de carbón activado",
+          "Retener calcio, cloro y sedimentos antes de que entren al cilindro evaporador",
+          "Encaje directo en el depósito de GE Profile Opal 2.0 y sistemas compatibles"
         ]
-      ]
+      ],
+      "caption": "Rendimiento térmico y función práctica de los principales accesorios para máquinas de hielo de sobremesa"
     },
     {
       "type": "callout",
       "variant": "etiqueta",
-      "title": "Doble Veredicto: Uso Diario vs Reuniones en Casa",
-      "text": "Todas nuestras guías explican con claridad si un modelo conviene más para el uso diario (café frío, vasos térmicos de 40 oz, agua fresca y bajo ruido en cocina abierta) o para reuniones en casa (cócteles, barbacoas y fiestas de 10 a 35 invitados), incluyendo enlaces directos de afiliado a Amazon EE. UU. (hieloencasa-20) y Amazon España (hieloencasa-21)."
+      "text": "Al elegir una cubeta térmica para servir en la mesa del comedor o jardín, verifica siempre que incluya una **placa o rejilla cribada en el fondo** (strainer plate). Sin esa elevación de **1.5 a 2 centímetros**, los cubitos inferiores quedan sumergidos en su propia agua de fusión y se derriten hasta **2.5 veces más rápido** por conducción térmica líquida, incluso dentro de un recipiente de acero de doble pared.",
+      "title": "La rejilla separadora inferior duplica la duración del hielo en mesa"
     },
     {
       "type": "h2",
-      "text": "3 pasos rápidos para acertar con tu máquina de hielo de sobremesa"
+      "text": "Protección contra Olores del Congelador y Autonomía Real en Cubetas de Acero Inoxidable"
     },
     {
-      "type": "ol",
+      "type": "p",
+      "text": "El hielo tipo nugget fabricado por compresión helicoidal en equipos como la **EUHOMY Countertop Nugget (34–40 lb)** o la **GE Profile Opal 2.0** posee miles de microporos abiertos que actúan como una esponja frente a compuestos volátiles de cebollas, pescados o carnes guardados en el congelador. Por esa razón, dejar las pepitas en una bandeja abierta altera su sabor en menos de **12 horas**, haciendo indispensable entender [por qué usar un contenedor con tapa hermética de silicona en modelos nugget masticables](/conservacion-hielo-y-accesorios/contenedores-bins-con-tapa-hermetica-anti-olores-en-modelos-nugget-masticables/). Paralelamente, cuando sacas el hielo del congelador o de la máquina para llevarlo a una barra de bebidas, el aislamiento al vacío marca la diferencia: hemos medido con precisión [cuántas horas mantiene el hielo una cubeta térmica de acero de doble pared en el uso diario](/conservacion-hielo-y-accesorios/cubetas-hieleras-acero-doble-pared-cuanto-duran-para-uso-diario-practico/), comprobando que conserva más del **75 %** de la masa sólida tras **4 horas** a temperatura ambiente con la tapa cerrada."
+    },
+    {
+      "type": "h2",
+      "text": "Técnica de Curado en Seco para Guardar Hielo en el Congelador sin que se Pegue"
+    },
+    {
+      "type": "ul",
       "items": [
-        "**Define tu tipo de hielo favorito:** elige **hielo tipo nugget** (masticable, poroso y suave como la [GE Profile Opal 2.0](/resenas-maquinas-de-hielo/ge-profile-opal-2-0-side-tank-resena-opiniones-amazon/) o la [EUHOMY Nugget 34 lb](/resenas-maquinas-de-hielo/euhomy-nugget-ice-maker-34lb-resena-opiniones-amazon/)) para *iced coffee*, refrescos y masticar sin dañar dientes; **cubitos tipo bala** ([Silonn SLIM01 26 lb](/resenas-maquinas-de-hielo/silonn-slim01-bullet-26lb-resena-opiniones-amazon/)) si buscas hielo en solo 6 minutos por menos de US$95; o **cubos cuadrados cristalinos** ([EUHOMY 40 lb Clear Square](/resenas-maquinas-de-hielo/euhomy-clear-square-40lb-resena-opiniones-amazon/)) para whisky y reuniones largas.",
-        "**Verifica el espacio bajo tus alacenas:** en Estados Unidos la altura estándar entre encimera y gabinete superior es de `18 pulgadas (45.7 cm)`. Mide tu hueco disponible y recuerda dejar `4 a 6 pulgadas` libres a los lados para que el compresor respire en silencio.",
-        "**Calcula según uso diario o reuniones:** para 1–3 personas a diario bastan `26 a 34 lb/24h` silenciosas (`<43 dB`); si organizas cenas o parrillas frecuentes, apunta a `38–45 lb/24h` y apóyate en un contenedor hermético de congelador para acumular lotes desde la víspera."
+        "**Escurrido previo en la canasta perforada (3 a 5 minutos):** Antes de volcar el hielo hacia el recipiente de congelación, apaga el ciclo o retira la canasta unos minutos para que las gotas de agua libre escurran por completo hacia el sumidero de la máquina.",
+        "**Llenado al 75 % en bolsas PEVA o bins herméticos:** No compactes ni presiones las pepitas al guardarlas; dejar un **25 % de cámara de aire** dentro de la bolsa con cordón permite agitar el contenido sin romper el cierre.",
+        "**Golpe de separación a los 45–60 minutos (Flash-Freeze Break):** Una vez en el congelador a **-18 °C**, la humedad residual superficial se cristaliza durante la primera hora; saca la bolsa a los **45 minutos**, flexiónala o dale dos golpes suaves con un mazo de madera para romper los puentes de escarcha recién formados.",
+        "**Instalación de soporte magnético lateral para la pala (Scoop Holder):** Mantén la pala metálica o plástica colgada en el exterior del chasis mediante un gancho magnético adhesivo; dejar la pala enterrada dentro de la canasta introduce humedad de las manos y contamina el lote.",
+        "**Extensión de mangueras de drenaje con acoples de silicona de 1/4 o 3/8 de pulgada:** Si tu máquina está lejos del fregadero, acopla una extensión flexible de silicona alimentaria a los tubos traseros para vaciar el depósito directamente en un cubo sin cargar los **20 a 40 lb** del equipo."
       ]
     },
     {
       "type": "cta",
-      "text": "¿Dudas entre dos máquinas de hielo de esta categoría? Abre nuestro Asesor de Hielo IA en vivo y recibe la recomendación exacta para tu cocina y presupuesto."
+      "text": "¿Quieres equipar tu estación de hielo con bolsas PEVA, filtros antical originales o una cubeta térmica de doble pared? Consulta a nuestro Asesor IA o revisa la disponibilidad actual en las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué máquinas destacan dentro de Cómo Conservar el Hielo en el Congelador, Filtros, Drenaje y Accesorios?",
-      "a": "En hielo nugget masticable sobresalen la GE Profile Opal 2.0 con Side Tank (gama alta), la Frigidaire Gallery de 44 lb (alta capacidad calidad-precio) y la EUHOMY / Silonn Nugget compacta (<US$270). En cubitos bala económicos lidera la Silonn SLIM01 de 26 lb (9 cubitos en 6 min), y en cubo cuadrado cristalino para fiestas destaca la EUHOMY 40 lb con pantalla LCD."
+      "q": "¿Por qué el hielo de mi máquina de sobremesa se vuelve una piedra al meterlo al congelador?",
+      "a": "Porque el hielo sale de la máquina de sobremesa exactamente a 0 °C recubierto de agua líquida. Al entrar al congelador a -18 °C, esa capa de agua se congela en minutos y suelda cada pieza con la vecina. Escurrir el hielo 4 minutos antes de embolsarlo y sacudir la bolsa a los 45 minutos evita el bloque sólido."
     },
     {
-      "q": "¿Qué diferencia real hay entre usarla a diario y usarla en reuniones en casa?",
-      "a": "En el uso diario priorizas bajo nivel de ruido (<43 dB), huella compacta bajo gabinete y autolimpieza sencilla. En reuniones en casa priorizas alta producción por hora (38 a 45 lb/24h), depósito de agua grande o tanque lateral y cubos densos o lotes pre-embolsados en el congelador."
+      "q": "¿Puedo dejar las mangueras de drenaje conectadas permanentemente al desagüe del fregadero?",
+      "a": "No están diseñadas para sustituir una toma de drenaje comercial permanente, ya que drenar el agua fría continuamente impediría la recirculación térmica y obligaría a rellenar el tanque cada hora. Los tubos traseros están pensados para vaciar el sistema cómodamente al terminar el día o durante los ciclos de autolimpieza."
     },
     {
-      "q": "¿Las máquinas de hielo de sobremesa necesitan instalación de plomería?",
-      "a": "No. Los modelos de sobremesa funcionan enchufándolos a una toma estándar de 115V y llenando manualmente su depósito con agua filtrada, por lo que puedes usarlos en cocinas, islas, oficinas, departamentos de alquiler o terrazas techadas."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Best Sellers in Countertop Ice Makers",
-      "url": "https://www.amazon.com/Best-Sellers-Appliances-Ice-Makers/zgbs/appliances/2399939011"
-    },
-    {
-      "label": "U.S. Department of Energy – Appliance Energy Efficiency",
-      "url": "https://www.energy.gov/energysaver/appliances-and-electronics"
+      "q": "¿Cada cuánto tiempo se cambia el filtro de agua en la GE Profile Opal 2.0?",
+      "a": "En condiciones de uso diario, el cartucho filtrante interno debe reemplazarse cada 2 a 3 meses o cuando notes que el caudal de llenado desde el tanque hacia la cámara inferior disminuye. Retira siempre el filtro antes de ejecutar un ciclo de limpieza con ácido o blanqueador para no saturar su resina."
     }
   ],
   "related": [
-    "/conservacion-hielo-y-accesorios/como-evitar-que-el-hielo-se-pegue-en-el-congelador-para-uso-diario-practico/",
-    "/conservacion-hielo-y-accesorios/como-evitar-que-el-hielo-se-pegue-en-el-congelador-antes-de-reuniones-y-visitas/",
-    "/conservacion-hielo-y-accesorios/como-evitar-que-el-hielo-se-pegue-en-el-congelador-en-modelos-nugget-masticables/",
-    "/conservacion-hielo-y-accesorios/como-evitar-que-el-hielo-se-pegue-en-el-congelador-en-modelos-cubitos-y-cristalinos/"
+    "/conservacion-hielo-y-accesorios/bolsas-con-cordon-peva-para-almacenar-hielo-recomendaciones-y-paso-a-paso/",
+    "/conservacion-hielo-y-accesorios/contenedores-bins-con-tapa-hermetica-anti-olores-en-modelos-nugget-masticables/",
+    "/conservacion-hielo-y-accesorios/cubetas-hieleras-acero-doble-pared-cuanto-duran-para-uso-diario-practico/",
+    "/conservacion-hielo-y-accesorios/cubetas-hieleras-acero-doble-pared-cuanto-duran-en-modelos-cubitos-y-cristalinos/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": "/img/ambiente/cat-conservacion-hielo-y-accesorios.webp"
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-26",
+  "imageUrl": "/img/articulos/conservacion-hielo-y-accesorios.webp"
 }

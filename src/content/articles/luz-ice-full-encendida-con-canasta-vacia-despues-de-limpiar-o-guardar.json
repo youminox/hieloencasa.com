@@ -4,139 +4,128 @@
   "path": "/solucion-de-problemas-y-reparacion/luz-ice-full-encendida-con-canasta-vacia-despues-de-limpiar-o-guardar/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "luz ice full encendida con canasta vacia despues de limpiar o guardar",
   "title": "Error 'Ice Full' con la Canasta Vacía: Limpieza y Sombra del Sensor Infrarrojo (Después de Descalcificar o Guardarla)",
-  "seoTitle": "Error 'Ice Full' con la Canasta Vacía: Limpieza y Somb | HieloEnCasa.com",
-  "metaDescription": "Guía práctica sobre Error 'Ice Full' con la Canasta Vacía: Limpieza y Sombra del Sensor Infrarrojo: limpiar condensación o cal de los dos lentes LED laterales y apar. Consejos para uso diario, reuniones en casa y modelos en Amazon EE. UU.",
-  "excerpt": "Descubre limpiar condensación o cal de los dos lentes LED laterales y apartar de luz solar directa y cómo aplicarlo para recuperar tu producción diaria de hielo en minutos sin visitas técnicas o para resolver imprevistos rápido justo antes de que lleguen los invitados a casa, comparando cubitos y hielo nugget.",
-  "quickAnswer": "Respecto a error 'ice full' con la canasta vacía: limpieza y sombra del sensor infrarrojo (después de descalcificar o guardarla), la clave técnica es limpiar condensación o cal de los dos lentes LED laterales y apartar de luz solar directa. En el uso diario permite recuperar tu producción diaria de hielo en minutos sin visitas técnicas, mientras que en reuniones en casa facilita resolver imprevistos rápido justo antes de que lleguen los invitados a casa. Entre los modelos mejor preparados en Amazon EE. UU. destacan Kit Descalcificador Affresh, Silonn SLIM01, EUHOMY Nugget 34 lb y Frigidaire 44 lb.",
-  "readingMinutes": 8,
+  "seoTitle": "Error 'Ice Full' con la Canasta Vacía: Limpieza y Sombra del Sensor Infrarrojo (Después de Descalcificar o Guardarla) | hieloencasa.com",
+  "metaDescription": "¿Luz Ice Full encendida tras descalcificar o guardar tu máquina de hielo? Aprende a eliminar películas de sarro y humedad en los sensores infrarrojos hoy.",
+  "excerpt": "Descubre por qué el vapor ácido del descalcificador o el polvo acumulado al guardar tu máquina bloquean el haz infrarrojo y cómo limpiar las lentes ópticas sin dañar el acrílico.",
+  "quickAnswer": "Cuando el aviso **Ice Full** se activa con la canasta vacía justo después de descalcificar o desembalar el equipo, la causa es una película opaca de carbonato cálcico disuelto, condensación interna o polvo depositado sobre los diodos infrarrojos de **940 nm**. Para destrabarla, limpia ambos lentes laterales con alcohol isopropílico al **70 %**, seca la tolva superior y reinicia la placa desconectando el cable durante **3 minutos**.",
+  "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial kitchen and beverage appliance photography, Eye-level realistic lifestyle photograph at a modern home coffee bar: clean close-up troubleshooting view of a modern countertop ice maker control panel and water reservoir despues de limpiar o guardar, on a sleek charcoal soapstone wet bar counter with crystal rocks glasses and lemon peel, cozy evening home bar ambient lighting highlighting crystal-clear ice. Photorealistic ice crystals, authentic brushed metal and glass materials, no text, no letters, no brand logos, no watermarks.",
+    "prompt": "Side-profile technical detail shot on 85mm prime lens: realistic scene illustrating 'Error 'Ice Full' con la Canasta Vacía: Limpieza y Sombra del Sensor Infrarrojo (Después de Descalcificar o Guardarla)' (luz ice full encendida con canasta vacia despues de limpiar o guardar) for hieloencasa.com, featuring equipment in arctic white with warm stone-gray details, in a well-organized domestic utility area with natural plants nearby, sunlit contemporary room with gentle ambient bounce light. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Error 'Ice Full' con la Canasta Vacía: Limpieza y Sombra del Sensor Infrarrojo (Después de Descalcificar o Guardarla)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Comprender a fondo **error 'ice full' con la canasta vacía: limpieza y sombra del sensor infrarrojo (después de descalcificar o guardarla)** te permite sacar el máximo rendimiento a tu máquina de hielo de sobremesa, ahorrar electricidad y elegir el equipo adecuado en **Amazon Estados Unidos**. El principio técnico clave reside en **limpiar condensación o cal de los dos lentes LED laterales y apartar de luz solar directa**, un factor que influye directamente tanto en la calidad del hielo de cada mañana como cuando recibes invitados en casa."
+      "text": "Terminas el ciclo de limpieza con vinagre blanco o sacas tu fabricadora de hielo del armario tras varios meses sin usarla, enchufas el cable y, a los pocos segundos de pulsar el botón de encendido, el piloto **Ice Full** se queda fijo o parpadea en rojo aunque la canasta recolectora está completamente vacía. Este bloqueo óptico inmediato ocurre porque los vapores ácidos del descalcificador o la humedad residual durante el almacenamiento depositan una película translúcida sobre los fotodiodos infrarrojos de **940 nm** ubicados a ambos lados del conducto de caída. Al dispersarse el haz luminoso entre el emisor y el receptor, la placa lógica interpreta que una montaña de cubitos está cortando la señal y corta la alimentación del compresor. Si además notas alertas cruzadas en el panel, puedes revisar el [centro de solución de problemas y reparación](/solucion-de-problemas-y-reparacion/) para descartar fallos simultáneos en la bomba de retorno."
     },
     {
       "type": "h2",
-      "text": "Explicación técnica clara: qué ocurre realmente y cómo medirlo"
+      "text": "Por qué el vapor descalcificador y el encierro bloquean los diodos ópticos de 940 nm"
     },
     {
       "type": "p",
-      "text": "En condiciones reales de cocina (`68 °F a 78 °F`), el desempeño gira en torno a **diagnóstico visual de sensores, bomba de agua, flujo de aire y drenaje**. A diferencia del fabricador lento de un refrigerador convencional (que apenas entrega 3 a 4 libras por día y suele absorber olores del congelador), una máquina de sobremesa bien ajustada optimiza **limpiar condensación o cal de los dos lentes LED laterales y apartar de luz solar directa** para producir hielo limpio y constante en pocos minutos."
-    },
-    {
-      "type": "callout",
-      "variant": "fabricante",
-      "title": "Dato Clave para tu Cocina",
-      "text": "• Principio fundamental: Limpiar condensación o cal de los dos lentes LED laterales y apartar de luz solar directa.\n• Métrica que debes vigilar: Diagnóstico visual de sensores, bomba de agua, flujo de aire y drenaje.\n• Equipos que mejor lo resuelven en Amazon EE. UU.: Kit Descalcificador Affresh, Silonn SLIM01, EUHOMY Nugget 34 lb y Frigidaire 44 lb."
-    },
-    {
-      "type": "h2",
-      "text": "Impacto en el uso diario vs reuniones en casa"
-    },
-    {
-      "type": "p",
-      "text": "Cada hogar utiliza el hielo de manera distinta entre semana y el fin de semana. Así cambia lo que debes priorizar según tu escenario:"
+      "text": "En máquinas de hielo tipo nugget como la **GE Profile Opal 2.0** (**38 lb/24h**) o la **Frigidaire Gallery EFIC235** (**44 lb/24h**), así como en modelos de cubitos bala como la **Silonn SLIM01** (**26 lb/24h**), el sistema de detección de llenado funciona mediante un par de lentes enfrentados a unos **12 a 18 cm** de distancia. Durante un ciclo de desincrustación, el agua cargada con carbonato de calcio disuelto salpica las paredes internas; cuando vacías el depósito y el interior se seca, queda una microcapa calcárea blanquecina que actúa como un cristal esmerilado frente al haz infrarrojo. Algo muy parecido sucede cuando el equipo pasa semanas guardado con la tapa cerrada: la humedad remanente se condensa dentro de las cápsulas plásticas del sensor o el polvo doméstico se asienta en las hendiduras laterales. Si el problema apareció durante el uso normal del día a día sin haber limpiado el equipo antes, te conviene aplicar el [diagnóstico rápido del error Ice Full en 5 minutos](/solucion-de-problemas-y-reparacion/luz-ice-full-encendida-con-canasta-vacia-causas-y-solucion-en-5-minutos/); y si el indicador contiguo también falla tras la limpieza, comprueba por qué se queda la [luz Add Water encendida con el tanque lleno](/solucion-de-problemas-y-reparacion/luz-add-water-encendida-con-tanque-lleno-en-modelos-ge-opal-y-frigidaire/)."
     },
     {
       "type": "table",
-      "caption": "Comparativa práctica para Error 'Ice Full' con la Canasta Vacía: Limpieza y Sombra del Sensor Infrarrojo (Después de Descalcificar o Guardarla): Uso Diario vs Reuniones en Casa",
       "headers": [
-        "Escenario en Casa",
-        "Qué Conviene Priorizar",
-        "Tipo de Máquina Recomendada en Amazon"
+        "Causa post-mantenimiento",
+        "Rastro visual en las lentes IR",
+        "Efecto sobre el haz de 940 nm",
+        "Solución correctiva exacta"
       ],
       "rows": [
         [
-          "**Uso Diario (Iced Coffee, Agua y Vasos Térmicos)**",
-          "Recuperar tu producción diaria de hielo en minutos sin visitas técnicas; ruido bajo (<43 dB) y tamaño cómodo bajo alacena de 18\".",
-          "[EUHOMY Nugget 34 lb](/resenas-maquinas-de-hielo/euhomy-nugget-ice-maker-34lb-resena-opiniones-amazon/) o [Silonn SLIM01 26 lb](/resenas-maquinas-de-hielo/silonn-slim01-bullet-26lb-resena-opiniones-amazon/)"
+          "Vaho de vinagre o ácido cítrico seco",
+          "Aureola blanquecina mate en el plástico",
+          "Refracción difusa que reduce la señal >60 %",
+          "Frotar con hisopo y alcohol isopropílico al 70 %"
         ],
         [
-          "**Uso Diario Intensivo Familiar (4+ Personas)**",
-          "Autonomía alta de agua con Side Tank, filtro antical y acceso rápido sin abrir tapa superior.",
-          "[GE Profile Opal 2.0 + Side Tank](/resenas-maquinas-de-hielo/ge-profile-opal-2-0-side-tank-resena-opiniones-amazon/)"
+          "Condensación interna por guardado hermético",
+          "Microgotas detrás del domo del fotodiodo",
+          "Efecto prisma que desvía el rayo receptor",
+          "Secado con aire frío durante 20 minutos con tapa abierta"
         ],
         [
-          "**Reuniones en Casa, Cenas y Barbacoas (10–30 Invitados)**",
-          "Resolver imprevistos rápido justo antes de que lleguen los invitados a casa; producción de 40–45 lb/24h y lotes pre-guardados en congelador.",
-          "[Frigidaire Gallery 44 lb](/resenas-maquinas-de-hielo/frigidaire-gallery-nugget-44lb-resena-opiniones-amazon/) o [EUHOMY 40 lb Clear Square](/resenas-maquinas-de-hielo/euhomy-clear-square-40lb-resena-opiniones-amazon/)"
+          "Polvo o pelusa acumulada en el receso lateral",
+          "Mota grisácea en el hueco del emisor",
+          "Interrupción física total del pulso óptico",
+          "Soplado con pera de aire y bastoncillo de microfibra"
+        ],
+        [
+          "Canasta o pala mal asentada tras rearmar",
+          "Borde plástico a 2 mm de la línea óptica",
+          "Sombra parcial permanente en el fototransistor",
+          "Encajar la cesta hasta el tope inferior sin la pala dentro"
         ]
-      ]
+      ],
+      "caption": "Diagnóstico de bloqueo del sensor infrarrojo tras limpieza o almacenamiento prolongado"
     },
     {
       "type": "h2",
-      "text": "Guía paso a paso para aplicarlo correctamente en casa"
+      "text": "Protocolo de limpieza óptica y purga de condensación paso a paso"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Revisa el agua y la ubicación en tu encimera",
-          "text": "Utiliza agua potable filtrada (entre 40 y 120 ppm de TDS) y verifica que la máquina esté nivelada, lejos de fuentes de calor y con 10–15 cm de ventilación libre en sus rejillas laterales."
+          "name": "Desconexión eléctrica y extracción de piezas móviles",
+          "text": "Desenchufa la máquina de la toma de corriente de **120 V** y retira tanto la canasta perforada como la pala dosificadora para despejar por completo la cámara de almacenamiento."
         },
         {
-          "name": "Ajusta el ciclo según el uso del día",
-          "text": "Para recuperar tu producción diaria de hielo en minutos sin visitas técnicas, enciende la máquina 15–20 minutos antes de preparar tus bebidas. Si se acerca una reunión para resolver imprevistos rápido justo antes de que lleguen los invitados a casa, comienza a recolectar canastas en bolsas o contenedor hermético con anticipación."
+          "name": "Desengrase y disolución del velo mineral en los dos lentes",
+          "text": "Humedece ligeramente un hisopo de algodón con alcohol isopropílico al **70 %** (o agua destilada tibia si el residuo es ácido cítrico puro) y limpia suavemente los dos ojales plásticos situados en las paredes interiores superiores de la tina."
         },
         {
-          "name": "Mantén el evaporador y sensores libres de cal",
-          "text": "Realiza un enjuague semanal de depósito y una descalcificación mensual con ácido cítrico alimentario o limpiador seguro para níquel para mantener el nivel de ruido bajo y la producción intacta."
+          "name": "Pulido seco sin pelusa y verificación de alineación",
+          "text": "Pasa el extremo seco del hisopo con movimientos circulares durante **15 segundos** por cada sensor hasta que la superficie curva luzca totalmente transparente y libre de fibras de algodón."
+        },
+        {
+          "name": "Ventilación de la cámara y reinicio de la placa de control",
+          "text": "Deja la puerta o tapa transparente abierta durante **10 minutos** para evaporar cualquier humedad atrapada tras el domo óptico, vuelve a colocar la canasta vacía asegurándote de que asiente plana y conecta el equipo."
         }
       ]
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes que reducen el rendimiento o suben el ruido"
+      "text": "Cómo verificar con la cámara de tu teléfono si el emisor infrarrojo sobrevivió a la humedad"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Encajonar la máquina sin salida de aire caliente:** pegar las rejillas a la pared o a una cafetera caliente eleva los decibelios del ventilador y alarga cada ciclo hasta un 35 %.",
-        "**Usar agua muy dura directamente del grifo sin descalcificar:** el carbonato de calcio forma una capa aislante en las varillas o hace chirriar el tornillo extrusor en las máquinas de hielo tipo nugget.",
-        "**Dejar agua estancada varios días cuando no se usa:** si sales de viaje o terminas una fiesta, vacía por el tapón inferior en 30 segundos y deja la tapa ligeramente abierta hasta que seque."
-      ]
+      "type": "callout",
+      "variant": "tip",
+      "text": "El ojo humano no puede ver el espectro de **940 nm**, pero el sensor CMOS de la cámara frontal de cualquier teléfono inteligente sí lo detecta. Con la máquina encendida y la canasta retirada, apunta la cámara de tu móvil hacia ambos costados interiores de la tolva: uno de los dos pequeños domos debe brillar con un punto de luz violeta o rosado en la pantalla. Si limpiaste la costra calcárea y el punto violeta parpadea con nitidez, el emisor está sano y el bloqueo desaparecerá en cuanto cierres la tapa. Nunca raspes los sensores con palillos de madera, estropajos ni limpiadores abrasivos, ya que rayar el policarbonato del lente genera una sombra permanente que obligaría a reemplazar el arnés óptico completo.",
+      "title": "Prueba de emisión infrarroja con la cámara del celular"
     },
     {
       "type": "cta",
-      "text": "¿Buscas la máquina de hielo exacta según precio, tamaño o nivel de ruido? Consulta ahora a nuestro Asesor IA de HieloEnCasa.com."
+      "text": "¿Limpiaste ambos sensores ópticos y el indicador sigue fijo, o estás pensando en renovar tu equipo por un modelo con autolimpieza más accesible? Consulta ahora a nuestro Asesor IA para recibir soporte personalizado o revisa la disponibilidad actual de las máquinas recomendadas en las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es el punto clave sobre error 'ice full' con la canasta vacía: limpieza y sombra del sensor infrarrojo (después de descalcificar o guardarla)?",
-      "a": "Lo esencial radica en limpiar condensación o cal de los dos lentes LED laterales y apartar de luz solar directa. Controlar este aspecto mejora de inmediato tanto recuperar tu producción diaria de hielo en minutos sin visitas técnicas como el rendimiento al resolver imprevistos rápido justo antes de que lleguen los invitados a casa."
+      "q": "¿Por qué el vinagre activa el aviso Ice Full si se supone que sirve para limpiar?",
+      "a": "El vinagre doméstico contiene un 95 % de agua y arrastra los carbonatos disueltos durante el ciclo de descalcificación. Cuando las gotas que salpican los sensores laterales se evaporan, dejan una película opaca de acetato y sales minerales que impide el paso de la luz infrarroja de un extremo al otro."
     },
     {
-      "q": "¿Influye esto en la elección entre máquina de cubitos o máquina de hielo nugget?",
-      "a": "Sí. Las máquinas de cubitos bala (26 lb, <US$95) son más simples, ligeras y silenciosas (<41 dB), mientras que las de hielo nugget masticable y las de cubo cuadrado cristalino (34–45 lb) ofrecen mejor experiencia en café frío, cócteles y reuniones."
+      "q": "¿Puedo limpiar los sensores infrarrojos con cualquier producto quitagrasa?",
+      "a": "No es recomendable usar acetona, limpiavidrios con amoníaco ni alcohol etílico de 96° puro de forma repetida, porque pueden opacar o agrietar el acrílico transparente que protege los fotodiodos. Utiliza siempre agua destilada tibia o alcohol isopropílico diluido al 70 % aplicado con un bastoncillo suave."
     },
     {
-      "q": "¿Qué accesorios baratos en Amazon ayudan a mejorar este aspecto?",
-      "a": "Los tres complementos más útiles son una jarra filtrante para evitar sarro, un limpiador descalcificador apto para níquel (como Affresh u Opal Cleaner) y un contenedor hermético con pala para guardar reservas en el congelador."
-    }
-  ],
-  "sources": [
-    {
-      "label": "U.S. FDA – Food Code & Ice Hygiene Guidelines",
-      "url": "https://www.fda.gov/food"
-    },
-    {
-      "label": "ENERGY STAR – Ice Makers & Home Appliances",
-      "url": "https://www.energystar.gov/"
+      "q": "¿Qué hago si la luz Ice Full persiste después de limpiar por fuera los dos sensores?",
+      "a": "Si guardaste el equipo con restos de humedad y la tapa cerrada herméticamente, el vapor se condensa detrás de la carcasa plástica del fototransistor. Deja la máquina desenchufada con la compuerta abierta en un lugar seco durante 12 horas o aplica aire frío con un secador a 30 cm de distancia."
     }
   ],
   "related": [
-    "/solucion-de-problemas-y-reparacion/",
-    "/solucion-de-problemas-y-reparacion/ventilador-no-gira-o-hace-ruido-de-roce-causas-y-solucion-en-5-minutos/",
-    "/solucion-de-problemas-y-reparacion/ventilador-no-gira-o-hace-ruido-de-roce-en-modelos-euhomy-y-silonn/",
-    "/maquinas-por-uso-presupuesto-y-espacio/mejores-maquinas-de-hielo-para-uso-diario-en-casa/"
+    "/solucion-de-problemas-y-reparacion/luz-add-water-encendida-con-tanque-lleno-en-modelos-ge-opal-y-frigidaire/",
+    "/solucion-de-problemas-y-reparacion/luz-ice-full-encendida-con-canasta-vacia-causas-y-solucion-en-5-minutos/",
+    "/solucion-de-problemas-y-reparacion/luz-ice-full-encendida-con-canasta-vacia-prevencion-para-que-no-vuelva/",
+    "/solucion-de-problemas-y-reparacion/chirrido-fuerte-squeaking-maquina-hielo-nugget-en-modelos-ge-opal-y-frigidaire/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/luz-ice-full-encendida-con-canasta-vacia-despues-de-limpiar-o-guardar.webp"
 }

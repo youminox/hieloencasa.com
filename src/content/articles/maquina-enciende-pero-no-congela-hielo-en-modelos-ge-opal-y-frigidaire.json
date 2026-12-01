@@ -4,139 +4,128 @@
   "path": "/solucion-de-problemas-y-reparacion/maquina-enciende-pero-no-congela-hielo-en-modelos-ge-opal-y-frigidaire/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "maquina enciende pero no congela hielo en modelos ge opal y frigidaire",
   "title": "La Máquina de Hielo Enciende y Mueve Agua pero No Congela: Diagnóstico (en GE Profile Opal y Frigidaire Gallery)",
-  "seoTitle": "La Máquina de Hielo Enciende y Mueve Agua pero No Cong | HieloEnCasa.com",
-  "metaDescription": "Guía práctica sobre La Máquina de Hielo Enciende y Mueve Agua pero No Congela: Diagnóstico (en GE : verificar si arranca el compresor, si el ventilador gira libre o . Consejos para uso diario, reuniones en casa y modelos en Amazon EE. UU.",
-  "excerpt": "Descubre verificar si arranca el compresor, si el ventilador gira libre o si hay exceso de calor alrededor y cómo aplicarlo para recuperar tu producción diaria de hielo en minutos sin visitas técnicas o para resolver imprevistos rápido justo antes de que lleguen los invitados a casa, comparando cubitos y hielo nugget.",
-  "quickAnswer": "Respecto a la máquina de hielo enciende y mueve agua pero no congela: diagnóstico (en ge profile opal y frigidaire gallery), la clave técnica es verificar si arranca el compresor, si el ventilador gira libre o si hay exceso de calor alrededor. En el uso diario permite recuperar tu producción diaria de hielo en minutos sin visitas técnicas, mientras que en reuniones en casa facilita resolver imprevistos rápido justo antes de que lleguen los invitados a casa. Entre los modelos mejor preparados en Amazon EE. UU. destacan Kit Descalcificador Affresh, Silonn SLIM01, EUHOMY Nugget 34 lb y Frigidaire 44 lb.",
-  "readingMinutes": 8,
+  "seoTitle": "La Máquina de Hielo Enciende y Mueve Agua pero No Congela: Diagnóstico (en GE Profile Opal y Frigidaire Gallery) | hieloencasa.com",
+  "metaDescription": "¿Tu GE Profile Opal 2.0 o Frigidaire Gallery mueve agua pero no saca hielo nugget? Aprende a liberar el calor atrapado bajo gabinetes y limpiar el radiador.",
+  "excerpt": "Analizamos los fallos térmicos específicos de la GE Profile Opal 2.0 y la Frigidaire Gallery EFIC235 cuando el motor gira en modo Making Ice pero el cilindro no alcanza temperatura de congelación.",
+  "quickAnswer": "Cuando una **GE Profile Opal 2.0** (**38 lb/24h**) o una **Frigidaire Gallery EFIC235** (**44 lb/24h**) indica que está fabricando hielo pero solo recircula agua líquida, el culpable en más del **70 %** de los casos es el ahogo térmico por encajonarla bajo alacenas de cocina con menos de **8 cm** de holgura o tener las rejillas traseras tapadas de polvo, lo que dispara la protección del compresor.",
+  "readingMinutes": 7,
   "image": {
-    "prompt": "Realistic editorial kitchen and beverage appliance photography, Overhead flat-lay composition showcasing a countertop ice maker, scoop, chilled glassware and fresh citrus (35mm lens): clean close-up troubleshooting view of a modern countertop ice maker control panel and water reservoir en modelos ge opal y frigidaire, in a tidy modern kitchenette with subway tile backsplash and clean airflow space, warm golden hour afternoon sunlight streaming across the kitchen counter. Photorealistic ice crystals, authentic brushed metal and glass materials, no text, no letters, no brand logos, no watermarks.",
+    "prompt": "Eye-level 35mm editorial documentary photograph: realistic scene illustrating 'La Máquina de Hielo Enciende y Mueve Agua pero No Congela: Diagnóstico (en GE Profile Opal y Frigidaire Gallery)' (maquina enciende pero no congela hielo en modelos ge opal y frigidaire) for hieloencasa.com, featuring equipment in graphite gray with subtle amber indicator details, on a solid oak workbench in a tidy modern home space, high-clarity editorial studio-natural illumination. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "La Máquina de Hielo Enciende y Mueve Agua pero No Congela: Diagnóstico (en GE Profile Opal y Frigidaire Gallery)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Comprender a fondo **la máquina de hielo enciende y mueve agua pero no congela: diagnóstico (en ge profile opal y frigidaire gallery)** te permite sacar el máximo rendimiento a tu máquina de hielo de sobremesa, ahorrar electricidad y elegir el equipo adecuado en **Amazon Estados Unidos**. El principio técnico clave reside en **verificar si arranca el compresor, si el ventilador gira libre o si hay exceso de calor alrededor**, un factor que influye directamente tanto en la calidad del hielo de cada mañana como cuando recibes invitados en casa."
+      "text": "El anillo luminoso frontal de tu **GE Profile Opal 2.0** (**38 lb/24h**) brilla en color blanco indicando *Making Ice* —o el panel táctil de tu **Frigidaire Gallery EFIC235** (**44 lb/24h**) muestra el ciclo de producción activo—, escuchas girar el motor del tornillo sinfín y circular el agua desde el tanque lateral de **0.75 galones**, pero cuando abres el cajón frontal media hora después solo encuentras un charco de agua fría sin una sola pepita de hielo nugget. A diferencia de las máquinas económicas de cubitos bala, estas dos unidades de alta capacidad alojan un compresor potente y un motor extrusor de alto par dentro de un gabinete compacto diseñado para encajar bajo las alacenas norteamericanas estándar. Precisamente ese encajonamiento bajo los muebles de cocina, sumado a la saturación de polvo en las aletas traseras del condensador, causa más del **70 %** de los paros térmicos donde todo parece girar pero el cilindro no congela. Revisa más guías avanzadas en nuestro [centro de solución de problemas y reparación](/solucion-de-problemas-y-reparacion/)."
     },
     {
       "type": "h2",
-      "text": "Explicación técnica clara: qué ocurre realmente y cómo medirlo"
+      "text": "Ahogo térmico bajo gabinetes de cocina y bloqueo del radiador en GE Opal 2.0 y Frigidaire Gallery"
     },
     {
       "type": "p",
-      "text": "En condiciones reales de cocina (`68 °F a 78 °F`), el desempeño gira en torno a **diagnóstico visual de sensores, bomba de agua, flujo de aire y drenaje**. A diferencia del fabricador lento de un refrigerador convencional (que apenas entrega 3 a 4 libras por día y suele absorber olores del congelador), una máquina de sobremesa bien ajustada optimiza **verificar si arranca el compresor, si el ventilador gira libre o si hay exceso de calor alrededor** para producir hielo limpio y constante en pocos minutos."
-    },
-    {
-      "type": "callout",
-      "variant": "fabricante",
-      "title": "Dato Clave para tu Cocina",
-      "text": "• Principio fundamental: Verificar si arranca el compresor, si el ventilador gira libre o si hay exceso de calor alrededor.\n• Métrica que debes vigilar: Diagnóstico visual de sensores, bomba de agua, flujo de aire y drenaje.\n• Equipos que mejor lo resuelven en Amazon EE. UU.: Kit Descalcificador Affresh, Silonn SLIM01, EUHOMY Nugget 34 lb y Frigidaire 44 lb."
-    },
-    {
-      "type": "h2",
-      "text": "Impacto en el uso diario vs reuniones en casa"
-    },
-    {
-      "type": "p",
-      "text": "Cada hogar utiliza el hielo de manera distinta entre semana y el fin de semana. Así cambia lo que debes priorizar según tu escenario:"
+      "text": "Tanto la **GE Profile Opal 2.0** como la **Frigidaire Gallery EFIC235** están diseñadas con un cajón o depósito frontal para que no tengas que abrir una tapa superior que choque contra las alacenas de **18 pulgadas** de altura sobre la encimera. El problema técnico surge cuando el usuario empuja la máquina hasta el fondo contra el salpicadero (*backsplash*) y la rodea con una cafetera o tostadora: el aire caliente que expulsa el ventilador del condensador rebota contra la pared y el mueble superior, creando una bolsa de aire a **más de 38 °C** que es reabsorbida por la rejilla de admisión. En pocos minutos, la presión del circuito refrigerante se dispara y el protector térmico apaga el compresor en silencio mientras la placa principal, el indicador *Making Ice* y la bomba siguen funcionando como si nada ocurriera. Si la falta de congelación apareció justo tras haber descalcificado el equipo con agua caliente o tras sacarlo de una bodega, revisa el diagnóstico cuando la [máquina enciende pero no congela después de limpiar o guardar](/solucion-de-problemas-y-reparacion/maquina-enciende-pero-no-congela-hielo-despues-de-limpiar-o-guardar/); y para mantener el cilindro libre de costras aislantes, aplica la rutina de [prevención del chirrido y sarro en máquinas nugget](/solucion-de-problemas-y-reparacion/chirrido-fuerte-squeaking-maquina-hielo-nugget-prevencion-para-que-no-vuelva/)."
     },
     {
       "type": "table",
-      "caption": "Comparativa práctica para La Máquina de Hielo Enciende y Mueve Agua pero No Congela: Diagnóstico (en GE Profile Opal y Frigidaire Gallery): Uso Diario vs Reuniones en Casa",
       "headers": [
-        "Escenario en Casa",
-        "Qué Conviene Priorizar",
-        "Tipo de Máquina Recomendada en Amazon"
+        "Elemento de diagnóstico",
+        "GE Profile Opal 2.0 (38 lb/24h)",
+        "Frigidaire Gallery EFIC235 (44 lb/24h)",
+        "Efecto cuando falla o se obstruye"
       ],
       "rows": [
         [
-          "**Uso Diario (Iced Coffee, Agua y Vasos Térmicos)**",
-          "Recuperar tu producción diaria de hielo en minutos sin visitas técnicas; ruido bajo (<43 dB) y tamaño cómodo bajo alacena de 18\".",
-          "[EUHOMY Nugget 34 lb](/resenas-maquinas-de-hielo/euhomy-nugget-ice-maker-34lb-resena-opiniones-amazon/) o [Silonn SLIM01 26 lb](/resenas-maquinas-de-hielo/silonn-slim01-bullet-26lb-resena-opiniones-amazon/)"
+          "Holgura mínima de ventilación requerida",
+          "7.5 cm (3 pulgadas) en laterales y parte trasera",
+          "15 cm (6 pulgadas) en contorno posterior y lateral",
+          "Recirculación de aire caliente que apaga el compresor por PTC"
         ],
         [
-          "**Uso Diario Intensivo Familiar (4+ Personas)**",
-          "Autonomía alta de agua con Side Tank, filtro antical y acceso rápido sin abrir tapa superior.",
-          "[GE Profile Opal 2.0 + Side Tank](/resenas-maquinas-de-hielo/ge-profile-opal-2-0-side-tank-resena-opiniones-amazon/)"
+          "Rejilla del radiador condensador",
+          "Panel trasero e inferior (propenso a atrapar pelusa y grasa)",
+          "Rejillas laterales y posteriores de flujo cruzado",
+          "El cilindro solo enfría el agua a 5 °C sin llegar a congelarla"
         ],
         [
-          "**Reuniones en Casa, Cenas y Barbacoas (10–30 Invitados)**",
-          "Resolver imprevistos rápido justo antes de que lleguen los invitados a casa; producción de 40–45 lb/24h y lotes pre-guardados en congelador.",
-          "[Frigidaire Gallery 44 lb](/resenas-maquinas-de-hielo/frigidaire-gallery-nugget-44lb-resena-opiniones-amazon/) o [EUHOMY 40 lb Clear Square](/resenas-maquinas-de-hielo/euhomy-clear-square-40lb-resena-opiniones-amazon/)"
+          "Posición del interruptor / modo trasero",
+          "Switch físico trasero olvidado en posición Cleaning tras lavado",
+          "Modo Clean activo en el panel táctil frontal",
+          "La bomba mueve agua pero el compresor no recibe orden de arranque"
+        ],
+        [
+          "Costra de sarro dentro del cilindro evaporador",
+          "Película calcárea >1.5 mm sobre el acero inoxidable",
+          "Incrustación mineral en la camisa del tornillo sinfín",
+          "Aislamiento térmico: el frío no traspasa al agua y solo sale aguanieve"
         ]
-      ]
+      ],
+      "caption": "Parámetros térmicos y puntos de bloqueo de frío en GE Profile Opal 2.0 y Frigidaire Gallery EFIC235"
     },
     {
       "type": "h2",
-      "text": "Guía paso a paso para aplicarlo correctamente en casa"
+      "text": "Protocolo de recuperación de frío en 4 pasos para tu GE Profile Opal o Frigidaire Gallery"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Revisa el agua y la ubicación en tu encimera",
-          "text": "Utiliza agua potable filtrada (entre 40 y 120 ppm de TDS) y verifica que la máquina esté nivelada, lejos de fuentes de calor y con 10–15 cm de ventilación libre en sus rejillas laterales."
+          "name": "Verificación del interruptor trasero Cleaning / Ice (exclusivo GE Opal 2.0)",
+          "text": "Gira tu **GE Profile Opal 2.0** y comprueba que el pequeño interruptor deslizante trasero esté firmemente colocado abajo en la posición **Ice** y no en **Cleaning**; si se quedó a medio camino o en modo limpieza, la máquina moverá agua pero jamás encenderá el compresor."
         },
         {
-          "name": "Ajusta el ciclo según el uso del día",
-          "text": "Para recuperar tu producción diaria de hielo en minutos sin visitas técnicas, enciende la máquina 15–20 minutos antes de preparar tus bebidas. Si se acerca una reunión para resolver imprevistos rápido justo antes de que lleguen los invitados a casa, comienza a recolectar canastas en bolsas o contenedor hermético con anticipación."
+          "name": "Aspirado profundo de la manta de polvo del condensador trasero e inferior",
+          "text": "Desenchufa la unidad durante **20 minutos**, retira el **Side Tank** y pasa la boquilla con cepillo de una aspiradora potente por todas las rejillas traseras e inferiores. En cocinas de uso diario, la grasa ambiental y el polvo forman un fieltro tupido sobre las aletas del radiador que bloquea por completo el paso de aire."
         },
         {
-          "name": "Mantén el evaporador y sensores libres de cal",
-          "text": "Realiza un enjuague semanal de depósito y una descalcificación mensual con ácido cítrico alimentario o limpiador seguro para níquel para mantener el nivel de ruido bajo y la producción intacta."
+          "name": "Adelantamiento en la encimera para romper la bolsa de calor bajo alacena",
+          "text": "Coloca la máquina al menos a **10 a 15 cm** de la pared del fondo y separada de otros electrodomésticos que emitan calor (como cafeteras espresso o lavavajillas), asegurándote de que el aire caliente trasero pueda subir y escapar libremente fuera del gabinete superior."
+        },
+        {
+          "name": "Purga de agua tibia y arranque con agua filtrada a 15 °C",
+          "text": "Drena el agua recalentada del depósito interno por los tubos traseros, rellena con agua filtrada fresca (**15 °C**), conecta el cable y verifica tras **12 a 15 minutos** que empiecen a caer pepitas firmes por la boca superior."
         }
       ]
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes que reducen el rendimiento o suben el ruido"
+      "text": "Cómo detectar si un ventilador interno bloqueado está apagando el compresor de tu Opal 2.0"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Encajonar la máquina sin salida de aire caliente:** pegar las rejillas a la pared o a una cafetera caliente eleva los decibelios del ventilador y alarga cada ciclo hasta un 35 %.",
-        "**Usar agua muy dura directamente del grifo sin descalcificar:** el carbonato de calcio forma una capa aislante en las varillas o hace chirriar el tornillo extrusor en las máquinas de hielo tipo nugget.",
-        "**Dejar agua estancada varios días cuando no se usa:** si sales de viaje o terminas una fiesta, vacía por el tapón inferior en 30 segundos y deja la tapa ligeramente abierta hasta que seque."
-      ]
+      "type": "callout",
+      "variant": "tip",
+      "text": "En la **GE Profile Opal 2.0** y la **Frigidaire Gallery EFIC235**, el compresor y el ventilador del condensador suelen arrancar al mismo tiempo unos **60 segundos** después de pulsar el botón de encendido. Si pones la palma de la mano detrás de la rejilla posterior al minuto dos y no sientes ninguna corriente de aire saliendo (aunque oigas zumbar el compresor y la bomba), el ventilador axial está atascado por pelusa o su motor de corriente continua ha fallado. Sin ese flujo de aire forzado, el compresor solo enfriará durante **3 o 4 minutos** antes de desconectarse por emergencia térmica, dejando el agua líquida. Un soplado suave con bote de aire comprimido a través de la rejilla suele liberar las aspas si una hebra de polvo las había frenado.",
+      "title": "La prueba de la brisa trasera al minuto 2 de encendido"
     },
     {
       "type": "cta",
-      "text": "¿Buscas la máquina de hielo exacta según precio, tamaño o nivel de ruido? Consulta ahora a nuestro Asesor IA de HieloEnCasa.com."
+      "text": "¿Necesitas accesorios de mantenimiento para tu GE Profile Opal 2.0 o estás valorando cambiar a un modelo nugget nuevo con garantía completa en Amazon EE. UU.? Consulta ahora a nuestro Asesor IA o revisa la disponibilidad actual en las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es el punto clave sobre la máquina de hielo enciende y mueve agua pero no congela: diagnóstico (en ge profile opal y frigidaire gallery)?",
-      "a": "Lo esencial radica en verificar si arranca el compresor, si el ventilador gira libre o si hay exceso de calor alrededor. Controlar este aspecto mejora de inmediato tanto recuperar tu producción diaria de hielo en minutos sin visitas técnicas como el rendimiento al resolver imprevistos rápido justo antes de que lleguen los invitados a casa."
+      "q": "¿Por qué mi GE Profile Opal 2.0 muestra la luz Making Ice si en realidad no está congelando nada?",
+      "a": "En la GE Profile Opal 2.0, el indicador Making Ice confirma que la placa electrónica ha activado la secuencia de fabricación y que la bomba y el motor de la barrena están recibiendo corriente. Sin embargo, si el compresor se apaga por su propio protector térmico debido a falta de ventilación o polvo en el radiador, el anillo frontal no siempre cambia a código de error de inmediato."
     },
     {
-      "q": "¿Influye esto en la elección entre máquina de cubitos o máquina de hielo nugget?",
-      "a": "Sí. Las máquinas de cubitos bala (26 lb, <US$95) son más simples, ligeras y silenciosas (<41 dB), mientras que las de hielo nugget masticable y las de cubo cuadrado cristalino (34–45 lb) ofrecen mejor experiencia en café frío, cócteles y reuniones."
+      "q": "¿El exceso de sarro puede impedir que una máquina de hielo nugget llegue a congelar?",
+      "a": "Sí. El carbonato de calcio tiene una conductividad térmica muy baja en comparación con el acero inoxidable. Cuando el interior del cilindro congelador acumula una capa gruesa de sarro por falta de descalcificación, el metal exterior sí se enfría pero no logra congelar el agua con suficiente rapidez, produciendo solo agua fría o una papilla blanda que se derrite al instante."
     },
     {
-      "q": "¿Qué accesorios baratos en Amazon ayudan a mejorar este aspecto?",
-      "a": "Los tres complementos más útiles son una jarra filtrante para evitar sarro, un limpiador descalcificador apto para níquel (como Affresh u Opal Cleaner) y un contenedor hermético con pala para guardar reservas en el congelador."
-    }
-  ],
-  "sources": [
-    {
-      "label": "U.S. FDA – Food Code & Ice Hygiene Guidelines",
-      "url": "https://www.fda.gov/food"
-    },
-    {
-      "label": "ENERGY STAR – Ice Makers & Home Appliances",
-      "url": "https://www.energystar.gov/"
+      "q": "¿Cuánto tiempo tarda normalmente una GE Opal 2.0 o Frigidaire Gallery en sacar las primeras pepitas de hielo?",
+      "a": "Con el depósito lleno de agua a 18 °C y el radiador limpio, tanto la GE Profile Opal 2.0 como la Frigidaire Gallery EFIC235 tardan entre 10 y 15 minutos en soltar las primeras pepitas de hielo masticable por el conducto superior. Si pasados 25 minutos el agua del depósito interno sigue a temperatura ambiente, hay un fallo de disipación térmica o del compresor."
     }
   ],
   "related": [
-    "/solucion-de-problemas-y-reparacion/",
-    "/solucion-de-problemas-y-reparacion/como-reclamar-garantia-de-1-ano-fabricante-usa-causas-y-solucion-en-5-minutos/",
-    "/solucion-de-problemas-y-reparacion/como-reclamar-garantia-de-1-ano-fabricante-usa-en-modelos-euhomy-y-silonn/",
-    "/maquinas-por-uso-presupuesto-y-espacio/mejores-maquinas-de-hielo-para-uso-diario-en-casa/"
+    "/solucion-de-problemas-y-reparacion/chirrido-fuerte-squeaking-maquina-hielo-nugget-en-modelos-euhomy-y-silonn/",
+    "/solucion-de-problemas-y-reparacion/chirrido-fuerte-squeaking-maquina-hielo-nugget-prevencion-para-que-no-vuelva/",
+    "/solucion-de-problemas-y-reparacion/maquina-enciende-pero-no-congela-hielo-despues-de-limpiar-o-guardar/",
+    "/solucion-de-problemas-y-reparacion/cubitos-salen-muy-delgados-pequenos-o-rotos-en-modelos-euhomy-y-silonn/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/maquina-enciende-pero-no-congela-hielo-en-modelos-ge-opal-y-frigidaire.webp"
 }

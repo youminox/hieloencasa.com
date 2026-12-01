@@ -4,139 +4,128 @@
   "path": "/solucion-de-problemas-y-reparacion/ciclo-autolimpieza-no-arranca-al-pulsar-boton-en-modelos-euhomy-y-silonn/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "ciclo autolimpieza no arranca al pulsar boton en modelos euhomy y silonn",
   "title": "Por Qué No Entra en Modo Self-Clean al Mantener Pulsado el Botón (en Modelos EUHOMY, Silonn y Compactas)",
-  "seoTitle": "Por Qué No Entra en Modo Self-Clean al Mantener Pulsad | HieloEnCasa.com",
-  "metaDescription": "Guía práctica sobre Por Qué No Entra en Modo Self-Clean al Mantener Pulsado el Botón (en Modelos E: en la mayoría de modelos debe estar en modo Standby (enchufada pe. Consejos para uso diario, reuniones en casa y modelos en Amazon EE. UU.",
-  "excerpt": "Descubre en la mayoría de modelos debe estar en modo Standby (enchufada pero sin fabricar hielo) antes de pulsar 5 s y cómo aplicarlo para recuperar tu producción diaria de hielo en minutos sin visitas técnicas o para resolver imprevistos rápido justo antes de que lleguen los invitados a casa, comparando cubitos y hielo nugget.",
-  "quickAnswer": "Respecto a por qué no entra en modo self-clean al mantener pulsado el botón (en modelos euhomy, silonn y compactas), la clave técnica es en la mayoría de modelos debe estar en modo Standby (enchufada pero sin fabricar hielo) antes de pulsar 5 s. En el uso diario permite recuperar tu producción diaria de hielo en minutos sin visitas técnicas, mientras que en reuniones en casa facilita resolver imprevistos rápido justo antes de que lleguen los invitados a casa. Entre los modelos mejor preparados en Amazon EE. UU. destacan Kit Descalcificador Affresh, Silonn SLIM01, EUHOMY Nugget 34 lb y Frigidaire 44 lb.",
+  "seoTitle": "Por Qué No Entra en Modo Self-Clean al Mantener Pulsado el Botón (en Modelos EUHOMY, Silonn y Compactas) | hieloencasa.com",
+  "metaDescription": "Activa el modo Self-Clean en máquinas de hielo EUHOMY y Silonn: combinaciones exactas de botones, bloqueo por modo activo y sensores ópticos.",
+  "excerpt": "Domina la secuencia exacta para iniciar la autolimpieza en modelos compactos EUHOMY y Silonn de cubitos tipo bala o nugget cuando el panel ignora la pulsación.",
+  "quickAnswer": "En los modelos compactos de cubitos bala como la **Silonn SLIM01 (26 lb/24h)** y la **EUHOMY 26 lb/24h**, no existe un botón separado de limpieza: debes poner la máquina en **modo Standby** (enchufada pero apagada) y mantener presionado el botón `ON/OFF` durante **5 segundos** hasta que las luces `S` y `L` parpadeen alternadamente. En los modelos **EUHOMY Nugget** y **Silonn Nugget**, mantén pulsado el botón dedicado `CLEAN` durante **3 a 5 segundos** desde Standby con la canasta retirada.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial kitchen and beverage appliance photography, Wide interior editorial view of a welcoming kitchen island prepared for a weekend family gathering: clean close-up troubleshooting view of a modern countertop ice maker control panel and water reservoir en modelos euhomy y silonn, on a light oak apartment kitchen counter with a filtered water pitcher and mint leaves, Scandinavian daylight-balanced interior photography with crisp white and wood tones. Photorealistic ice crystals, authentic brushed metal and glass materials, no text, no letters, no brand logos, no watermarks.",
+    "prompt": "High-angle 45-degree workbench/tabletop perspective on 28mm lens: realistic scene illustrating 'Por Qué No Entra en Modo Self-Clean al Mantener Pulsado el Botón (en Modelos EUHOMY, Silonn y Compactas)' (ciclo autolimpieza no arranca al pulsar boton en modelos euhomy y silonn) for hieloencasa.com, featuring equipment in warm sand beige with matte black hardware, beside a neat storage shelf in a sunlit modern room, warm afternoon daylight with crisp metallic and fabric textures. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Por Qué No Entra en Modo Self-Clean al Mantener Pulsado el Botón (en Modelos EUHOMY, Silonn y Compactas)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Comprender a fondo **por qué no entra en modo self-clean al mantener pulsado el botón (en modelos euhomy, silonn y compactas)** te permite sacar el máximo rendimiento a tu máquina de hielo de sobremesa, ahorrar electricidad y elegir el equipo adecuado en **Amazon Estados Unidos**. El principio técnico clave reside en **en la mayoría de modelos debe estar en modo Standby (enchufada pero sin fabricar hielo) antes de pulsar 5 s**, un factor que influye directamente tanto en la calidad del hielo de cada mañana como cuando recibes invitados en casa."
+      "text": "En las máquinas compactas más vendidas de Amazon Estados Unidos —como la **Silonn Countertop Ice Maker SLIM01 (26 lb/24h)**, la **EUHOMY Countertop 26 lb/24h con Asa** o las versiones de pepitas masticables **EUHOMY Countertop Nugget (34–40 lb/24h)** y **Silonn Chewable Nugget (33 lb/24h)**—, la frustración al intentar iniciar el modo `Self-Clean` suele nacer de una confusión en la interfaz: los modelos de cubitos tipo bala no tienen un botón dedicado que diga `CLEAN`, mientras que las versiones nugget compactas cancelan el arranque si la bandeja interna o el sensor infrarrojo detectan una obstrucción. En nuestro [hub de solución de problemas y reparación](/solucion-de-problemas-y-reparacion/) detallamos la lógica exacta de las placas que montan estas dos marcas."
     },
     {
       "type": "h2",
-      "text": "Explicación técnica clara: qué ocurre realmente y cómo medirlo"
+      "text": "Diferencia de Botonera entre los Modelos de Cubitos Bala (1 Botón) y los Modelos Nugget Compactos (Botón CLEAN Dedicado)"
     },
     {
       "type": "p",
-      "text": "En condiciones reales de cocina (`68 °F a 78 °F`), el desempeño gira en torno a **diagnóstico visual de sensores, bomba de agua, flujo de aire y drenaje**. A diferencia del fabricador lento de un refrigerador convencional (que apenas entrega 3 a 4 libras por día y suele absorber olores del congelador), una máquina de sobremesa bien ajustada optimiza **en la mayoría de modelos debe estar en modo Standby (enchufada pero sin fabricar hielo) antes de pulsar 5 s** para producir hielo limpio y constante en pocos minutos."
-    },
-    {
-      "type": "callout",
-      "variant": "fabricante",
-      "title": "Dato Clave para tu Cocina",
-      "text": "• Principio fundamental: En la mayoría de modelos debe estar en modo Standby (enchufada pero sin fabricar hielo) antes de pulsar 5 s.\n• Métrica que debes vigilar: Diagnóstico visual de sensores, bomba de agua, flujo de aire y drenaje.\n• Equipos que mejor lo resuelven en Amazon EE. UU.: Kit Descalcificador Affresh, Silonn SLIM01, EUHOMY Nugget 34 lb y Frigidaire 44 lb."
-    },
-    {
-      "type": "h2",
-      "text": "Impacto en el uso diario vs reuniones en casa"
-    },
-    {
-      "type": "p",
-      "text": "Cada hogar utiliza el hielo de manera distinta entre semana y el fin de semana. Así cambia lo que debes priorizar según tu escenario:"
+      "text": "Si tienes una **Silonn SLIM01** o una **EUHOMY 26 lb/24h** de 9 dedos evaporadores, buscarás en vano una tecla de limpieza: el ciclo automático de **30 minutos** se activa manteniendo presionado el propio botón `ON/OFF` durante **5 segundos** *únicamente cuando la máquina está en modo Standby* (enchufada a la pared, pero con el compresor apagado). Si pulsas una vez corta por error, la máquina entra en fabricación de hielo (`ICE`) y cualquier pulsación larga posterior simplemente la apagará. Por el contrario, si posees un equipo de gama superior y quieres comparar su sistema, puedes consultar cómo funciona el [arranque del modo Self-Clean en GE Profile Opal y Frigidaire Gallery](/solucion-de-problemas-y-reparacion/ciclo-autolimpieza-no-arranca-al-pulsar-boton-en-modelos-ge-opal-y-frigidaire/), o revisar cómo resolver la presencia de [agua turbia o espuma durante el ciclo de hielo en 5 minutos](/solucion-de-problemas-y-reparacion/agua-turbia-o-espuma-durante-ciclo-hielo-causas-y-solucion-en-5-minutos/) tras completar el lavado."
     },
     {
       "type": "table",
-      "caption": "Comparativa práctica para Por Qué No Entra en Modo Self-Clean al Mantener Pulsado el Botón (en Modelos EUHOMY, Silonn y Compactas): Uso Diario vs Reuniones en Casa",
       "headers": [
-        "Escenario en Casa",
-        "Qué Conviene Priorizar",
-        "Tipo de Máquina Recomendada en Amazon"
+        "Modelo específico",
+        "Botón a mantener pulsado",
+        "Estado previo obligatorio",
+        "Confirmación visual en el panel LED"
       ],
       "rows": [
         [
-          "**Uso Diario (Iced Coffee, Agua y Vasos Térmicos)**",
-          "Recuperar tu producción diaria de hielo en minutos sin visitas técnicas; ruido bajo (<43 dB) y tamaño cómodo bajo alacena de 18\".",
-          "[EUHOMY Nugget 34 lb](/resenas-maquinas-de-hielo/euhomy-nugget-ice-maker-34lb-resena-opiniones-amazon/) o [Silonn SLIM01 26 lb](/resenas-maquinas-de-hielo/silonn-slim01-bullet-26lb-resena-opiniones-amazon/)"
+          "Silonn Countertop SLIM01 (26 lb/24h · Bala)",
+          "Botón ON/OFF durante 5 segundos",
+          "Enchufada en Standby (sin fabricar hielo)",
+          "Las luces S (Small) y L (Large) parpadean alternadamente durante 30 min"
         ],
         [
-          "**Uso Diario Intensivo Familiar (4+ Personas)**",
-          "Autonomía alta de agua con Side Tank, filtro antical y acceso rápido sin abrir tapa superior.",
-          "[GE Profile Opal 2.0 + Side Tank](/resenas-maquinas-de-hielo/ge-profile-opal-2-0-side-tank-resena-opiniones-amazon/)"
+          "EUHOMY Countertop 26 lb/24h con Asa (Bala)",
+          "Botón ON/OFF (o CLEAN/TIMER según lote) 5 segundos",
+          "Modo Standby con depósito lleno hasta MAX",
+          "Parpadeo alterno de indicadores S/L o luz CLEAN fija durante 15–30 min"
         ],
         [
-          "**Reuniones en Casa, Cenas y Barbacoas (10–30 Invitados)**",
-          "Resolver imprevistos rápido justo antes de que lleguen los invitados a casa; producción de 40–45 lb/24h y lotes pre-guardados en congelador.",
-          "[Frigidaire Gallery 44 lb](/resenas-maquinas-de-hielo/frigidaire-gallery-nugget-44lb-resena-opiniones-amazon/) o [EUHOMY 40 lb Clear Square](/resenas-maquinas-de-hielo/euhomy-clear-square-40lb-resena-opiniones-amazon/)"
+          "EUHOMY Countertop Nugget (34–40 lb/24h)",
+          "Botón CLEAN dedicado durante 3 a 5 segundos",
+          "Modo Standby y sensor ICE FULL despejado",
+          "El indicador luminoso CLEAN parpadea o cambia a azul/blanco fijo (ciclo 7–15 min)"
+        ],
+        [
+          "Silonn Chewable Nugget (33 lb/24h · 2.3 qt)",
+          "Botón CLEAN durante 3 a 5 segundos",
+          "Compresor detenido y nivel de agua sobre el mínimo",
+          "Icono de limpieza iluminado y bomba recirculando sin encender el compresor"
         ]
-      ]
+      ],
+      "caption": "Combinación exacta de activación Self-Clean según modelo EUHOMY y Silonn"
     },
     {
       "type": "h2",
-      "text": "Guía paso a paso para aplicarlo correctamente en casa"
+      "text": "Cómo Desbloquear el Modo Self-Clean en tu EUHOMY o Silonn Cuando el Panel No Responde"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Revisa el agua y la ubicación en tu encimera",
-          "text": "Utiliza agua potable filtrada (entre 40 y 120 ppm de TDS) y verifica que la máquina esté nivelada, lejos de fuentes de calor y con 10–15 cm de ventilación libre en sus rejillas laterales."
+          "name": "Comprueba la posición de la bandeja basculante (modelos Bala de 26 lb/24h)",
+          "text": "En las **Silonn SLIM01** y **EUHOMY 26 lb/24h**, si apagas la máquina a mitad de un ciclo de hielo, la bandeja plástica interna que rodea los **9 dedales de níquel** puede haberse quedado inclinada hacia arriba. Si el microinterruptor de leva detecta la bandeja fuera de su posición horizontal de reposo, la placa no iniciará el `Self-Clean` hasta que desenchufes y vuelvas a enchufar para que el motor paso a paso la devuelva a su sitio."
         },
         {
-          "name": "Ajusta el ciclo según el uso del día",
-          "text": "Para recuperar tu producción diaria de hielo en minutos sin visitas técnicas, enciende la máquina 15–20 minutos antes de preparar tus bebidas. Si se acerca una reunión para resolver imprevistos rápido justo antes de que lleguen los invitados a casa, comienza a recolectar canastas en bolsas o contenedor hermético con anticipación."
+          "name": "Limpia los diodos infrarrojos ICE FULL en los laterales del depósito",
+          "text": "Tanto en las compactas de bala como en la **EUHOMY Countertop Nugget**, dos pequeños sensores ópticos enfrentados bajo el borde de la canasta detectan si hay hielo acumulado. Si tienen gotas de cal o si dejaste la pala dentro, el LED `ICE FULL` se activa y bloquea el inicio de la autolimpieza. Pásales un bastoncillo seco."
         },
         {
-          "name": "Mantén el evaporador y sensores libres de cal",
-          "text": "Realiza un enjuague semanal de depósito y una descalcificación mensual con ácido cítrico alimentario o limpiador seguro para níquel para mantener el nivel de ruido bajo y la producción intacta."
+          "name": "Destraba el filtro de malla inferior y el sensor de nivel de agua",
+          "text": "En el fondo del tanque de **2.0 a 2.3 cuartos**, retira la pequeña rejilla plástica de succión, enjuágala bajo el grifo y asegúrate de que no haya aire atrapado en la entrada de la bomba antes de llenar con agua limpia y solución descalcificadora."
+        },
+        {
+          "name": "Ejecuta la pulsación de 5 segundos recién enchufada",
+          "text": "Conecta el cable a la toma de **115 V**, espera **2 segundos** a que la placa haga su pitido de autotest y mantén pulsado `ON/OFF` (o `CLEAN`) durante **5 segundos** sin soltar hasta ver el parpadeo de luces."
         }
       ]
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes que reducen el rendimiento o suben el ruido"
+      "text": "Qué Hacer si los Indicadores S y L Parpadean un Segundo y se Apagan"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Encajonar la máquina sin salida de aire caliente:** pegar las rejillas a la pared o a una cafetera caliente eleva los decibelios del ventilador y alarga cada ciclo hasta un 35 %.",
-        "**Usar agua muy dura directamente del grifo sin descalcificar:** el carbonato de calcio forma una capa aislante en las varillas o hace chirriar el tornillo extrusor en las máquinas de hielo tipo nugget.",
-        "**Dejar agua estancada varios días cuando no se usa:** si sales de viaje o terminas una fiesta, vacía por el tapón inferior en 30 segundos y deja la tapa ligeramente abierta hasta que seque."
-      ]
+      "type": "callout",
+      "variant": "fabricante",
+      "text": "Si en tu **Silonn SLIM01** o **EUHOMY 26 lb/24h** mantienes pulsado `ON/OFF` durante **5 segundos**, las luces `S` y `L` parpadean un instante pero el ciclo de **30 minutos** se detiene de golpe, la causa casi segura es que la bomba sumergible de **12 V DC** tiene el rotor pegado por sedimento calcáreo. Cuando la placa envía corriente a la bomba y detecta exceso de consumo o falta de retorno en la bandeja superior, aborta el ciclo por protección. Vacía el tanque, vierte agua tibia (**35 °C–40 °C**, nunca hirviendo) con ácido cítrico y deja que actúe **20 minutos** en reposo para disolver la costra del impulsor antes de volver a pulsar el botón.",
+      "title": "Diagnóstico técnico del parpadeo abortado en Silonn y EUHOMY"
     },
     {
       "type": "cta",
-      "text": "¿Buscas la máquina de hielo exacta según precio, tamaño o nivel de ruido? Consulta ahora a nuestro Asesor IA de HieloEnCasa.com."
+      "text": "¿Quieres comparar las máquinas compactas EUHOMY y Silonn con mejor acceso de limpieza y menor nivel de ruido (<40 dB)? Pregunta a nuestro Asesor IA o consulta la disponibilidad actual en las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es el punto clave sobre por qué no entra en modo self-clean al mantener pulsado el botón (en modelos euhomy, silonn y compactas)?",
-      "a": "Lo esencial radica en en la mayoría de modelos debe estar en modo Standby (enchufada pero sin fabricar hielo) antes de pulsar 5 s. Controlar este aspecto mejora de inmediato tanto recuperar tu producción diaria de hielo en minutos sin visitas técnicas como el rendimiento al resolver imprevistos rápido justo antes de que lleguen los invitados a casa."
+      "q": "¿Qué significa que las luces S y L parpadeen alternadamente en mi máquina Silonn o EUHOMY?",
+      "a": "Cuando las luces S (Small) y L (Large) parpadean de forma alternada de izquierda a derecha sin que arranque el ventilador del compresor, significa que la máquina ha entrado correctamente en su programa automático Self-Clean de 30 minutos, bombeando agua sobre los 9 evaporadores para enjuagar el circuito."
     },
     {
-      "q": "¿Influye esto en la elección entre máquina de cubitos o máquina de hielo nugget?",
-      "a": "Sí. Las máquinas de cubitos bala (26 lb, <US$95) son más simples, ligeras y silenciosas (<41 dB), mientras que las de hielo nugget masticable y las de cubo cuadrado cristalino (34–45 lb) ofrecen mejor experiencia en café frío, cócteles y reuniones."
+      "q": "¿Cuánto dura el ciclo de autolimpieza en los modelos compactos EUHOMY y Silonn?",
+      "a": "En las Silonn SLIM01 y EUHOMY de cubitos tipo bala el ciclo dura aproximadamente 30 minutos antes de volver automáticamente a Standby. En las versiones EUHOMY Countertop Nugget y Silonn Chewable Nugget el programa es más corto e intenso, durando entre 7 y 15 minutos según la revisión del firmware."
     },
     {
-      "q": "¿Qué accesorios baratos en Amazon ayudan a mejorar este aspecto?",
-      "a": "Los tres complementos más útiles son una jarra filtrante para evitar sarro, un limpiador descalcificador apto para níquel (como Affresh u Opal Cleaner) y un contenedor hermético con pala para guardar reservas en el congelador."
-    }
-  ],
-  "sources": [
-    {
-      "label": "U.S. FDA – Food Code & Ice Hygiene Guidelines",
-      "url": "https://www.fda.gov/food"
-    },
-    {
-      "label": "ENERGY STAR – Ice Makers & Home Appliances",
-      "url": "https://www.energystar.gov/"
+      "q": "¿Puedo cancelar el ciclo Self-Clean a mitad del proceso en una EUHOMY o Silonn?",
+      "a": "Sí. Si necesitas interrumpir la autolimpieza antes de que terminen los 15 o 30 minutos programados, basta con presionar una vez el botón ON/OFF (o mantenerlo pulsado 3 segundos en algunas series nugget) para detener la bomba y poder vaciar el agua por el tapón inferior de drenaje."
     }
   ],
   "related": [
-    "/solucion-de-problemas-y-reparacion/",
-    "/solucion-de-problemas-y-reparacion/agua-turbia-o-espuma-durante-ciclo-hielo-causas-y-solucion-en-5-minutos/",
-    "/solucion-de-problemas-y-reparacion/agua-turbia-o-espuma-durante-ciclo-hielo-en-modelos-euhomy-y-silonn/",
-    "/maquinas-por-uso-presupuesto-y-espacio/mejores-maquinas-de-hielo-para-uso-diario-en-casa/"
+    "/solucion-de-problemas-y-reparacion/olor-caliente-o-electrico-en-primeros-ciclos-causas-y-solucion-en-5-minutos/",
+    "/solucion-de-problemas-y-reparacion/olor-caliente-o-electrico-en-primeros-ciclos-despues-de-limpiar-o-guardar/",
+    "/solucion-de-problemas-y-reparacion/ciclo-autolimpieza-no-arranca-al-pulsar-boton-en-modelos-ge-opal-y-frigidaire/",
+    "/solucion-de-problemas-y-reparacion/agua-turbia-o-espuma-durante-ciclo-hielo-causas-y-solucion-en-5-minutos/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/ciclo-autolimpieza-no-arranca-al-pulsar-boton-en-modelos-euhomy-y-silonn.webp"
 }

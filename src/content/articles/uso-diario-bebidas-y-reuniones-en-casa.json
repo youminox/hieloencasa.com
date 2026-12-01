@@ -3,159 +3,129 @@
   "pillar": "uso-diario-bebidas-y-reuniones-en-casa",
   "path": "/uso-diario-bebidas-y-reuniones-en-casa/",
   "isPillar": true,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "cuanto hielo necesito para uso diario y reuniones en casa",
   "title": "Guía de Uso Diario (Iced Coffee y Termos) y Cálculo de Hielo para Reuniones en Casa",
-  "seoTitle": "Guía de Uso Diario (Iced Coffee y Termos) y Cálculo de Hielo para Reuniones en Casa | HieloEnCasa.com",
-  "metaDescription": "Guía completa de rutinas prácticas para estaciones de café frío y vasos térmicos de 40 oz cada mañana, más cronogramas para producir y acumular hielo antes de fiestas, cenas y barbacoas en casa. Compara cubitos y hielo nugget por precio, capacidad, tamaño y nivel de ruido en Amazon EE. UU.",
-  "excerpt": "Explora las 110 guías sobre rutinas prácticas para estaciones de café frío y vasos térmicos de 40 oz cada mañana, más cronogramas para producir y acumular hielo antes de fiestas, cenas y barbacoas en casa evaluando precio, lb/24h, medidas bajo gabinete y decibelios para uso diario o reuniones.",
-  "quickAnswer": "En esta sección reunimos 110 guías especializadas sobre rutinas prácticas para estaciones de café frío y vasos térmicos de 40 oz cada mañana, más cronogramas para producir y acumular hielo antes de fiestas, cenas y barbacoas en casa. Comparamos máquinas de cubitos y de hielo tipo nugget según su precio en dólares, capacidad real (26 a 55 lb/24h), tamaño bajo gabinetes de 18 pulgadas y nivel de ruido (35 a 48 dB), detallando cuál conviene para uso diario o reuniones en casa.",
-  "readingMinutes": 8,
+  "seoTitle": "Guía de Uso Diario (Iced Coffee y Termos) y Cálculo de Hielo para Reuniones en Casa | hieloencasa.com",
+  "metaDescription": "Calcula cuánto hielo necesitas para tus termos diarios de 40 oz, estaciones de iced coffee y reuniones en casa según el rendimiento real por hora del equipo.",
+  "excerpt": "Aprende a dimensionar la producción real por hora frente a la capacidad nominal de 24 horas: cuánto hielo consume tu rutina matutina de café frío y cómo cubrir fiestas de 10 a 20 invitados sin pausas.",
+  "quickAnswer": "Llenar dos vasos térmicos de 40 oz y preparar café helado exige entre 1.5 y 2.2 libras de hielo cada mañana, requiriendo máquinas con canasta de 2.5 libras o encendido programable. Para reuniones en casa, calcula 1.5 libras por invitado en interiores y 2.2 libras en exteriores, combinando la producción continua de 1.2 a 1.8 libras por hora con lotes guardados previamente en el congelador.",
+  "readingMinutes": 7,
   "image": {
-    "prompt": "Realistic editorial kitchen and beverage appliance photography, Macro gastronomic close-up shot with shallow depth of field (85mm f/2.8 lens) highlighting glistening ice texture: a cozy morning home coffee bar with espresso pouring over chewable nugget ice in a ribbed glass beside a stainless steel countertop ice maker, on a minimalist home coffee station next to an espresso machine and 40oz tumbler, clean bright editorial culinary studio lighting with authentic shadows. Photorealistic ice crystals, authentic brushed metal and glass materials, no text, no letters, no brand logos, no watermarks.",
+    "prompt": "Close inspection angle highlighting materials, latches and finish: realistic scene illustrating 'Guía de Uso Diario (Iced Coffee y Termos) y Cálculo de Hielo para Reuniones en Casa' (cuanto hielo necesito para uso diario y reuniones en casa) for hieloencasa.com, featuring equipment in arctic white with warm stone-gray details, on a light terrazzo surface in a contemporary living space, clean indoor architectural lighting with natural wood warmth. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Guía de Uso Diario (Iced Coffee y Termos) y Cálculo de Hielo para Reuniones en Casa"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Bienvenido al hub especializado de **Guía de Uso Diario (Iced Coffee y Termos) y Cálculo de Hielo para Reuniones en Casa** en **HieloEnCasa.com**. Aquí organizamos todas nuestras guías sobre **rutinas prácticas para estaciones de café frío y vasos térmicos de 40 oz cada mañana, más cronogramas para producir y acumular hielo antes de fiestas, cenas y barbacoas en casa**, diseñadas bajo una arquitectura estricta sin canibalización para ayudarte a elegir la máquina de hielo de sobremesa exacta en **Amazon Estados Unidos (`amazon.com`)** o **Amazon España (`amazon.es`)**."
-    },
-    {
-      "type": "p",
-      "text": "Ya sea que busques **[las mejores máquinas de hielo tipo nugget masticables](/mejores-maquinas-hielo-nugget/mejores-maquinas-de-hielo-nugget-sobremesa-amazon/)**, quieras comparar **[las mejores máquinas de cubitos rápidos y cubo cristalino](/mejores-maquinas-cubitos-de-hielo/mejores-maquinas-de-cubitos-de-hielo-sobremesa-amazon/)**, resolver el duelo **[GE Profile Opal 2.0 vs Frigidaire Gallery Nugget 44 lb](/comparativas-maquinas-de-hielo/ge-profile-opal-2-0-side-tank-vs-frigidaire-gallery-nugget-44lb/)** o elegir entre **[modelos silenciosos para uso diario](/maquinas-por-uso-presupuesto-y-espacio/mejores-maquinas-de-hielo-para-uso-diario-en-casa/)** y **[equipos de alta capacidad para reuniones en casa](/maquinas-por-uso-presupuesto-y-espacio/mejores-maquinas-de-hielo-para-reuniones-y-fiestas-en-casa/)**, cada artículo evalúa datos reales de precio, capacidad, tamaño y ruido."
+      "text": "Mirar la etiqueta comercial de una máquina que promete **26 lb** o **44 lb por día** suele crear una falsa sensación de abundancia hasta que intentas llenar dos termos gigantes antes de salir al trabajo y descubres que la canasta apenas almacena **1.8 libras** de una sola vez. Ninguna máquina de hielo de sobremesa entrega su cuota diaria de golpe: esa cifra representa la producción acumulada en **24 horas ininterrumpidas** bajo laboratorio a **21 °C**. En la vida real de una cocina, lo que define si tendrás suficiente hielo para la mañana o para una cena con amigos es la **tasa de cosecha por hora (lb/h)** combinada con el volumen útil de la tolva, tal como detallamos al explicar [cómo llenar 2 o 3 vasos térmicos de 40 oz cada mañana con una máquina de hielo nugget](/uso-diario-bebidas-y-reuniones-en-casa/rutina-manana-llenar-vasos-termicos-40oz-con-maquina-de-hielo-nugget/) sin vaciar la reserva para el resto de la familia."
     },
     {
       "type": "h2",
-      "text": "Cómo comparamos cada modelo en Guía de Uso Diario"
+      "text": "Producción Real por Hora vs. Capacidad de Canasta en Rutinas Diarias y Eventos"
     },
     {
       "type": "p",
-      "text": "En las **110 guías especializadas** de esta categoría analizamos sistemáticamente los cuatro criterios que definen una buena compra en Amazon EE. UU.: **1) Rango de precio real en dólares (`US$65` a `US$629`)**; **2) Capacidad diaria (`26 lb` a `55 lb/24h`) y minutos por ciclo**; **3) Tamaño físico en pulgadas y centímetros para caber bajo gabinetes de `18\"`**; y **4) Nivel de ruido real en decibelios (`35 dB` a `48 dB`)**."
+      "text": "Para dimensionar el consumo doméstico sin quedarte corto a mitad del día, hay que traducir las libras a vasos servidos. Un vaso estándar de **16 oz** de iced coffee o refresco requiere entre **6 y 8 oz (0.4 a 0.5 lb)** de hielo, mientras que un termo aislado de **40 oz** demanda cerca de **0.75 lb** de pepitas nugget o cubitos bala para mantener el líquido a **2 °C** durante toda la jornada. Si estás planificando [cómo armar una estación de iced coffee en casa en verano y días calurosos](/uso-diario-bebidas-y-reuniones-en-casa/como-armar-estacion-iced-coffee-en-casa-en-verano-y-dias-calurosos/), un modelo con Wi-Fi como la **GE Profile Opal 2.0 (38 lb/24h)** o de alta cadencia como la **Frigidaire Gallery EFIC235 (44 lb/24h)** recupera una canasta entera de **2.6 a 3.0 lb** en menos de **110 minutos**. En cambio, cuando recibes visitas para una barbacoa o cena, necesitas aplicar el [cálculo de hielo para una reunión de 10 invitados con máquina compacta](/uso-diario-bebidas-y-reuniones-en-casa/calculo-hielo-para-reunion-10-invitados-con-maquina-de-cubitos-compacta/) guardando un par de tandas previas en el congelador."
     },
     {
       "type": "table",
-      "caption": "Guías destacadas dentro de Guía de Uso Diario",
       "headers": [
-        "Guía Especializada en HieloEnCasa.com",
-        "Acceso Directo"
+        "Categoría y Modelos de Referencia",
+        "Producción Real por Hora",
+        "Capacidad de Canasta",
+        "Cobertura Directa sin Pre-Acumular"
       ],
       "rows": [
         [
-          "Cuántas Libras de Hielo Calcular por Persona en una Reunión en Casa: Guía Práctica Paso a Paso",
-          "[Leer guía completa](/uso-diario-bebidas-y-reuniones-en-casa/cuantas-libras-hielo-necesitas-por-persona-fiesta-guia-practica-paso-a-paso/)"
+          "Compacta Bala 26 lb (Silonn SLIM01 / EUHOMY 26 lb)",
+          "1.05 a 1.15 lb/hora (9 cubos cada 6–7 min)",
+          "1.5 a 1.8 lb",
+          "2 termos diarios de 30–40 oz o 3 cafés helados seguidos"
         ],
         [
-          "Cuántas Libras de Hielo Calcular por Persona en una Reunión en Casa: con una Máquina de Hielo Tipo Nugget",
-          "[Leer guía completa](/uso-diario-bebidas-y-reuniones-en-casa/cuantas-libras-hielo-necesitas-por-persona-fiesta-con-maquina-de-hielo-nugget/)"
+          "Nugget Ultracompacta 33–40 lb (EUHOMY Nugget / Silonn 33 lb)",
+          "1.35 a 1.60 lb/hora (extrusión continua)",
+          "1.9 a 2.2 lb",
+          "Estación de café para 2–3 adultos y bebidas de todo el día"
         ],
         [
-          "Cuántas Libras de Hielo Calcular por Persona en una Reunión en Casa: con una Máquina de Cubitos de 26 a 40 lb",
-          "[Leer guía completa](/uso-diario-bebidas-y-reuniones-en-casa/cuantas-libras-hielo-necesitas-por-persona-fiesta-con-maquina-de-cubitos-compacta/)"
+          "Nugget Alto Rendimiento 38–44 lb (GE Opal 2.0 / Frigidaire EFIC235)",
+          "1.58 a 1.83 lb/hora (extrusión rápida)",
+          "2.6 a 3.0 lb",
+          "Familias de 4 personas o reuniones de 6–8 invitados en vivo"
         ],
         [
-          "Cuántas Libras de Hielo Calcular por Persona en una Reunión en Casa: en Días de Calor y Verano",
-          "[Leer guía completa](/uso-diario-bebidas-y-reuniones-en-casa/cuantas-libras-hielo-necesitas-por-persona-fiesta-en-verano-y-dias-calurosos/)"
-        ],
-        [
-          "Cuántas Libras de Hielo Calcular por Persona en una Reunión en Casa: y Errores Comunes que Debes Evitar",
-          "[Leer guía completa](/uso-diario-bebidas-y-reuniones-en-casa/cuantas-libras-hielo-necesitas-por-persona-fiesta-errores-comunes-que-evitar/)"
-        ],
-        [
-          "Cómo Producir y Embolsar 20 Libras de Hielo desde el Día Anterior a tu Fiesta: Guía Práctica Paso a Paso",
-          "[Leer guía completa](/uso-diario-bebidas-y-reuniones-en-casa/cronograma-24-horas-antes-acumular-hielo-reunion-guia-practica-paso-a-paso/)"
-        ],
-        [
-          "Cómo Producir y Embolsar 20 Libras de Hielo desde el Día Anterior a tu Fiesta: con una Máquina de Hielo Tipo Nugget",
-          "[Leer guía completa](/uso-diario-bebidas-y-reuniones-en-casa/cronograma-24-horas-antes-acumular-hielo-reunion-con-maquina-de-hielo-nugget/)"
-        ],
-        [
-          "Cómo Producir y Embolsar 20 Libras de Hielo desde el Día Anterior a tu Fiesta: con una Máquina de Cubitos de 26 a 40 lb",
-          "[Leer guía completa](/uso-diario-bebidas-y-reuniones-en-casa/cronograma-24-horas-antes-acumular-hielo-reunion-con-maquina-de-cubitos-compacta/)"
-        ],
-        [
-          "Cómo Producir y Embolsar 20 Libras de Hielo desde el Día Anterior a tu Fiesta: en Días de Calor y Verano",
-          "[Leer guía completa](/uso-diario-bebidas-y-reuniones-en-casa/cronograma-24-horas-antes-acumular-hielo-reunion-en-verano-y-dias-calurosos/)"
-        ],
-        [
-          "Cómo Producir y Embolsar 20 Libras de Hielo desde el Día Anterior a tu Fiesta: y Errores Comunes que Debes Evitar",
-          "[Leer guía completa](/uso-diario-bebidas-y-reuniones-en-casa/cronograma-24-horas-antes-acumular-hielo-reunion-errores-comunes-que-evitar/)"
-        ],
-        [
-          "Cómo Montar una Estación de Iced Coffee en Casa con Máquina de Hielo: Guía Práctica Paso a Paso",
-          "[Leer guía completa](/uso-diario-bebidas-y-reuniones-en-casa/como-armar-estacion-iced-coffee-en-casa-guia-practica-paso-a-paso/)"
-        ],
-        [
-          "Cómo Montar una Estación de Iced Coffee en Casa con Máquina de Hielo: con una Máquina de Hielo Tipo Nugget",
-          "[Leer guía completa](/uso-diario-bebidas-y-reuniones-en-casa/como-armar-estacion-iced-coffee-en-casa-con-maquina-de-hielo-nugget/)"
-        ],
-        [
-          "Cómo Montar una Estación de Iced Coffee en Casa con Máquina de Hielo: con una Máquina de Cubitos de 26 a 40 lb",
-          "[Leer guía completa](/uso-diario-bebidas-y-reuniones-en-casa/como-armar-estacion-iced-coffee-en-casa-con-maquina-de-cubitos-compacta/)"
-        ],
-        [
-          "Cómo Montar una Estación de Iced Coffee en Casa con Máquina de Hielo: en Días de Calor y Verano",
-          "[Leer guía completa](/uso-diario-bebidas-y-reuniones-en-casa/como-armar-estacion-iced-coffee-en-casa-en-verano-y-dias-calurosos/)"
-        ],
-        [
-          "Cómo Montar una Estación de Iced Coffee en Casa con Máquina de Hielo: y Errores Comunes que Debes Evitar",
-          "[Leer guía completa](/uso-diario-bebidas-y-reuniones-en-casa/como-armar-estacion-iced-coffee-en-casa-errores-comunes-que-evitar/)"
+          "Cubo Cuadrado Cristalino 40 lb (Placas de 24 cubos)",
+          "1.45 a 1.65 lb/hora (ciclos de 15–20 min)",
+          "2.4 a 2.8 lb",
+          "Coctelería, destilados y cenas donde se exige fusión 3x más lenta"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Doble Veredicto: Uso Diario vs Reuniones en Casa",
-      "text": "Todas nuestras guías explican con claridad si un modelo conviene más para el uso diario (café frío, vasos térmicos de 40 oz, agua fresca y bajo ruido en cocina abierta) o para reuniones en casa (cócteles, barbacoas y fiestas de 10 a 35 invitados), incluyendo enlaces directos de afiliado a Amazon EE. UU. (hieloencasa-20) y Amazon España (hieloencasa-21)."
+      ],
+      "caption": "Rendimiento horario real y cobertura de bebidas según la categoría de máquina de sobremesa"
     },
     {
       "type": "h2",
-      "text": "3 pasos rápidos para acertar con tu máquina de hielo de sobremesa"
+      "text": "Qué Textura de Hielo Elegir según la Bebida: Porosidad Nugget vs. Densidad Cristalina"
     },
     {
-      "type": "ol",
+      "type": "callout",
+      "variant": "tip",
+      "text": "La física del enfriamiento cambia drásticamente según el porcentaje de aire atrapado en el hielo. Las pepitas **nugget** contienen entre **20 % y 25 % de microburbujas de aire** al ser comprimidas por el sinfín; esa alta relación superficie-volumen enfría un espresso recién extraído o un batido en cuestión de segundos y absorbe el jarabe saborizado al masticarlas. Por el contrario, para whisky, negronis o jarras de sangría en terraza exterior, los **cubos cuadrados cristalinos y macizos** carecen de oxígeno ocluido y tardan hasta **3 veces más en derretirse** que los cubitos bala huecos, preservando la graduación alcohólica sin aguar la copa.",
+      "title": "Adapta la densidad del hielo a la velocidad de dilución de cada bebida"
+    },
+    {
+      "type": "h2",
+      "text": "Estrategia Cronometrada para Cubrir una Reunión de 10 a 15 Personas con una Sola Máquina"
+    },
+    {
+      "type": "steps",
       "items": [
-        "**Define tu tipo de hielo favorito:** elige **hielo tipo nugget** (masticable, poroso y suave como la [GE Profile Opal 2.0](/resenas-maquinas-de-hielo/ge-profile-opal-2-0-side-tank-resena-opiniones-amazon/) o la [EUHOMY Nugget 34 lb](/resenas-maquinas-de-hielo/euhomy-nugget-ice-maker-34lb-resena-opiniones-amazon/)) para *iced coffee*, refrescos y masticar sin dañar dientes; **cubitos tipo bala** ([Silonn SLIM01 26 lb](/resenas-maquinas-de-hielo/silonn-slim01-bullet-26lb-resena-opiniones-amazon/)) si buscas hielo en solo 6 minutos por menos de US$95; o **cubos cuadrados cristalinos** ([EUHOMY 40 lb Clear Square](/resenas-maquinas-de-hielo/euhomy-clear-square-40lb-resena-opiniones-amazon/)) para whisky y reuniones largas.",
-        "**Verifica el espacio bajo tus alacenas:** en Estados Unidos la altura estándar entre encimera y gabinete superior es de `18 pulgadas (45.7 cm)`. Mide tu hueco disponible y recuerda dejar `4 a 6 pulgadas` libres a los lados para que el compresor respire en silencio.",
-        "**Calcula según uso diario o reuniones:** para 1–3 personas a diario bastan `26 a 34 lb/24h` silenciosas (`<43 dB`); si organizas cenas o parrillas frecuentes, apunta a `38–45 lb/24h` y apóyate en un contenedor hermético de congelador para acumular lotes desde la víspera."
+        {
+          "name": "Cosecha anticipada 24 horas antes del evento",
+          "text": "Enciende tu máquina la tarde previa y transfiere **3 o 4 canastas completas** (equivalentes a **6 a 9 libras de hielo**) a bolsas herméticas en el congelador para cubrir el pico inicial de bienvenida."
+        },
+        {
+          "name": "Pre-enfriado del agua de alimentación a 10–12 °C",
+          "text": "El día de la reunión, rellena el depósito o el **Side Tank de 0.75 galones** con agua previamente refrigerada; esto recorta entre **60 y 90 segundos** cada ciclo de congelación en máquinas bala y acelera la extrusión nugget."
+        },
+        {
+          "name": "Programación de llenado de canasta 2 horas antes de que lleguen los invitados",
+          "text": "Activa la máquina por la app **SmartHQ** o manualmente **120 minutos antes** de la hora de cita para que la tolva interna de **2.5 a 3.0 lb** esté al máximo cuando se sirva la primera ronda."
+        },
+        {
+          "name": "Rotación continua hacia cubeta térmica de mesa",
+          "text": "Cada vez que la canasta alcance el **80 % de su altura**, vacía el hielo fresco en una cubeta de acero inoxidable de doble pared en la barra de bebidas para que el sensor infrarrojo **Ice Full** nunca detenga la producción en vivo."
+        }
       ]
     },
     {
       "type": "cta",
-      "text": "¿Dudas entre dos máquinas de hielo de esta categoría? Abre nuestro Asesor de Hielo IA en vivo y recibe la recomendación exacta para tu cocina y presupuesto."
+      "text": "¿No sabes si tu consumo familiar requiere una compacta de 26 libras o una extrusora nugget de 44 libras? Consulta a nuestro Asesor IA o revisa el stock y opciones vigentes en las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué máquinas destacan dentro de Guía de Uso Diario?",
-      "a": "En hielo nugget masticable sobresalen la GE Profile Opal 2.0 con Side Tank (gama alta), la Frigidaire Gallery de 44 lb (alta capacidad calidad-precio) y la EUHOMY / Silonn Nugget compacta (<US$270). En cubitos bala económicos lidera la Silonn SLIM01 de 26 lb (9 cubitos en 6 min), y en cubo cuadrado cristalino para fiestas destaca la EUHOMY 40 lb con pantalla LCD."
+      "q": "¿Cuántas libras exactas de hielo necesito para una reunión de 10 personas?",
+      "a": "Para una reunión en interiores de 4 a 5 horas donde cada invitado toma de 3 a 4 bebidas, calcula 1.5 libras por persona (15 libras en total). Si la reunión es en jardín o terraza durante el verano, sube el cálculo a 2.2 libras por invitado (22 libras totales) para compensar el derretimiento ambiental."
     },
     {
-      "q": "¿Qué diferencia real hay entre usarla a diario y usarla en reuniones en casa?",
-      "a": "En el uso diario priorizas bajo nivel de ruido (<43 dB), huella compacta bajo gabinete y autolimpieza sencilla. En reuniones en casa priorizas alta producción por hora (38 a 45 lb/24h), depósito de agua grande o tanque lateral y cubos densos o lotes pre-embolsados en el congelador."
+      "q": "¿Cuánto hielo gastan dos vasos térmicos de 40 oz cada mañana?",
+      "a": "Un termo de 40 oz lleno hasta dos tercios de su volumen con hielo tipo nugget o bala consume alrededor de 0.7 a 0.8 libras por vaso. Dos termos requieren 1.5 libras, lo que vacía casi por completo la canasta de una máquina compacta de 26 lb, pero deja más de una libra disponible en modelos de canasta grande como la GE Opal 2.0."
     },
     {
-      "q": "¿Las máquinas de hielo de sobremesa necesitan instalación de plomería?",
-      "a": "No. Los modelos de sobremesa funcionan enchufándolos a una toma estándar de 115V y llenando manualmente su depósito con agua filtrada, por lo que puedes usarlos en cocinas, islas, oficinas, departamentos de alquiler o terrazas techadas."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Best Sellers in Countertop Ice Makers",
-      "url": "https://www.amazon.com/Best-Sellers-Appliances-Ice-Makers/zgbs/appliances/2399939011"
-    },
-    {
-      "label": "U.S. Department of Energy – Appliance Energy Efficiency",
-      "url": "https://www.energy.gov/energysaver/appliances-and-electronics"
+      "q": "¿Por qué el café recién hecho derrite tan rápido los cubitos tipo bala?",
+      "a": "El café recién hecho a más de 80 °C derrite la pared delgada y hueca del cubito tipo bala en los primeros 15 segundos, aguando la bebida antes de enfriarla. Para café caliente, prepara un espresso corto más concentrado o deja reposar la infusión 3 minutos antes de verterla sobre una taza colmada de hielo."
     }
   ],
   "related": [
-    "/uso-diario-bebidas-y-reuniones-en-casa/cuantas-libras-hielo-necesitas-por-persona-fiesta-guia-practica-paso-a-paso/",
-    "/uso-diario-bebidas-y-reuniones-en-casa/cuantas-libras-hielo-necesitas-por-persona-fiesta-con-maquina-de-hielo-nugget/",
-    "/uso-diario-bebidas-y-reuniones-en-casa/cuantas-libras-hielo-necesitas-por-persona-fiesta-con-maquina-de-cubitos-compacta/",
-    "/uso-diario-bebidas-y-reuniones-en-casa/cuantas-libras-hielo-necesitas-por-persona-fiesta-en-verano-y-dias-calurosos/"
+    "/uso-diario-bebidas-y-reuniones-en-casa/como-armar-estacion-iced-coffee-en-casa-en-verano-y-dias-calurosos/",
+    "/uso-diario-bebidas-y-reuniones-en-casa/rutina-manana-llenar-vasos-termicos-40oz-con-maquina-de-hielo-nugget/",
+    "/uso-diario-bebidas-y-reuniones-en-casa/rutina-manana-llenar-vasos-termicos-40oz-errores-comunes-que-evitar/",
+    "/uso-diario-bebidas-y-reuniones-en-casa/calculo-hielo-para-reunion-10-invitados-con-maquina-de-cubitos-compacta/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": "/img/ambiente/cat-uso-diario-bebidas-y-reuniones-en-casa.webp"
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-26",
+  "imageUrl": "/img/articulos/uso-diario-bebidas-y-reuniones-en-casa.webp"
 }
