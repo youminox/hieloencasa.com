@@ -482,6 +482,18 @@ export default function HieloEnCasaChatWidget() {
                 {m.role === "assistant" &&
                   m.recommendedProducts &&
                   m.recommendedProducts.length > 0 && (
+                    <div className="space-y-2 pl-1">
+                      {m.recommendedProducts.map((prod) => {
+                        const prodUrl =
+                          region === "US" ? prod.urlUS : prod.urlES;
+                        return (
+                          <div
+                            key={prod.id}
+                            className="rounded-xl border border-sky-200 bg-sky-50/60 p-3"
+                          >
+                            <span className="inline-block rounded-full bg-[#0284C7]/15 px-2 py-0.5 text-[10px] font-extrabold text-[#0369A1]">
+                              {prod.badge}
+                            </span>
                             <p className="mt-1 font-display text-xs font-extrabold text-slate-900 leading-snug">
                               {prod.title}
                             </p>

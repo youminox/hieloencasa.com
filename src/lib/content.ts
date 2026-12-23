@@ -5,11 +5,11 @@ import keywordMap from "@/data/keyword_map.json";
 
 export const SITE_URL = "https://hieloencasa.com";
 export const SITE_NAME = "HieloEnCasa.com";
-export const LEGAL_OWNER = "CARLOS LINGAN BORJA";
+export const LEGAL_OWNER = "CARLOS EDEN LINGAN BORJA";
 export const LEGAL_LOCATION = "Lima, Perú";
 export const LEGAL_EMAIL = "info@charlielingan.com";
 export const LEGAL_LINE =
-  "Titular del sitio web: CARLOS LINGAN BORJA, domiciliado en Lima, Perú · Correo electrónico: info@charlielingan.com";
+  "Titular del sitio web: CARLOS EDEN LINGAN BORJA, domiciliado en Lima, Perú · Correo electrónico: info@charlielingan.com";
 export const ICE_DISCLAIMER =
   "las marcas comerciales mencionadas (Amazon, GE Profile, Opal, Frigidaire, EUHOMY, Silonn, IGLOO, Luma Comfort, NewAir, Ecozy, Aeitto, KBice, COWSAR, CROWNFUL, AGLUCKY, Affresh, Brita, Stanley, Yeti, entre otras) pertenecen a sus respectivos propietarios; este portal ofrece guías comparativas independientes de máquinas de hielo de sobremesa según precio, capacidad, tamaño y nivel de ruido para uso diario o reuniones en casa, y participa en el Programa de Afiliados de Amazon";
 export const PUBLISHED = "2026-11-24";
@@ -278,6 +278,7 @@ export const personLd = {
   "@type": "Person",
   "@id": `${SITE_URL}/#carlos`,
   name: LEGAL_OWNER,
+  alternateName: "Charlie Lingan",
   email: LEGAL_EMAIL,
   jobTitle: "Fundador & Editor Jefe de HieloEnCasa.com",
   address: {
@@ -285,5 +286,5 @@ export const personLd = {
     addressLocality: "Lima",
     addressCountry: "PE",
   },
-  url: `${SITE_URL}/sobre-nosotros/`,
+  url: `${SITE_URL}/carlos-eden-lingan-borja/`,
 };
