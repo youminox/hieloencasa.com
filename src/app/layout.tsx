@@ -11,6 +11,7 @@ import {
 import HieloEnCasaChatWidget from "@/components/HieloEnCasaChatWidget";
 import SmoothScroll from "@/components/SmoothScroll";
 import { JsonLd } from "@/components/Breadcrumbs";
+import AmazonClickTracker from "./AmazonClickTracker";
 
 const outfit = localFont({
   src: "../fonts/Outfit-Variable-latin.woff2",
@@ -112,6 +113,7 @@ export default function RootLayout({
         {children}
         <HieloEnCasaChatWidget />
         <SmoothScroll />
+              <AmazonClickTracker />
       </body>
     </html>
   );
