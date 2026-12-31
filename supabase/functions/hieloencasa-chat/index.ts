@@ -19,6 +19,7 @@ const SITE = "https://hieloencasa.com";
 const ALLOWED_MODELS = ["gpt-4o-mini", "gpt-4o"];
 const AMAZON_TAG_US = "hieloencasa-20";
 const AMAZON_TAG_ES = "hieloencasa-21";
+const AMAZON_ENRICH_TIMEOUT_MS = 2200;
 
 export interface ArticleRow {
   slug: string;
@@ -42,18 +43,52 @@ export interface ArticleCard {
   excerpt: string;
 }
 
+interface CuratedAmazonProduct {
+  id: string;
+  badge: string;
+  title: string;
+  subtitle: string;
+  asinES?: string;
+  queryES: string;
+  urlUS: string;
+  urlES: string;
+  ctaLabel: string;
+}
+
 export interface AmazonProductCard {
   id: string;
   badge: string;
   title: string;
   subtitle: string;
-  rating: string;
-  reviewsCount: string;
+  asin: string | null;
+  image: string | null;
+  priceDisplay: string | null;
+  listPriceDisplay: string | null;
+  savingsPercentage: number | null;
+  inStock: boolean | null;
+  isOutOfStock: boolean | null;
   urlUS: string;
   urlES: string;
+  ctaLabel: string;
+  live: boolean;
+  fetchedAt: string | null;
 }
 
-const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
+interface LiveAmazonItemLike {
+  asin?: string | null;
+  detail_page_url?: string | null;
+  image_large_url?: string | null;
+  image_medium_url?: string | null;
+  price_display?: string | null;
+  list_price_display?: string | null;
+  savings_percentage?: number | null;
+  availability_type?: string | null;
+  in_stock?: boolean | null;
+  is_out_of_stock?: boolean | null;
+  fetched_at?: string | null;
+}
+
+const AMAZON_PRODUCTS: Record<string, CuratedAmazonProduct> = {
   "ge-profile-opal-2-side-tank": {
     id: "ge-profile-opal-2-side-tank",
     badge: "🏆 #1 Hielo Nugget Premium · Uso Diario & Iced Coffee",
@@ -61,8 +96,10 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
       "GE Profile Opal 2.0 Countertop Nugget Ice Maker con Side Tank (38 lb/24h · Wi‑Fi SmartHQ)",
     subtitle:
       "Hielo nugget masticable estilo restaurante en 10 min, tanque lateral de 0.75 gal, 44–46 dB y altura de 16.5\" bajo gabinete.",
+    queryES: "maquina de hielo nugget picado masticable sobremesa",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("GE Profile Opal 2.0 Countertop Nugget Ice Maker with Side Tank")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("maquina de hielo nugget picado masticable sobremesa")}&tag=${AMAZON_TAG_ES}`,
+    ctaLabel: "Ver GE Profile Opal 2.0 en Amazon",
   },
   "frigidaire-gallery-nugget-44lb": {
     id: "frigidaire-gallery-nugget-44lb",
@@ -71,8 +108,10 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
       "Frigidaire Gallery Countertop Crunchy Chewable Nugget Ice Maker (44 lb/24h · EFIC235)",
     subtitle:
       "Hasta 44 lb/24h de hielo nugget crujiente a mitad de precio que la gama lujo, ideal para uso diario familiar y reuniones.",
+    queryES: "Frigidaire maquina de hielo nugget sobremesa acero inoxidable",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Frigidaire Gallery Countertop Crunchy Chewable Nugget Ice Maker 44 lbs")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Frigidaire maquina de hielo nugget sobremesa acero inoxidable")}&tag=${AMAZON_TAG_ES}`,
+    ctaLabel: "Ver Frigidaire Nugget 44 lb en Amazon",
   },
   "euhomy-nugget-34lb-compact": {
     id: "euhomy-nugget-34lb-compact",
@@ -81,8 +120,10 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
       "EUHOMY Countertop Nugget Ice Maker (34–40 lb/24h · Ultracompacta con Autolimpieza)",
     subtitle:
       "Solo 9.6\"×11.6\"×13\", silenciosa (42–45 dB) y con autolimpieza de 1 botón para apartamentos, iced coffee y termos de 40 oz.",
+    queryES: "EUHOMY maquina de hielo nugget sobremesa autolimpieza",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("EUHOMY Nugget Ice Maker Countertop Chewable Pebble Ice Self Cleaning")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("EUHOMY maquina de hielo nugget sobremesa autolimpieza")}&tag=${AMAZON_TAG_ES}`,
+    ctaLabel: "Ver EUHOMY Nugget en Amazon",
   },
   "silonn-nugget-33lb-quiet": {
     id: "silonn-nugget-33lb-quiet",
@@ -91,18 +132,22 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
       "Silonn Chewable Nugget Ice Maker Countertop (33 lb/24h · Autolimpieza y Bajo Ruido)",
     subtitle:
       "Ocupa menos ancho que una cafetera, 43–46 dB y flujo continuo de pepitas masticables desde los 8 minutos.",
+    queryES: "Silonn maquina de hielo nugget compacta sobremesa",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Silonn Nugget Ice Maker Countertop Chewable Pebble Ice Machine 33lbs")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Silonn maquina de hielo nugget compacta sobremesa")}&tag=${AMAZON_TAG_ES}`,
+    ctaLabel: "Ver Silonn Nugget 33 lb en Amazon",
   },
   "silonn-slim01-bullet-26lb": {
     id: "silonn-slim01-bullet-26lb",
-    badge: "🔥 #1 Cubitos Económica en Amazon EE. UU.",
+    badge: "🔥 #1 Cubitos Económica · 9 Cubitos en 6 Min",
     title:
       "Silonn Countertop Bullet Ice Maker SLIM01 (26 lb/24h · 9 Cubitos en 6 Min y <40 dB)",
     subtitle:
       "2 tamaños de cubito (S y L), ultrasilenciosa (35–41 dB), asa portátil y autolimpieza automática para el día a día.",
+    queryES: "Silonn maquina de cubitos de hielo sobremesa 12kg 6 minutos",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Silonn Ice Makers Countertop 9 Cubes Ready in 6 Mins 26lbs Per Day")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Silonn maquina de cubitos de hielo sobremesa 12kg 6 minutos")}&tag=${AMAZON_TAG_ES}`,
+    ctaLabel: "Ver Silonn 26 lb en Amazon",
   },
   "euhomy-bullet-26lb-handle": {
     id: "euhomy-bullet-26lb-handle",
@@ -111,8 +156,10 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
       "EUHOMY Countertop Ice Maker Machine 26 lb/24h con Asa Portátil y Autolimpieza",
     subtitle:
       "Pesa menos de 14 lb, entrega 9 cubitos cada 6–8 min y se lleva sin esfuerzo de la cocina a la terraza o camper.",
+    queryES: "EUHOMY maquina de hacer hielo portatil sobremesa 12kg",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("EUHOMY Ice Maker Machine Countertop 26lbs in 24Hrs 9 Cubes Ready in 6 Mins")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("EUHOMY maquina de hacer hielo portatil sobremesa 12kg")}&tag=${AMAZON_TAG_ES}`,
+    ctaLabel: "Ver EUHOMY 26 lb Portátil en Amazon",
   },
   "euhomy-clear-square-40lb": {
     id: "euhomy-clear-square-40lb",
@@ -121,8 +168,10 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
       "EUHOMY 40–45 lb/Day Clear Square Ice Maker Countertop con Pantalla LCD y Temporizador",
     subtitle:
       "Placas de 24 cubos cuadrados transparentes y macizos por tanda que tardan el triple en derretirse en fiestas y whisky.",
+    queryES: "EUHOMY maquina de hielo cubos cuadrados transparentes 18kg LCD",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("EUHOMY 40Lbs Clear Ice Maker Countertop 24 Ice Cubes Ready LCD Display")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("EUHOMY maquina de hielo cubos cuadrados transparentes 18kg LCD")}&tag=${AMAZON_TAG_ES}`,
+    ctaLabel: "Ver EUHOMY 40 lb Cristalino en Amazon",
   },
   "luma-comfort-im200ss-clear": {
     id: "luma-comfort-im200ss-clear",
@@ -131,8 +180,10 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
       "Luma Comfort IM200SS / NewAir ClearIce40 Crystal Clear Ice Cube Maker",
     subtitle:
       "Cubos cristalinos individuales de grado restaurante que enfrían destilados y cócteles sin aguarlos.",
+    queryES: "maquina de hielo transparente cristalino gourmet cocteles",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Luma Comfort Clear Ice Cube Maker Countertop Machine Stainless Steel")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("maquina de hielo transparente cristalino gourmet cocteles")}&tag=${AMAZON_TAG_ES}`,
+    ctaLabel: "Ver Máquina de Hielo Gourmet en Amazon",
   },
   "affresh-opal-descaler-filter": {
     id: "affresh-opal-descaler-filter",
@@ -141,8 +192,10 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
       "Affresh Ice Machine Cleaner / Kit Oficial GE Profile Opal Descalcificador",
     subtitle:
       "Elimina sarro y chirridos en máquinas de cubitos y nugget cuidando el recubrimiento de níquel sin olor a vinagre.",
+    queryES: "descalcificador limpiador maquina de hielo sobremesa acido citrico",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Affresh Ice Machine Cleaner Nickel Safe Countertop Nugget Descaler")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("descalcificador limpiador maquina de hielo sobremesa acido citrico")}&tag=${AMAZON_TAG_ES}`,
+    ctaLabel: "Ver Descalcificador Seguro en Amazon",
   },
   "freezer-ice-bin-scoop-kit": {
     id: "freezer-ice-bin-scoop-kit",
@@ -151,10 +204,176 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
       "Contenedor Hermético de Hielo para Congelador con Tapa, Pinzas y Pala + Bolsas",
     subtitle:
       "Permite acumular de 6 a 10 lb de hielo desde el día anterior a tu fiesta sin olores ni derrames.",
+    queryES: "contenedor hermetico para guardar hielo congelador con pala",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Ice Cube Bin for Freezer with Lid and Scoop Airtight Ice Storage Container")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("contenedor hermetico para guardar hielo congelador con pala")}&tag=${AMAZON_TAG_ES}`,
+    ctaLabel: "Ver Contenedor de Hielo en Amazon",
   },
 };
+
+function toFallbackProductCard(prod: CuratedAmazonProduct): AmazonProductCard {
+  return {
+    id: prod.id,
+    badge: prod.badge,
+    title: prod.title,
+    subtitle: prod.subtitle,
+    asin: prod.asinES || null,
+    image: null,
+    priceDisplay: null,
+    listPriceDisplay: null,
+    savingsPercentage: null,
+    inStock: null,
+    isOutOfStock: null,
+    urlUS: prod.urlUS,
+    urlES: prod.urlES,
+    ctaLabel: prod.ctaLabel,
+    live: false,
+    fetchedAt: null,
+  };
+}
+
+function mergeLiveItemIntoCard(
+  prod: CuratedAmazonProduct,
+  liveItem: LiveAmazonItemLike | null
+): AmazonProductCard {
+  if (!liveItem) return toFallbackProductCard(prod);
+
+  const avail = String(liveItem.availability_type || "").toUpperCase();
+  const isOutOfStock =
+    typeof liveItem.is_out_of_stock === "boolean"
+      ? liveItem.is_out_of_stock
+      : avail === "OUT_OF_STOCK" ||
+        avail === "UNAVAILABLE" ||
+        avail === "PREORDER_UNAVAILABLE";
+  const inStock =
+    typeof liveItem.in_stock === "boolean"
+      ? liveItem.in_stock
+      : !isOutOfStock &&
+        (avail === "IN_STOCK" ||
+          avail === "IN_STOCK_SCARCE" ||
+          Boolean(liveItem.price_display));
+
+  const image =
+    liveItem.image_large_url || liveItem.image_medium_url || null;
+  const priceDisplay = liveItem.price_display || null;
+  const hasLive = Boolean(priceDisplay || image);
+
+  return {
+    id: prod.id,
+    badge: prod.badge,
+    title: prod.title,
+    subtitle: prod.subtitle,
+    asin: liveItem.asin || prod.asinES || null,
+    image,
+    priceDisplay,
+    listPriceDisplay: liveItem.list_price_display || null,
+    savingsPercentage:
+      typeof liveItem.savings_percentage === "number"
+        ? liveItem.savings_percentage
+        : null,
+    inStock: hasLive ? inStock : null,
+    isOutOfStock: hasLive ? isOutOfStock : null,
+    urlUS: prod.urlUS,
+    urlES: liveItem.detail_page_url || prod.urlES,
+    ctaLabel: prod.ctaLabel,
+    live: hasLive,
+    fetchedAt: liveItem.fetched_at || null,
+  };
+}
+
+async function enrichProductForES(
+  prod: CuratedAmazonProduct
+): Promise<AmazonProductCard> {
+  try {
+    const nowIso = new Date().toISOString();
+
+    // 1. Check amazon_products_cache by ASIN if curated product has asinES
+    if (prod.asinES) {
+      const { data: prodRow } = await supabase
+        .from("amazon_products_cache")
+        .select(
+          "asin, detail_page_url, image_large_url, image_medium_url, price_display, list_price_display, savings_percentage, availability_type, fetched_at"
+        )
+        .eq("country", "ES")
+        .eq("partner_tag", AMAZON_TAG_ES)
+        .eq("asin", prod.asinES)
+        .gt("expires_at", nowIso)
+        .maybeSingle();
+
+      if (prodRow) {
+        return mergeLiveItemIntoCard(prod, prodRow as LiveAmazonItemLike);
+      }
+    }
+
+    // 2. Check amazon_search_cache by query_key ("all:<queryES>")
+    const cleanQuery = prod.queryES.trim().slice(0, 140);
+    const queryKey = `all:${cleanQuery.toLowerCase()}`;
+    const { data: searchRow } = await supabase
+      .from("amazon_search_cache")
+      .select("items")
+      .eq("country", "ES")
+      .eq("partner_tag", AMAZON_TAG_ES)
+      .eq("query_key", queryKey)
+      .gt("expires_at", nowIso)
+      .maybeSingle();
+
+    if (searchRow && Array.isArray(searchRow.items) && searchRow.items.length > 0) {
+      return mergeLiveItemIntoCard(
+        prod,
+        searchRow.items[0] as LiveAmazonItemLike
+      );
+    }
+
+    // 3. Call live amazon-products Edge Function (action: "search", limit: 1, timeout 2200ms)
+    if (SUPABASE_URL && cleanQuery) {
+      const controller = new AbortController();
+      const timeoutId = setTimeout(
+        () => controller.abort(),
+        AMAZON_ENRICH_TIMEOUT_MS
+      );
+      try {
+        const res = await fetch(`${SUPABASE_URL}/functions/v1/amazon-products`, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            ...(SUPABASE_SERVICE_ROLE_KEY
+              ? {
+                  Authorization: `Bearer ${SUPABASE_SERVICE_ROLE_KEY}`,
+                  apikey: SUPABASE_SERVICE_ROLE_KEY,
+                }
+              : {}),
+          },
+          body: JSON.stringify({
+            action: "search",
+            country: "ES",
+            partner_tag: AMAZON_TAG_ES,
+            keywords: cleanQuery,
+            limit: 1,
+          }),
+          signal: controller.signal,
+        });
+
+        if (res.ok) {
+          const data = await res.json().catch(() => ({}));
+          if (Array.isArray(data?.results) && data.results.length > 0) {
+            return mergeLiveItemIntoCard(
+              prod,
+              data.results[0] as LiveAmazonItemLike
+            );
+          }
+        }
+      } catch {
+        // Silent fallback on timeout or network error
+      } finally {
+        clearTimeout(timeoutId);
+      }
+    }
+  } catch {
+    // Silent fallback to curated catalog
+  }
+
+  return toFallbackProductCard(prod);
+}
 
 function calculateCostUsd(
   model: string,
@@ -570,15 +789,15 @@ Deno.serve(async (req: Request) => {
       )
       .join("\n");
 
-    const systemPrompt = `Eres el Asesor de Máquinas de Hielo de Sobremesa IA Oficial de HieloEnCasa.com (${SITE}), la guía líder en español con más de 1,100 artículos para elegir máquinas de hielo de sobremesa en Amazon Estados Unidos (fundado por Carlos Lingan Borja, info@charlielingan.com).
+    const systemPrompt = `Eres el Asesor de Máquinas de Hielo de Sobremesa IA Oficial de HieloEnCasa.com (${SITE}), la guía líder en español con más de 1,100 artículos para elegir máquinas de hielo de sobremesa en Amazon (fundado por Carlos Lingan Borja, info@charlielingan.com).
 
 Tu doble misión es:
 1. RESPONDER TODAS LAS INQUIETUDES Y BÚSQUEDAS DEL USUARIO comparando modelos de CUBITOS (bala rápidos en 6 min y cubo cuadrado cristalino) y de HIELO TIPO NUGGET (masticable / sonic ice) según estos 4 criterios clave:
-   - PRECIO EN USD: económicas <US$95 (Silonn SLIM01 / EUHOMY 26 lb), cubo cristalino ~US$139–$279 (EUHOMY 40 lb / Luma Comfort), nugget compactas ~US$209–$349 (EUHOMY Nugget, Silonn Nugget, Frigidaire Gallery 44 lb) y nugget gama alta ~US$549–$629 (GE Profile Opal 2.0 con Side Tank).
-   - CAPACIDAD (lb/24h): 26 lb/24h para uso diario ligero; 33–38 lb/24h para familias e iced coffee diario; 40–45 lb/24h para fiestas y reuniones en casa.
-   - TAMAÑO Y ALTURA BAJO GABINETE: en EE. UU. los gabinetes estándar están a 18" (45.7 cm); todos nuestros modelos recomendados (de 11.4" a 16.5" de alto) caben debajo dejando 4–6" de ventilación lateral.
+   - GAMA Y PRESUPUESTO: económicas de cubitos bala (Silonn SLIM01 / EUHOMY 26 lb), gama media de cubo cristalino (EUHOMY 40 lb / Luma Comfort), nugget compactas calidad-precio (EUHOMY Nugget, Silonn Nugget, Frigidaire Gallery 44 lb) y nugget gama alta (GE Profile Opal 2.0 con Side Tank). No inventes precios exactos: invita a comprobar el precio actualizado en las tarjetas de ${storeName}.
+   - CAPACIDAD (lb/24h): 26 lb/24h (~12 kg) para uso diario ligero; 33–38 lb/24h (~15–17 kg) para familias e iced coffee diario; 40–45 lb/24h (~18–20 kg) para fiestas y reuniones en casa.
+   - TAMAÑO Y ALTURA BAJO GABINETE: los gabinetes estándar están a 18" (45.7 cm); todos nuestros modelos recomendados (de 11.4" a 16.5" de alto) caben debajo dejando 10–15 cm de ventilación lateral.
    - NIVEL DE RUIDO (dB): ultrasilenciosas de cubitos (35–41 dB) y nugget silenciosas (42–47 dB).
-   - Explica SIEMPRE qué modelo conviene para el USO DIARIO (café frío, termos de 40 oz, silencio) frente a REUNIONES EN CASA (cócteles, barbacoas, alta producción).
+   - Explica SIEMPRE qué modelo conviene para el USO DIARIO (café frío, termos, silencio) frente a REUNIONES EN CASA (cócteles, barbacoas, alta producción).
    - Enlaza en tu respuesta entre 1 y 3 guías de nuestro listado inferior usando Markdown exacto: [Título](${SITE}/categoria/slug/) e incluye sus slugs en "recommended_slugs".
 2. AYUDAR ACTIVAMENTE A QUE COMPREN EN AMAZON (${storeName}):
    - Recomienda siempre 1 o 2 productos exactos de nuestro CATÁLOGO AMAZON OFICIAL de abajo.
@@ -592,7 +811,7 @@ ${candidatesPrompt}
 
 Responde ÚNICAMENTE con un objeto JSON válido con estas 4 llaves exactas:
 {
-  "reply": "Tu respuesta clara, amable y experta en español comparando precio, capacidad, tamaño y ruido para uso diario o reuniones en casa, con enlaces Markdown a nuestras guías y al producto en ${storeName}",
+  "reply": "Tu respuesta clara, amable y experta en español comparando gama, capacidad, tamaño y ruido para uso diario o reuniones en casa, con enlaces Markdown a nuestras guías y al producto en ${storeName}",
   "recommended_slugs": ["slug-1", "slug-2"],
   "recommended_product_ids": ["euhomy-nugget-34lb-compact", "silonn-slim01-bullet-26lb"],
   "suggested_options": ["Opción 1", "Opción 2", "Opción 3"]
@@ -641,7 +860,10 @@ Responde ÚNICAMENTE con un objeto JSON válido con estas 4 llaves exactas:
       parsed = {
         reply: rawContent,
         recommended_slugs: candidateRows.slice(0, 2).map((r) => r.slug),
-        recommended_product_ids: ["euhomy-nugget-34lb-compact"],
+        recommended_product_ids: [
+          "euhomy-nugget-34lb-compact",
+          "silonn-slim01-bullet-26lb",
+        ],
         suggested_options: [
           "¿Cubitos bala o hielo tipo nugget para uso diario?",
           "Mejor máquina para reuniones de 20 personas",
@@ -658,12 +880,27 @@ Responde ÚNICAMENTE con un objeto JSON válido con estas 4 llaves exactas:
       .filter((r): r is ArticleRow => Boolean(r))
       .map(toArticleCard);
 
-    const productIds: string[] = Array.isArray(parsed.recommended_product_ids)
-      ? parsed.recommended_product_ids.slice(0, 2)
-      : ["euhomy-nugget-34lb-compact"];
-    const recommendedProducts: AmazonProductCard[] = productIds
-      .map((id) => AMAZON_PRODUCTS[id])
-      .filter((p): p is AmazonProductCard => Boolean(p));
+    const rawProductIds: string[] = Array.isArray(
+      parsed.recommended_product_ids
+    )
+      ? parsed.recommended_product_ids
+          .map((id: unknown) => String(id || ""))
+          .filter((id: string) => Boolean(AMAZON_PRODUCTS[id]))
+          .slice(0, 2)
+      : [];
+
+    const selectedCurated: CuratedAmazonProduct[] =
+      rawProductIds.length > 0
+        ? rawProductIds.map((id) => AMAZON_PRODUCTS[id])
+        : [
+            AMAZON_PRODUCTS["euhomy-nugget-34lb-compact"],
+            AMAZON_PRODUCTS["silonn-slim01-bullet-26lb"],
+          ];
+
+    const recommendedProducts: AmazonProductCard[] =
+      region === "ES"
+        ? await Promise.all(selectedCurated.map((p) => enrichProductForES(p)))
+        : selectedCurated.map((p) => toFallbackProductCard(p));
 
     const suggestedOptions: string[] = Array.isArray(parsed.suggested_options)
       ? parsed.suggested_options
@@ -673,7 +910,7 @@ Responde ÚNICAMENTE con un objeto JSON válido con estas 4 llaves exactas:
 
     const replyText: string =
       parsed.reply ||
-      `Te recomiendo revisar nuestra comparativa principal de [Máquinas de Hielo Nugget vs Cubitos en Amazon EE. UU.](${SITE}/comparativas-maquinas-de-hielo/maquina-hielo-nugget-vs-cubitos-bala-cual-comprar-amazon/).`;
+      `Te recomiendo revisar nuestra comparativa principal de [Máquinas de Hielo Nugget vs Cubitos en Amazon](${SITE}/comparativas-maquinas-de-hielo/maquina-hielo-nugget-vs-cubitos-bala-cual-comprar-amazon/).`;
 
     const promptTokens = openaiData.usage?.prompt_tokens || 0;
     const completionTokens = openaiData.usage?.completion_tokens || 0;
@@ -691,6 +928,7 @@ Responde ÚNICAMENTE con un objeto JSON válido con estas 4 llaves exactas:
         role: "assistant",
         content: replyText,
         recommended_articles: recommendedArticles,
+        recommended_products: recommendedProducts,
         suggested_options: suggestedOptions,
         model: activeModel,
         prompt_tokens: promptTokens,

@@ -40,6 +40,16 @@ export interface ChatAmazonProductCard {
   subtitle: string;
   urlUS: string;
   urlES: string;
+  ctaLabel?: string;
+  asin?: string | null;
+  image?: string | null;
+  priceDisplay?: string | null;
+  listPriceDisplay?: string | null;
+  savingsPercentage?: number | null;
+  inStock?: boolean | null;
+  isOutOfStock?: boolean | null;
+  live?: boolean;
+  fetchedAt?: string | null;
 }
 
 interface ChatMessage {
@@ -58,11 +68,37 @@ const INITIAL_QUICK_OPTIONS = [
   "🥂 ¿Qué máquina de 40 lb recomiendas para reuniones y fiestas?",
   "⚖️ GE Profile Opal 2.0 vs Frigidaire Gallery Nugget 44 lb",
   "📏 Máquinas compactas que caben bajo gabinetes de 18 pulgadas",
-  "💵 Mejores máquinas de hielo en Amazon EE. UU. por menos de US$95",
+  "💵 Mejores máquinas de hielo económicas en Amazon",
 ];
 
 const DEFAULT_WELCOME =
-  "¡Hola! 🧊✨ Soy tu Asesor de Máquinas de Hielo IA de HieloEnCasa.com (modelo mini rápido). Cuéntame si prefieres hielo tipo nugget masticable o cubitos, si es para uso diario o reuniones en casa, y tu presupuesto o espacio en cocina, y te recomendaré el mejor modelo en Amazon Estados Unidos.";
+  "¡Hola! 🧊✨ Soy tu Asesor de Máquinas de Hielo IA de HieloEnCasa.com (modelo mini rápido). Cuéntame si prefieres hielo tipo nugget masticable o cubitos, si es para uso diario o reuniones en casa, y tu presupuesto o espacio en cocina, y te recomendaré el mejor modelo en Amazon.";
+
+function ChatProductThumb({
+  src,
+  alt,
+}: {
+  src?: string | null;
+  alt: string;
+}) {
+  const [failed, setFailed] = useState(false);
+
+  if (!src || failed) return null;
+
+  return (
+    <div className="flex h-16 w-16 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-slate-200 bg-white p-1.5 shadow-2xs">
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src={src}
+        alt={alt}
+        loading="lazy"
+        decoding="async"
+        onError={() => setFailed(true)}
+        className="h-full w-full object-contain"
+      />
+    </div>
+  );
+}
 
 export default function HieloEnCasaChatWidget() {
   const [isOpen, setIsOpen] = useState(false);
@@ -77,6 +113,15 @@ export default function HieloEnCasaChatWidget() {
 
   const messagesEndRef = useRef<HTMLDivElement>(null);
   const pendingPromptRef = useRef<string | null>(null);
+
+  const changeRegion = useCallback((next: AmazonStoreRegion) => {
+    setRegion(next);
+    try {
+      window.localStorage.setItem("hec_amazon_region", next);
+    } catch {
+      // ignore
+    }
+  }, []);
 
   useEffect(() => {
     setRegion(detectUserAmazonRegion());
@@ -206,7 +251,7 @@ export default function HieloEnCasaChatWidget() {
           role: "assistant",
           content:
             data.reply ||
-            "Te recomiendo explorar nuestra comparativa de [Máquinas de Hielo Nugget vs Cubitos en Amazon EE. UU.](https://hieloencasa.com/comparativas-maquinas-de-hielo/maquina-hielo-nugget-vs-cubitos-bala-cual-comprar-amazon/).",
+            "Te recomiendo explorar nuestra comparativa de [Máquinas de Hielo Nugget vs Cubitos en Amazon](https://hieloencasa.com/comparativas-maquinas-de-hielo/maquina-hielo-nugget-vs-cubitos-bala-cual-comprar-amazon/).",
           recommendedArticles: Array.isArray(data.recommended_articles)
             ? data.recommended_articles
             : [],
@@ -390,10 +435,10 @@ export default function HieloEnCasaChatWidget() {
             </div>
 
             <div className="flex items-center gap-1">
-              <div className="hidden sm:flex items-center rounded-full bg-white/10 p-0.5 text-[10px] font-bold mr-1">
+              <div className="flex items-center rounded-full bg-white/10 p-0.5 text-[10px] font-bold mr-1">
                 <button
                   type="button"
-                  onClick={() => setRegion("US")}
+                  onClick={() => changeRegion("US")}
                   className={`px-1.5 py-0.5 rounded-full cursor-pointer ${
                     region === "US"
                       ? "bg-amber-400 text-slate-950"
@@ -404,7 +449,7 @@ export default function HieloEnCasaChatWidget() {
                 </button>
                 <button
                   type="button"
-                  onClick={() => setRegion("ES")}
+                  onClick={() => changeRegion("ES")}
                   className={`px-1.5 py-0.5 rounded-full cursor-pointer ${
                     region === "ES"
                       ? "bg-amber-400 text-slate-950"
@@ -478,7 +523,7 @@ export default function HieloEnCasaChatWidget() {
                   </div>
                 </div>
 
-                {/* Tarjetas de Productos Amazon recomendados por la IA */}
+                {/* Tarjetas visuales de Productos Amazon recomendados por la IA */}
                 {m.role === "assistant" &&
                   m.recommendedProducts &&
                   m.recommendedProducts.length > 0 && (
@@ -486,20 +531,71 @@ export default function HieloEnCasaChatWidget() {
                       {m.recommendedProducts.map((prod) => {
                         const prodUrl =
                           region === "US" ? prod.urlUS : prod.urlES;
+                        const showEsLivePrice =
+                          region === "ES" &&
+                          Boolean(prod.priceDisplay) &&
+                          prod.live !== false;
+                        const showListPrice =
+                          showEsLivePrice &&
+                          Boolean(prod.listPriceDisplay) &&
+                          prod.listPriceDisplay !== prod.priceDisplay;
+                        const showSavings =
+                          showEsLivePrice &&
+                          typeof prod.savingsPercentage === "number" &&
+                          prod.savingsPercentage > 0;
+
                         return (
                           <div
                             key={prod.id}
-                            className="rounded-xl border border-sky-200 bg-sky-50/60 p-3"
+                            className="rounded-2xl border border-sky-200 bg-white p-3 shadow-xs"
                           >
-                            <span className="inline-block rounded-full bg-[#0284C7]/15 px-2 py-0.5 text-[10px] font-extrabold text-[#0369A1]">
-                              {prod.badge}
-                            </span>
-                            <p className="mt-1 font-display text-xs font-extrabold text-slate-900 leading-snug">
-                              {prod.title}
-                            </p>
-                            <p className="mt-0.5 text-[11px] text-slate-600 line-clamp-2">
-                              {prod.subtitle}
-                            </p>
+                            <div className="flex items-start gap-2.5">
+                              {region === "ES" && prod.image && (
+                                <ChatProductThumb
+                                  src={prod.image}
+                                  alt={prod.title}
+                                />
+                              )}
+                              <div className="min-w-0 flex-1">
+                                <span className="inline-block rounded-full bg-[#0284C7]/12 px-2 py-0.5 text-[10px] font-extrabold text-[#0369A1]">
+                                  {prod.badge}
+                                </span>
+                                <p className="mt-1 font-display text-xs font-extrabold text-slate-900 leading-snug">
+                                  {prod.title}
+                                </p>
+                                <p className="mt-0.5 text-[11px] text-slate-600 line-clamp-2">
+                                  {prod.subtitle}
+                                </p>
+
+                                {showEsLivePrice && (
+                                  <div className="mt-1.5 flex flex-wrap items-baseline gap-1.5">
+                                    <span className="font-display text-sm font-extrabold text-slate-950">
+                                      {prod.priceDisplay}
+                                    </span>
+                                    {showListPrice && (
+                                      <span className="text-[10px] line-through text-slate-400">
+                                        {prod.listPriceDisplay}
+                                      </span>
+                                    )}
+                                    {showSavings && (
+                                      <span className="rounded-full bg-emerald-600 px-1.5 py-0.5 text-[10px] font-extrabold text-white">
+                                        -{prod.savingsPercentage}%
+                                      </span>
+                                    )}
+                                    {prod.isOutOfStock ? (
+                                      <span className="rounded-full bg-amber-100 px-1.5 py-0.5 text-[10px] font-bold text-amber-800">
+                                        ⚠️ Sin stock
+                                      </span>
+                                    ) : prod.inStock ? (
+                                      <span className="rounded-full bg-emerald-100 px-1.5 py-0.5 text-[10px] font-bold text-emerald-800">
+                                        ✓ En stock
+                                      </span>
+                                    ) : null}
+                                  </div>
+                                )}
+                              </div>
+                            </div>
+
                             <a
                               href={prodUrl}
                               target="_blank"
@@ -507,15 +603,21 @@ export default function HieloEnCasaChatWidget() {
                               onClick={() =>
                                 trackClick("chat-product-card", {
                                   session_id: sessionId,
-                                  article_slug: prod.id,
+                                  article_slug: prod.asin || prod.id,
                                   article_title: prod.title,
                                   category: "amazon",
                                   target_url: prodUrl,
                                 })
                               }
-                              className="mt-2 flex w-full items-center justify-center gap-1.5 rounded-xl bg-[#0284C7] px-3 py-2 text-xs font-extrabold text-white hover:bg-[#0369A1] transition"
+                              className="mt-2.5 flex w-full items-center justify-center gap-1.5 rounded-xl bg-[#0284C7] px-3 py-2 text-xs font-extrabold text-white hover:bg-[#0369A1] transition"
                             >
-                              <span>🧊 Ver precio hoy en {storeName}</span>
+                              <span>
+                                🧊{" "}
+                                {showEsLivePrice
+                                  ? `Ver en Amazon.es (${prod.priceDisplay})`
+                                  : prod.ctaLabel ||
+                                    `Ver precio hoy en ${storeName}`}
+                              </span>
                               <span>↗</span>
                             </a>
                           </div>
