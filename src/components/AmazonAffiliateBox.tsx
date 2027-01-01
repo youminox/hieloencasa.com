@@ -142,7 +142,7 @@ export default function AmazonAffiliateBox({
   vsCompetitor,
   source = "article",
 }: AmazonAffiliateBoxProps) {
-  const [region, setRegion] = useState<AmazonStoreRegion>("US");
+  const [region, setRegion] = useState<AmazonStoreRegion>("ES");
   const [viewMode, setViewMode] = useState<"cards" | "table">("cards");
   const [liveItems, setLiveItems] = useState<Record<string, LiveAmazonProduct>>(
     {}
@@ -247,7 +247,7 @@ export default function AmazonAffiliateBox({
   const changeRegion = (next: AmazonStoreRegion) => {
     setRegion(next);
     try {
-      window.localStorage.setItem("hec_amazon_region", next);
+      window.localStorage.setItem("hec_amazon_region_v2", next);
     } catch {
       // ignore
     }

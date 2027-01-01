@@ -33,7 +33,7 @@ export default function IceMakerFinderBlock({
 }) {
   const [k, setK] = useState(options[0].key);
   const [guestsCount, setGuestsCount] = useState(12);
-  const [region, setRegion] = useState<AmazonStoreRegion>("US");
+  const [region, setRegion] = useState<AmazonStoreRegion>("ES");
 
   useEffect(() => {
     setRegion(detectUserAmazonRegion());
